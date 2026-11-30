@@ -1,75 +1,51 @@
-# Weekly review proposal, 2026-11-23
+# Weekly review proposal, 2026-11-30
 
 Prepared by the scheduled weekly review for Brayton's approval. Nothing here is merged. Weights, rules, thresholds and `config/weights.yaml` are unchanged (frozen v1.0). Merging this branch approves every change below. To reject one, revert that line before merging.
 
-Events covered: UFC Fight Night: Prochazka vs. Stirling (UFC Qatar, Doha, Nov 21, 2026), the only event since last week's review. Raw UFCStats CSVs were refreshed with `scripts/refresh_data.sh`. The board now runs through 2026-11-21. Next card: UFC Fight Night, Dec 5, Riyadh (Adesanya vs. Magomedov).
+Events covered: none. No UFC event took place between UFC Qatar (Nov 21, already on main through PR #7 and the Nov 24 and Nov 27 rebuilds) and today. `data/raw/ufc_event_details.csv` still ends at Nov 21. Next cards: UFC Fight Night, Dec 5, Riyadh (Adesanya vs. Magomedov), and UFC 335, Dec 12, Las Vegas (Oliveira vs. Lopes).
 
-Branch lineage. `weekly-review/2026-11-16` (which carries `weekly-review/2026-11-09`) was never merged. This branch is built on current main (`2043b8f`) with that branch merged in, so its config entries (Thompson exclusion, Harrison layoff close, Gane override close, Alatengheili and the three 11-09 short-notice entries, the `jose henrique` alias) are carried forward unchanged; see `git show origin/weekly-review/2026-11-16:PROPOSAL.md` for their sources. Generated outputs and `predictions/picks.csv` were taken from main, then rebuilt. Merge this branch, then delete `weekly-review/2026-11-09` and `weekly-review/2026-11-16`. `mmalab.checks --ref origin/main` passes and `pytest tests` passes (245 passed, 1 xfailed).
-
-Snapshot notes.
-- `outputs/history/board_2026-11-14.csv` (and the v1.1 twin) on main, committed before UFC Qatar, is the frozen pre-event snapshot for that card and is kept exactly as on main. Last week's branch copy (with the Thompson exclusion) is not used: the event has passed and PREREGISTRATION section 3 forbids rewriting it.
-- This branch adds `outputs/history/board_2026-11-21.csv` (and the v1.1 twin), the pre-event snapshot for the Dec 5 card. It should be merged before Dec 5. If the Monday workflow commits its own `board_2026-11-21.csv` to main first, keep this branch's version when resolving the conflict (it holds the Ortega and Thompson exclusions and the short-notice entries).
+Build. `PYTHONPATH=src python3 -m mmalab.run_all --quick` ran clean on this branch. It changed no board: `outputs/composite_boards.md` is identical to main, and the only other differences were timestamps and floating-point noise in the last decimal places (including in `outputs/history/board_2026-11-21.csv`). Those generated files were therefore left as on main so the pre-event snapshot for Dec 5 stays exactly as the Monday workflow committed it. This branch carries only the two edited input files and this proposal. `mmalab.checks --ref origin/main` passes; `pytest tests` passes (245 passed, 1 xfailed).
 
 ## 1. Proposed changes
 
 | # | File | Change | Why | Source |
 |---|---|---|---|---|
-| 1 | `config/roster_exclusions.yaml` | Brian Ortega, since 2026-11-22 | Announced his retirement in the Octagon after the UD loss to Dan Hooker. UFC.com's recap words it more softly ("believed it could be the end"); Cageside and Yahoo report it as a retirement. | https://cagesidepress.com/2026/11/21/dan-hooker-defeats-brian-ortega-who-announces-retirement-after-fight/ ; https://sports.yahoo.com/mma/article/brian-ortega-retires-from-mma-following-bloody-ufc-qatar-loss-to-dan-hooker-195550919.html |
-| 2 | `config/short_notice.yaml` | John Mitchell, 2026-11-21 (W) | Late-added bout vs. Shoaib Yousaf, first reported Nov 17, 4 days notice, UFC debut. Neither fighter was previously booked, so both get entries, as with Cortes Acosta and Walker. | https://heavy.com/sports/ufc/ufc-qatar-card-gets-late-addition/ ; https://www.ufc.com/news/updates-ufc-qatar |
-| 3 | `config/short_notice.yaml` | Shoaib Yousaf, 2026-11-21 (L) | Same bout. The R1 KO loss costs 0.5x. | Same |
-| 4 | `config/name_aliases.yaml` | `mehemmedeli osmanli: mahammadali osmanli` | ESPN's Dec 5 spelling. UFC.com lists it as the alternate spelling of the TUF 34 finalist (UFCStats fighter-details/2bbdbc925f4323ac). | https://www.ufc.com/athlete/mehemmedeli-osmanli ; https://www.ufc.com/athlete/mahammadali-osmanli |
-| 5 | `config/name_aliases.yaml` | `matthieu letho duclos: matthieu duclos` | ESPN's Dec 5 spelling. UFC.com's matthieu-letho-duclos page is Matthieu Duclos (UFCStats fighter-details/ec322adbabbfa6e7, def. Luis Felipe Dias Sept 5). | https://www.ufc.com/athlete/matthieu-letho-duclos ; https://www.espn.com/mma/fighter/history/_/id/5013686/matthieu-duclos |
-| 6 | `data/raw/*`, `data/processed/*`, `outputs/*`, `docs/*`, `METHODOLOGY.md`, `predictions/picks.csv` (grades only) | Rebuilt with `run_all --quick` | Adds UFC Qatar and grades its picks. No new locks (the schedule feed was unreachable this run; the saved copy was used). | Greco1899/scrape_ufc_stats |
+| 1 | `data/external/ufc_media.csv` | Appended the current UFC media panel release (176 rows, 11 divisions, champion = rank 0, no interim champions), `as_of` 2026-11-24 | Weekly refresh; the file had been stuck at Oct 31 for two weeks. The fetched page reflects UFC 334 and UFC Qatar (Vallejos #5, Sterling #6, Stirling #2 LHW, Hooker #14 LW). Cross-checked row by row against the 2026-11-24 release already in `data/raw/ufc_rankings_history.csv`: every row matches except three known spelling variants (Patricio Pitbull/Freire, Błachowicz, Cortes Acosta). Ties are kept as the page shows them (Pantoja/Kape 1, Lopes/Evloev 1, Edwards/Peña 2, Sumudaerji/Erceg 12, Figueiredo/McGhee 12). | https://www.ufc.com/rankings |
+| 2 | `config/short_notice.yaml` | Chris Gutierrez, 2026-12-12 | Late-added UFC 335 bantamweight bout vs. Cody Haddon, announced about Nov 27, about 15 days notice. Applies only if the bout takes place; revert if it falls through. | https://www.si.com/fannation/mma/news/ufc-335-adds-short-notice-fight-featuring-8-year-ufc-vetera |
+| 3 | `config/short_notice.yaml` | Cody Haddon, 2026-12-12 | Same bout. Both fighters get entries, following the Mitchell/Yousaf and Cortes Acosta/Walker precedent for a newly added bout. | Same |
 
-Not done: `data/external/ufc_media.csv` and `ufc_meta.csv`. The ufc.com/rankings fetch was refused again (the permission prompt went unanswered in the unattended session). I did not try another route. This is the second week in a row, so the Dec 5 card will read official ranks from the Oct 31 rows, before UFC 334 and UFC Qatar. Please append the current release by hand, or approve ufc.com for the scheduled run.
+Effect of item 1: none on any board this week. `official_ranks.load_releases` reads `ufc_media.csv` only for dates after the last release in `ufc_rankings_history.csv`, which already holds Nov 24. The refresh keeps the fallback file current for weeks when the history scrape lags.
+
+Not done: `data/external/ufc_meta.csv`. The fetch of ufc.com/rankings was truncated before the Meta section, so only the media panel could be read verbatim. I did not use the tool's summary of the cut-off portion, which contradicted the page in places. Meta stays at Oct 31.
 
 ### Checked, nothing to add
 
-- Other UFC Qatar bouts. Matthews vs. Tahir Abdullayev was set Sept 29 to Oct 1 (Abdullayev replaced Akbar Abdullaev, reportedly an announcement error), about 7 weeks out. Motta vs. Dom Mar Fan (Oct 30) and Nurgozhay vs. Lorenz (about Oct 15) were added well outside 3 weeks. Cavalcanti vs. Montague moved to UFC 335. Abdullayev missed weight (172 for welterweight) and the bout went ahead at a catchweight; no config entry exists for weight misses.
-- Retirements and releases. Only Ortega. Prochazka says he will fight on. Sterling, Cannonier and Matthews have not announced anything.
-- Titles. None vacated, stripped or newly won. The Nov 13 Bloody Elbow headline from last week is resolved: Joshua Van missed the UFC 334 press conference and Manel Kape took his belt off the table as a stunt. Van is still champion and defends against Kape at UFC 336 (Jan 30, 2027). https://www.givemesport.com/joshua-van-ufc-belt-stolen-press-conference-no-show-ufc/ . Prates vs. Morales for the interim WW title is still set for UFC 336. No title shot has been reserved for Vallejos or Stirling.
-- Division moves. None announced. Makhachev's team is discussing middleweight (Nov 7), which is not an announcement.
+- Retirements and releases. Ortega (Nov 21) is already excluded on main. Cody Garbrandt has said his Feb 2027 Cleveland bout will be his last; that is a plan, not a retirement, so no entry. No other retirements or releases found for Nov 22 to 30.
+- Injuries and layoffs. No new documented injuries or returns found. Aspinall and Shevchenko entries remain open.
+- Titles. None vacated, stripped or newly won. No new interim titles or reserved shots.
+- Division moves. None announced.
 - Drug-test overturns. None found.
-- Unmatched names. Alik Lorenz, Shoaib Yousaf and John Mitchell were debutants and now match. Modestino Rodrigues, Ivan Gnizditskiy and Akbar Abdullaev (Dec 5) now exist in UFCStats under the same spelling and need no alias.
+- Short notice, Dec 5. Anvarbek Daniyalbekov vs. Robert Bryczek was reportedly added on about Nov 24 (11 days). The only source is EssentiallySports relaying a Vestnik MMA post on X, so it is not proposed. I will look for UFC confirmation next week; the entry can be added after the event, since it carries the bout date.
+- Unmatched names. Roque Conceição and Quentin Pasley (UFC 335) already exist in UFCStats under the same spelling (fighter-details/b4ebc1539a08054b and 15b1f83a90302adf). No alias needed. Older rows in `predictions/unmatched_names.csv` were resolved in earlier reviews.
 
 ## 2. Needs Brayton's judgment
 
-1. The ufc.com rankings fetch (above). Two weeks of official-rank data are missing.
-2. Mitchell and Yousaf both getting short-notice entries for a late-added bout. This follows the Cortes Acosta and Walker precedent; revert item 3 if you prefer to credit only the fighter who was signed to fill a slot.
-3. Still open from earlier weeks: Petersen and Petroski short-notice entries (aggregator-only sources), Grant Dawson's "OUT" tag, single-source departures (Naimov, Buzukja, Pennington and others), and Pena's inactivity clock (WBW, leaves the board at 540 days, about Nov 28, unless a documented injury is added).
+1. Julianna Peña. Last bout June 7, 2025; 533 days on the Nov 21 board, where she is Women's Bantamweight #9. She passes 540 days about Nov 29 and will leave the next board (built after Dec 5) unless a documented injury is added. UFC still ranks her #2. I found no documented injury, so I propose nothing.
+2. Items 2 and 3 are dated for a future bout. If the bout is cancelled, revert them.
+3. The `ufc_meta.csv` refresh still needs a manual pass.
+4. Still open from earlier weeks: Petersen and Petroski short-notice entries (aggregator-only sources), Grant Dawson's "OUT" tag, single-source departures (Naimov, Buzukja, Pennington and others).
 
-## 3. Board movements, top 15 (versus main, data through Nov 14)
+## 3. Board movements, top 15 (versus main)
 
-The config changes move no one inside the top 15 (Ortega was outside the featherweight and lightweight top 15). Every move below comes from the UFC Qatar results and the calendar.
-
-| Division | Fighter | Move | Cause |
-|---|---|---|---|
-| Featherweight | Kevin Vallejos | 7 -> 1 | UD over #1 Sterling (5-0). Score order #4, head-to-head lifts him over Sterling. |
-| Featherweight | Aljamain Sterling | 1 -> 2 | Same bout. He keeps the division's highest score (+1.45). |
-| Featherweight | Lopes, Silva, Garcia, Murphy | each down one or two | Vallejos's rise |
-| Featherweight | Zalal / Allen | 9 -> 8 / 8 -> 9 (no bout) | Reorder |
-| Light Heavyweight | Navajo Stirling | 5 -> 3 | R2 KO of Prochazka (5-0) |
-| Light Heavyweight | Jiri Prochazka | 4 -> 5 | Same bout. Last five now 2-3. |
-| Light Heavyweight | Dominick Reyes | 3 -> 4 (no bout) | Behind Stirling |
-| Flyweight | Asu Almabayev | 7 -> 3 | UD loss to Horiguchi. The close loss earns +0.5 proof of concept; score order 7 -> 6, then the title-cycle reorder places him #3. |
-| Flyweight | Brandon Royval | 3 -> 7 (no bout) | Score order 6 -> 7 behind Almabayev, so the title-cycle slot passes to Almabayev |
-| Flyweight | Amir Albazi | 9 -> 8 | R3 submission of Costa |
-| Flyweight | Alessandro Costa | 13 -> 28 | Same bout |
-| Flyweight | Kara-France 8 -> 9; Lima, Temirov, Tsuruya each up one | | Knock-on |
-| Middleweight | Ikram Aliskerov / Abus Magomedov | 12 -> 11 / 11 -> 12 | Aliskerov's UD over Cannonier |
-| Welterweight | Uros Medic | 16 -> 13 (no bout) | His Nov 18, 2023 submission loss to Orolbai passed the three-year loss horizon (ledger -0.5 -> +0.5) |
-| Welterweight | Amosov, Magny, Fakhretdinov | each down one | Behind Medic |
-
-Horiguchi stays #2 (score up). Lightweight's top 15 is unchanged: Hooker enters the board at #26 after beating Ortega. Champions and reserved spots are unchanged in every division.
+None. `outputs/composite_boards.md` from this branch's rebuild is byte-identical to main. No new bouts, and items 2 and 3 take effect only after Dec 12.
 
 ## 4. Audit trail items that look wrong or need judgment
 
-1. Asu Almabayev rises four places after a loss (Flyweight 7 -> 3), and Royval drops four without a bout. Both moves are correct under v1.0 (proof-of-concept credit plus the title-cycle reorder), but a loser jumping to #3 will draw questions. Royval's move is over three places without a bout and counts toward the product endpoint (PREREGISTRATION section 5).
-2. Kevin Vallejos at FW #1 with score +0.75, against Sterling's +1.45 at #2. The head-to-head rule decides it. Thin resume (ledger 2.5) for a #1, but working as designed.
-3. Medic +3 without a bout (calendar aging). Also counts toward the product endpoint.
-4. Board quality (outputs/board_quality.json): v1.0 has 2 moves without a bout and 3 band outliers; v1.1 has 1 and 0.
+Nothing new. `outputs/audit_top30.csv` is unchanged from main. The items flagged last week still stand: Almabayev at Flyweight #3 after a loss, Royval down four places without a bout, Vallejos at Featherweight #1 on a thin resume (score +0.75 against Sterling's +1.45), Medic up three places through calendar aging. Board quality (`outputs/board_quality.json`): the override count rises from 5 to 7 with items 2 and 3; nothing else changes.
 
 ## 5. Forward validation (outputs/forward_validation.json, prospective since the Oct 1 freeze)
+
+Unchanged, since no bouts were added.
 
 | Primary population (both scored) | Value |
 |---|---|
@@ -85,12 +61,12 @@ Horiguchi stays #2 (score up). Lightweight's top 15 is unchanged: Hooker enters 
 | Both in the top 15 | 17 | 76.5% |
 | Title fights | 4 | 4 of 4 |
 
-Where both fighters held an official rank (20 bouts), the official board was concordant in 50.0% and REAL in 70.0%. On the primary population REAL's log loss remains above both Elo baselines. These numbers are interim and descriptive only (PREREGISTRATION section 2).
+Where both fighters held an official rank (20 bouts), the official board was concordant in 50.0% and REAL in 70.0%. REAL's log loss is still above both Elo baselines on the primary population. Interim and descriptive only (PREREGISTRATION section 2).
 
 ## 6. Picks record (outputs/picks_summary.json)
 
-- Graded 80: 46 correct, 34 incorrect (57.5%, Wilson 95% 46.6% to 67.7%). Log loss 0.689, against 0.693 for a coin flip.
-- UFC Qatar: 4 of 8. Correct: Stirling, Aliskerov, Luna, Nurgozhay. Misses: Sterling over Vallejos, Ortega over Hooker, Matthews over Abdullayev (the model's most confident pick at 70.8%), Motta over Dom Mar Fan. Four no-picks inside the band: Albazi vs. Costa, Almabayev vs. Horiguchi, Gaziev vs. Teixeira, Yousaf vs. Mitchell.
-- Same bouts (all 80): results-only Elo 50.0%; shadow v1.1 64.1% (log loss 0.679). Market at lock (48 bouts with odds): 75.0% (0.622), against the model's 62.5% (0.674) on those bouts.
-- Pending 14: 12 for Dec 5, plus 2 UFC 334 locks (Sadykhov vs. Nascimento, cancelled; Yanez vs. Diaz, Yanez withdrew) that void at the 10-day rule on Nov 24.
-- No-pick 7. Void 13: the eight from last week, plus the five Vegas 124 locks that voided Nov 17 as expected (Bonfim vs. Brady, Bashi vs. Brennan, Lorenco vs. Hines, Kondratavicius vs. Schultz, Parsons vs. "Jose Henrique"). The Parsons lock voided even though the `jose henrique` alias is carried on this branch. I did not trace why; worth a look if that alias was meant to let the lock grade.
+- Graded 80: 46 correct, 34 incorrect (57.5%, Wilson 95% 46.6% to 67.7%). Log loss 0.689 against 0.693 for a coin flip.
+- Same bouts: results-only Elo 50.0%; shadow v1.1 64.1% (log loss 0.679, 78 bouts). Market at lock (48 bouts): 75.0% (0.622) against the model's 62.5% (0.674).
+- Pending 22: 14 for Dec 5 (12 picks, 2 no-pick) and 8 for UFC 335 (7 picks, 1 no-pick, locked Nov 27).
+- Void 15: the 13 from last week plus the two UFC 334 locks that voided on Nov 24 under the 10-day rule, as expected (Sadykhov vs. Nascimento, cancelled; Yanez vs. Diaz, Yanez withdrew and was replaced by Alatengheili). No-pick 7.
+- The schedule feed was unreachable from this run (URLError); the saved copy was used, so no new locks were written. The Gutierrez vs. Haddon bout may not yet be locked; the Monday or Friday workflow run should pick it up inside the 21-day window.
