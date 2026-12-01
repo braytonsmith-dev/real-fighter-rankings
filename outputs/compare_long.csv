@@ -1,181 +1,181 @@
 source,division,key,fighter,raw_rank,position,excluded,as_of,lab_fighter,lab_division,lab_position,rank_p10,rank_p90,score,lab_position_same_div,gap
 UFC media,Flyweight,joshua van,Joshua Van,0,,title holder,,Joshua Van,Flyweight,,0.0,0.0,0.8739194121449816,,
-UFC media,Flyweight,alexandre pantoja,Alexandre Pantoja,1,1.0,,2026-10-31,Alexandre Pantoja,Flyweight,4.0,4.0,5.0,0.8382734864798045,4.0,3.0
-UFC media,Flyweight,manel kape,Manel Kape,2,2.0,,2026-10-31,Manel Kape,Flyweight,1.0,1.0,1.0,0.8504261309392122,1.0,-1.0
-UFC media,Flyweight,brandon royval,Brandon Royval,3,3.0,,2026-10-31,Brandon Royval,Flyweight,7.0,3.0,7.0,0.4400157241908792,7.0,4.0
-UFC media,Flyweight,tatsuro taira,Tatsuro Taira,4,4.0,,2026-10-31,Tatsuro Taira,Flyweight,5.0,4.0,5.0,0.820516744577493,5.0,1.0
-UFC media,Flyweight,kyoji horiguchi,Kyoji Horiguchi,5,5.0,,2026-10-31,Kyoji Horiguchi,Flyweight,2.0,2.0,2.0,0.6665779842200317,2.0,-3.0
-UFC media,Flyweight,loneer kavanagh,Lone’er Kavanagh,6,6.0,,2026-10-31,Lone'er Kavanagh,Flyweight,24.0,13.0,28.0,-0.0096673001249733,24.0,18.0
-UFC media,Flyweight,asu almabayev,Asu Almabayev,7,7.0,,2026-10-31,Asu Almabayev,Flyweight,3.0,3.0,7.0,0.4791747186290138,3.0,-4.0
-UFC media,Flyweight,brandon moreno,Brandon Moreno,8,8.0,,2026-10-31,Brandon Moreno,Flyweight,6.0,6.0,6.0,0.7194284219732416,6.0,-2.0
-UFC media,Flyweight,amir albazi,Amir Albazi,9,9.0,,2026-10-31,Amir Albazi,Flyweight,8.0,8.0,9.0,0.2660939860584305,8.0,-1.0
-UFC media,Flyweight,ramazan temirov,Ramazan Temirov,10,10.0,,2026-10-31,Ramazan Temirov,Flyweight,14.0,14.0,18.099999999999994,0.0677960342014598,14.0,4.0
-UFC media,Flyweight,tim elliott,Tim Elliott,11,11.0,,2026-10-31,Tim Elliott,Flyweight,10.0,10.0,12.0,0.171387148239264,10.0,-1.0
-UFC media,Flyweight,steve erceg,Steve Erceg,12,12.0,,2026-10-31,Steve Erceg,Flyweight,29.0,27.0,31.0,-0.0999318792423998,29.0,17.0
-UFC media,Flyweight,sumudaerji,Sumudaerji,13,13.0,,2026-10-31,Sumudaerji,Flyweight,19.0,16.0,22.0,0.0022269737522031,19.0,6.0
-UFC media,Flyweight,tagir ulanbekov,Tagir Ulanbekov,14,14.0,,2026-10-31,Tagir Ulanbekov,Flyweight,11.0,9.0,12.0,0.1678432286622757,11.0,-3.0
-UFC media,Flyweight,alex perez,Alex Perez,15,15.0,,2026-10-31,Alex Perez,Flyweight,20.0,17.0,25.0,-0.0022293596910188,20.0,5.0
+UFC media,Flyweight,alexandre pantoja,Alexandre Pantoja,1,1.0,,2026-11-24,Alexandre Pantoja,Flyweight,4.0,4.0,5.0,0.8382734864798045,4.0,3.0
+UFC media,Flyweight,manel kape,Manel Kape,1,2.0,,2026-11-24,Manel Kape,Flyweight,1.0,1.0,1.0,0.8504261309392122,1.0,-1.0
+UFC media,Flyweight,brandon royval,Brandon Royval,3,3.0,,2026-11-24,Brandon Royval,Flyweight,7.0,3.0,7.0,0.4400157241908792,7.0,4.0
+UFC media,Flyweight,tatsuro taira,Tatsuro Taira,4,4.0,,2026-11-24,Tatsuro Taira,Flyweight,5.0,4.0,5.0,0.820516744577493,5.0,1.0
+UFC media,Flyweight,kyoji horiguchi,Kyoji Horiguchi,5,5.0,,2026-11-24,Kyoji Horiguchi,Flyweight,2.0,2.0,2.0,0.6665779842200317,2.0,-3.0
+UFC media,Flyweight,loneer kavanagh,Lone’er Kavanagh,6,6.0,,2026-11-24,Lone'er Kavanagh,Flyweight,24.0,13.0,28.0,-0.0096673001249733,24.0,18.0
+UFC media,Flyweight,asu almabayev,Asu Almabayev,7,7.0,,2026-11-24,Asu Almabayev,Flyweight,3.0,3.0,7.0,0.4791747186290138,3.0,-4.0
+UFC media,Flyweight,brandon moreno,Brandon Moreno,8,8.0,,2026-11-24,Brandon Moreno,Flyweight,6.0,6.0,6.0,0.7194284219732416,6.0,-2.0
+UFC media,Flyweight,amir albazi,Amir Albazi,9,9.0,,2026-11-24,Amir Albazi,Flyweight,8.0,8.0,9.0,0.2660939860584305,8.0,-1.0
+UFC media,Flyweight,ramazan temirov,Ramazan Temirov,10,10.0,,2026-11-24,Ramazan Temirov,Flyweight,14.0,14.0,18.099999999999994,0.0677960342014598,14.0,4.0
+UFC media,Flyweight,tim elliott,Tim Elliott,11,11.0,,2026-11-24,Tim Elliott,Flyweight,10.0,10.0,12.0,0.171387148239264,10.0,-1.0
+UFC media,Flyweight,sumudaerji,Sumudaerji,12,12.0,,2026-11-24,Sumudaerji,Flyweight,19.0,16.0,22.0,0.0022269737522031,19.0,7.0
+UFC media,Flyweight,steve erceg,Steve Erceg,12,13.0,,2026-11-24,Steve Erceg,Flyweight,29.0,27.0,31.0,-0.0999318792423998,29.0,16.0
+UFC media,Flyweight,charles johnson,Charles Johnson,14,14.0,,2026-11-24,Charles Johnson,Flyweight,27.0,21.0,29.0,-0.0350643286958665,27.0,13.0
+UFC media,Flyweight,tagir ulanbekov,Tagir Ulanbekov,15,15.0,,2026-11-24,Tagir Ulanbekov,Flyweight,11.0,9.0,12.0,0.1678432286622757,11.0,-4.0
 UFC media,Bantamweight,petr yan,Petr Yan,0,,title holder,,Petr Yan,Bantamweight,,0.0,0.0,1.2466489614936478,,
-UFC media,Bantamweight,merab dvalishvili,Merab Dvalishvili,1,1.0,,2026-10-31,Merab Dvalishvili,Bantamweight,4.0,4.0,4.0,1.4297387745942876,4.0,3.0
-UFC media,Bantamweight,sean omalley,Sean O'Malley,2,2.0,,2026-10-31,Sean O'Malley,Bantamweight,1.0,1.0,1.0,1.047104565033033,1.0,-1.0
-UFC media,Bantamweight,song yadong,Song Yadong,3,3.0,,2026-10-31,Song Yadong,Bantamweight,2.0,2.0,2.0,1.185475685462262,2.0,-1.0
-UFC media,Bantamweight,umar nurmagomedov,Umar Nurmagomedov,4,4.0,,2026-10-31,Umar Nurmagomedov,Bantamweight,3.0,3.0,3.0,0.8090110889831236,3.0,-1.0
-UFC media,Bantamweight,mario bautista,Mario Bautista,5,5.0,,2026-10-31,Mario Bautista,Bantamweight,5.0,5.0,5.0,0.6797276972837984,5.0,0.0
-UFC media,Bantamweight,cory sandhagen,Cory Sandhagen,6,6.0,,2026-10-31,Cory Sandhagen,Bantamweight,6.0,6.0,6.0,0.666852775902295,6.0,0.0
-UFC media,Bantamweight,payton talbott,Payton Talbott,7,7.0,,2026-10-31,Payton Talbott,Bantamweight,9.0,8.0,9.0,0.5005754403215862,9.0,2.0
-UFC media,Bantamweight,david martinez,David Martinez,8,8.0,,2026-10-31,David Martinez,Bantamweight,11.0,7.0,12.0,0.4683222654766714,11.0,3.0
-UFC media,Bantamweight,aiemann zahabi,Aiemann Zahabi,9,9.0,,2026-10-31,Aiemann Zahabi,Bantamweight,14.0,13.0,17.0,0.3158134656457632,14.0,5.0
-UFC media,Bantamweight,raul rosas jr,Raul Rosas Jr.,10,10.0,,2026-10-31,Raul Rosas Jr.,Bantamweight,10.0,9.0,10.0,0.4986164129186209,10.0,0.0
-UFC media,Bantamweight,marlon vera,Marlon Vera,11,11.0,,2026-10-31,Marlon Vera,Bantamweight,58.0,46.0,66.0,-0.1453996617590889,58.0,47.0
-UFC media,Bantamweight,deiveson figueiredo,Deiveson Figueiredo,12,12.0,,2026-10-31,Deiveson Figueiredo,Bantamweight,47.0,47.0,50.0,-0.0758747155104729,47.0,35.0
-UFC media,Bantamweight,marcus mcghee,Marcus McGhee,13,13.0,,2026-10-31,Marcus McGhee,Bantamweight,7.0,7.0,8.0,0.5178359469856537,7.0,-6.0
-UFC media,Bantamweight,raoni barcelos,Raoni Barcelos,14,14.0,,2026-10-31,Raoni Barcelos,Bantamweight,15.0,11.0,15.0,0.3029099094986577,15.0,1.0
-UFC media,Bantamweight,bryce mitchell,Bryce Mitchell,15,15.0,,2026-10-31,Bryce Mitchell,Bantamweight,17.0,16.0,17.0,0.265310021717241,17.0,2.0
+UFC media,Bantamweight,merab dvalishvili,Merab Dvalishvili,1,1.0,,2026-11-24,Merab Dvalishvili,Bantamweight,4.0,4.0,4.0,1.4297387745942876,4.0,3.0
+UFC media,Bantamweight,sean omalley,Sean O'Malley,2,2.0,,2026-11-24,Sean O'Malley,Bantamweight,1.0,1.0,1.0,1.047104565033033,1.0,-1.0
+UFC media,Bantamweight,song yadong,Song Yadong,3,3.0,,2026-11-24,Song Yadong,Bantamweight,2.0,2.0,2.0,1.185475685462262,2.0,-1.0
+UFC media,Bantamweight,umar nurmagomedov,Umar Nurmagomedov,4,4.0,,2026-11-24,Umar Nurmagomedov,Bantamweight,3.0,3.0,3.0,0.8090110889831236,3.0,-1.0
+UFC media,Bantamweight,mario bautista,Mario Bautista,5,5.0,,2026-11-24,Mario Bautista,Bantamweight,5.0,5.0,5.0,0.6797276972837984,5.0,0.0
+UFC media,Bantamweight,cory sandhagen,Cory Sandhagen,6,6.0,,2026-11-24,Cory Sandhagen,Bantamweight,6.0,6.0,6.0,0.666852775902295,6.0,0.0
+UFC media,Bantamweight,payton talbott,Payton Talbott,7,7.0,,2026-11-24,Payton Talbott,Bantamweight,9.0,8.0,9.0,0.5005754403215862,9.0,2.0
+UFC media,Bantamweight,david martinez,David Martinez,8,8.0,,2026-11-24,David Martinez,Bantamweight,11.0,7.0,12.0,0.4683222654766714,11.0,3.0
+UFC media,Bantamweight,aiemann zahabi,Aiemann Zahabi,9,9.0,,2026-11-24,Aiemann Zahabi,Bantamweight,14.0,13.0,17.0,0.3158134656457632,14.0,5.0
+UFC media,Bantamweight,raul rosas jr,Raul Rosas Jr.,10,10.0,,2026-11-24,Raul Rosas Jr.,Bantamweight,10.0,9.0,10.0,0.4986164129186209,10.0,0.0
+UFC media,Bantamweight,marlon vera,Marlon Vera,11,11.0,,2026-11-24,Marlon Vera,Bantamweight,58.0,46.0,66.0,-0.1453996617590889,58.0,47.0
+UFC media,Bantamweight,deiveson figueiredo,Deiveson Figueiredo,12,12.0,,2026-11-24,Deiveson Figueiredo,Bantamweight,47.0,47.0,50.0,-0.0758747155104729,47.0,35.0
+UFC media,Bantamweight,marcus mcghee,Marcus McGhee,12,13.0,,2026-11-24,Marcus McGhee,Bantamweight,7.0,7.0,8.0,0.5178359469856537,7.0,-6.0
+UFC media,Bantamweight,raoni barcelos,Raoni Barcelos,14,14.0,,2026-11-24,Raoni Barcelos,Bantamweight,15.0,11.0,15.0,0.3029099094986577,15.0,1.0
+UFC media,Bantamweight,bryce mitchell,Bryce Mitchell,15,15.0,,2026-11-24,Bryce Mitchell,Bantamweight,17.0,16.0,17.0,0.265310021717241,17.0,2.0
 UFC media,Featherweight,alexander volkanovski,Alexander Volkanovski,0,,title holder,,Alexander Volkanovski,Featherweight,,0.0,0.0,1.8225126039852333,,
-UFC media,Featherweight,movsar evloev,Movsar Evloev,1,1.0,,2026-10-31,Movsar Evloev,Featherweight,4.0,4.0,4.0,0.8901667218365394,4.0,3.0
-UFC media,Featherweight,diego lopes,Diego Lopes,2,2.0,,2026-10-31,Diego Lopes,Featherweight,3.0,3.0,3.0,0.7936006613952433,3.0,1.0
-UFC media,Featherweight,lerone murphy,Lerone Murphy,3,3.0,,2026-10-31,Lerone Murphy,Featherweight,7.0,5.0,7.0,0.659910665265898,7.0,4.0
-UFC media,Featherweight,aljamain sterling,Aljamain Sterling,4,4.0,,2026-10-31,Aljamain Sterling,Featherweight,2.0,2.0,2.0,1.4510265155660196,2.0,-2.0
-UFC media,Featherweight,jean silva,Jean Silva,5,5.0,,2026-10-31,Jean Silva,Featherweight,5.0,5.0,7.0,0.6818876697296132,5.0,0.0
-UFC media,Featherweight,yair rodriguez,Yair Rodriguez,6,6.0,,2026-10-31,,,,,,,,
-UFC media,Featherweight,arnold allen,Arnold Allen,7,7.0,,2026-10-31,Arnold Allen,Featherweight,9.0,8.0,9.0,0.5058752456817651,9.0,2.0
-UFC media,Featherweight,youssef zalal,Youssef Zalal,8,8.0,,2026-10-31,Youssef Zalal,Featherweight,8.0,8.0,11.0,0.5073086667156366,8.0,0.0
-UFC media,Featherweight,kevin vallejos,Kevin Vallejos,9,9.0,,2026-10-31,Kevin Vallejos,Featherweight,1.0,1.0,1.0,0.7539099768042342,1.0,-8.0
-UFC media,Featherweight,steve garcia,Steve Garcia,10,10.0,,2026-10-31,Steve Garcia,Featherweight,6.0,5.0,6.0,0.6747400202556428,6.0,-4.0
-UFC media,Featherweight,aaron pico,Aaron Pico,11,11.0,,2026-10-31,Aaron Pico,Featherweight,33.0,33.0,34.0,0.0450895211648418,33.0,22.0
-UFC media,Featherweight,melquizael costa,Melquizael Costa,12,12.0,,2026-10-31,Melquizael Costa,Featherweight,20.0,19.0,21.0,0.205447101450927,20.0,8.0
-UFC media,Featherweight,brian ortega,Brian Ortega,13,13.0,,2026-10-31,,,,,,,,
-UFC media,Featherweight,patricio freire,Patricio Pitbull,14,14.0,,2026-10-31,Patricio Pitbull,Featherweight,43.0,42.0,46.0,-0.0709133913765393,43.0,29.0
-UFC media,Featherweight,patricio freire,Patricio Pitbull,14,14.0,,2026-10-31,Patricio Freire,Featherweight,51.0,46.0,55.0,-0.1127060579823178,51.0,37.0
-UFC media,Featherweight,david onama,David Onama,15,15.0,,2026-10-31,David Onama,Featherweight,22.0,22.0,22.0,0.1890240787804828,22.0,7.0
+UFC media,Featherweight,diego lopes,Diego Lopes,1,1.0,,2026-11-24,Diego Lopes,Featherweight,3.0,3.0,3.0,0.7936006613952433,3.0,2.0
+UFC media,Featherweight,movsar evloev,Movsar Evloev,1,2.0,,2026-11-24,Movsar Evloev,Featherweight,4.0,4.0,4.0,0.8901667218365394,4.0,2.0
+UFC media,Featherweight,lerone murphy,Lerone Murphy,3,3.0,,2026-11-24,Lerone Murphy,Featherweight,7.0,5.0,7.0,0.659910665265898,7.0,4.0
+UFC media,Featherweight,jean silva,Jean Silva,4,4.0,,2026-11-24,Jean Silva,Featherweight,5.0,5.0,7.0,0.6818876697296132,5.0,1.0
+UFC media,Featherweight,kevin vallejos,Kevin Vallejos,5,5.0,,2026-11-24,Kevin Vallejos,Featherweight,1.0,1.0,1.0,0.7539099768042342,1.0,-4.0
+UFC media,Featherweight,aljamain sterling,Aljamain Sterling,6,6.0,,2026-11-24,Aljamain Sterling,Featherweight,2.0,2.0,2.0,1.4510265155660196,2.0,-4.0
+UFC media,Featherweight,arnold allen,Arnold Allen,7,7.0,,2026-11-24,Arnold Allen,Featherweight,9.0,8.0,9.0,0.5058752456817651,9.0,2.0
+UFC media,Featherweight,yair rodriguez,Yair Rodriguez,8,8.0,,2026-11-24,,,,,,,,
+UFC media,Featherweight,youssef zalal,Youssef Zalal,9,9.0,,2026-11-24,Youssef Zalal,Featherweight,8.0,8.0,11.0,0.5073086667156366,8.0,-1.0
+UFC media,Featherweight,steve garcia,Steve Garcia,10,10.0,,2026-11-24,Steve Garcia,Featherweight,6.0,5.0,6.0,0.6747400202556428,6.0,-4.0
+UFC media,Featherweight,aaron pico,Aaron Pico,11,11.0,,2026-11-24,Aaron Pico,Featherweight,33.0,33.0,34.0,0.0450895211648418,33.0,22.0
+UFC media,Featherweight,patricio freire,Patricio Pitbull,12,12.0,,2026-11-24,Patricio Pitbull,Featherweight,43.0,42.0,46.0,-0.0709133913765393,43.0,31.0
+UFC media,Featherweight,patricio freire,Patricio Pitbull,12,12.0,,2026-11-24,Patricio Freire,Featherweight,51.0,46.0,55.0,-0.1127060579823178,51.0,39.0
+UFC media,Featherweight,pat sabatini,Pat Sabatini,13,13.0,,2026-11-24,Pat Sabatini,Featherweight,10.0,9.0,10.0,0.443000848411688,10.0,-3.0
+UFC media,Featherweight,david onama,David Onama,14,14.0,,2026-11-24,David Onama,Featherweight,22.0,22.0,22.0,0.1890240787804828,22.0,8.0
+UFC media,Featherweight,josh emmett,Josh Emmett,15,15.0,,2026-11-24,Josh Emmett,Featherweight,77.0,73.0,78.0,-0.412037471223393,77.0,62.0
 UFC media,Lightweight,justin gaethje,Justin Gaethje,0,,title holder,,Justin Gaethje,Lightweight,,0.0,0.0,1.2665530317915716,,
-UFC media,Lightweight,ilia topuria,Ilia Topuria,1,1.0,,2026-10-31,Ilia Topuria,Lightweight,3.0,3.0,3.0,1.3096569889120553,3.0,2.0
-UFC media,Lightweight,arman tsarukyan,Arman Tsarukyan,2,2.0,,2026-10-31,Arman Tsarukyan,Lightweight,4.0,4.0,4.0,1.1822380624109634,4.0,2.0
-UFC media,Lightweight,charles oliveira,Charles Oliveira,3,3.0,,2026-10-31,Charles Oliveira,Lightweight,1.0,1.0,1.0,1.5477107487534552,1.0,-2.0
-UFC media,Lightweight,max holloway,Max Holloway,4,4.0,,2026-10-31,Max Holloway,Lightweight,2.0,2.0,2.0,1.579090343170404,2.0,-2.0
-UFC media,Lightweight,paddy pimblett,Paddy Pimblett,5,5.0,,2026-10-31,Paddy Pimblett,Lightweight,5.0,5.0,5.0,0.7678972004321728,5.0,0.0
-UFC media,Lightweight,benoit saint denis,Benoît Saint Denis,6,6.0,,2026-10-31,Benoit Saint Denis,Lightweight,7.0,7.0,7.0,0.6414640561530125,7.0,1.0
-UFC media,Lightweight,quillan salkilld,Quillan Salkilld,7,7.0,,2026-10-31,Quillan Salkilld,Lightweight,6.0,6.0,8.0,0.6497648092478204,6.0,-1.0
-UFC media,Lightweight,mauricio ruffy,Mauricio Ruffy,8,8.0,,2026-10-31,Mauricio Ruffy,Lightweight,11.0,11.0,16.0,0.2551352129509646,11.0,3.0
-UFC media,Lightweight,salahdine parnasse,Salahdine Parnasse,9,9.0,,2026-10-31,Salahdine Parnasse,Lightweight,25.0,18.0,34.0,0.143476711710051,25.0,16.0
-UFC media,Lightweight,mateusz gamrot,Mateusz Gamrot,10,10.0,,2026-10-31,Mateusz Gamrot,Lightweight,9.0,9.0,9.0,0.4703541523940054,9.0,-1.0
-UFC media,Lightweight,rafael fiziev,Rafael Fiziev,11,11.0,,2026-10-31,Rafael Fiziev,Lightweight,12.0,12.0,17.0,0.2880080506840774,12.0,1.0
-UFC media,Lightweight,renato moicano,Renato Moicano,12,12.0,,2026-10-31,Renato Moicano,Lightweight,15.0,14.0,16.0,0.2546564309092997,15.0,3.0
-UFC media,Lightweight,tom nolan,Tom Nolan,13,13.0,,2026-10-31,Tom Nolan,Lightweight,13.0,12.0,13.0,0.283822613734654,13.0,0.0
-UFC media,Lightweight,dan hooker,Dan Hooker,14,14.0,,2026-10-31,Dan Hooker,Lightweight,26.0,21.0,28.0,0.1534996304362193,26.0,12.0
-UFC media,Lightweight,beneil dariush,Beneil Dariush,15,15.0,,2026-10-31,Beneil Dariush,Lightweight,62.0,59.0,70.0,-0.198584443817921,62.0,47.0
+UFC media,Lightweight,ilia topuria,Ilia Topuria,1,1.0,,2026-11-24,Ilia Topuria,Lightweight,3.0,3.0,3.0,1.3096569889120553,3.0,2.0
+UFC media,Lightweight,arman tsarukyan,Arman Tsarukyan,2,2.0,,2026-11-24,Arman Tsarukyan,Lightweight,4.0,4.0,4.0,1.1822380624109634,4.0,2.0
+UFC media,Lightweight,charles oliveira,Charles Oliveira,3,3.0,,2026-11-24,Charles Oliveira,Lightweight,1.0,1.0,1.0,1.5477107487534552,1.0,-2.0
+UFC media,Lightweight,max holloway,Max Holloway,4,4.0,,2026-11-24,Max Holloway,Lightweight,2.0,2.0,2.0,1.579090343170404,2.0,-2.0
+UFC media,Lightweight,paddy pimblett,Paddy Pimblett,5,5.0,,2026-11-24,Paddy Pimblett,Lightweight,5.0,5.0,5.0,0.7678972004321728,5.0,0.0
+UFC media,Lightweight,benoit saint denis,Benoît Saint Denis,6,6.0,,2026-11-24,Benoit Saint Denis,Lightweight,7.0,7.0,7.0,0.6414640561530125,7.0,1.0
+UFC media,Lightweight,quillan salkilld,Quillan Salkilld,7,7.0,,2026-11-24,Quillan Salkilld,Lightweight,6.0,6.0,8.0,0.6497648092478204,6.0,-1.0
+UFC media,Lightweight,mauricio ruffy,Mauricio Ruffy,8,8.0,,2026-11-24,Mauricio Ruffy,Lightweight,11.0,11.0,16.0,0.2551352129509646,11.0,3.0
+UFC media,Lightweight,salahdine parnasse,Salahdine Parnasse,9,9.0,,2026-11-24,Salahdine Parnasse,Lightweight,25.0,18.0,34.0,0.143476711710051,25.0,16.0
+UFC media,Lightweight,mateusz gamrot,Mateusz Gamrot,10,10.0,,2026-11-24,Mateusz Gamrot,Lightweight,9.0,9.0,9.0,0.4703541523940054,9.0,-1.0
+UFC media,Lightweight,rafael fiziev,Rafael Fiziev,11,11.0,,2026-11-24,Rafael Fiziev,Lightweight,12.0,12.0,17.0,0.2880080506840774,12.0,1.0
+UFC media,Lightweight,tom nolan,Tom Nolan,12,12.0,,2026-11-24,Tom Nolan,Lightweight,13.0,12.0,13.0,0.283822613734654,13.0,1.0
+UFC media,Lightweight,renato moicano,Renato Moicano,13,13.0,,2026-11-24,Renato Moicano,Lightweight,15.0,14.0,16.0,0.2546564309092997,15.0,2.0
+UFC media,Lightweight,dan hooker,Dan Hooker,14,14.0,,2026-11-24,Dan Hooker,Lightweight,26.0,21.0,28.0,0.1534996304362193,26.0,12.0
+UFC media,Lightweight,grant dawson,Grant Dawson,15,15.0,,2026-11-24,Grant Dawson,Lightweight,8.0,6.0,8.0,0.6092607407363203,8.0,-7.0
 UFC media,Welterweight,islam makhachev,Islam Makhachev,0,,title holder,,Islam Makhachev,Welterweight,,0.0,0.0,1.4940776640781162,,
-UFC media,Welterweight,ian machado garry,Ian Machado Garry,1,1.0,,2026-10-31,Ian Machado Garry,Welterweight,4.0,4.0,4.0,0.7271132635247401,4.0,3.0
-UFC media,Welterweight,carlos prates,Carlos Prates,2,2.0,,2026-10-31,Carlos Prates,Welterweight,3.0,1.0,3.0,0.7388856354885637,3.0,1.0
-UFC media,Welterweight,michael morales,Michael Morales,3,3.0,,2026-10-31,Michael Morales,Welterweight,1.0,1.0,2.0,0.6396625828729264,1.0,-2.0
-UFC media,Welterweight,jack della maddalena,Jack Della Maddalena,4,4.0,,2026-10-31,Jack Della Maddalena,Welterweight,5.0,5.0,6.0,0.513695333043417,5.0,1.0
-UFC media,Welterweight,gabriel bonfim,Gabriel Bonfim,5,5.0,,2026-10-31,Gabriel Bonfim,Welterweight,6.0,5.0,6.0,0.5263216323638263,6.0,1.0
-UFC media,Welterweight,sean brady,Sean Brady,6,6.0,,2026-10-31,Sean Brady,Welterweight,2.0,2.0,3.0,0.7397852924790513,2.0,-4.0
-UFC media,Welterweight,belal muhammad,Belal Muhammad,7,7.0,,2026-10-31,Belal Muhammad,Welterweight,7.0,7.0,7.0,0.5274893228614199,7.0,0.0
-UFC media,Welterweight,leon edwards,Leon Edwards,8,8.0,,2026-10-31,Leon Edwards,Welterweight,8.0,8.0,8.0,0.496688831388374,8.0,0.0
-UFC media,Welterweight,mike malott,Mike Malott,9,9.0,,2026-10-31,Mike Malott,Welterweight,9.0,9.0,10.0,0.4361958611346807,9.0,0.0
-UFC media,Welterweight,kamaru usman,Kamaru Usman,9,10.0,,2026-10-31,Kamaru Usman,Welterweight,11.0,11.0,11.0,0.3737963168724587,11.0,1.0
-UFC media,Welterweight,yaroslav amosov,Yaroslav Amosov,11,11.0,,2026-10-31,Yaroslav Amosov,Welterweight,14.0,14.0,21.0,0.2317858399319658,14.0,3.0
-UFC media,Welterweight,uros medic,Uroš Medić,12,12.0,,2026-10-31,Uros Medic,Welterweight,13.0,13.0,14.0,0.3022368952313022,13.0,1.0
-UFC media,Welterweight,joaquin buckley,Joaquin Buckley,13,13.0,,2026-10-31,Joaquin Buckley,Welterweight,22.0,21.0,23.0,0.1867183174194971,22.0,9.0
-UFC media,Welterweight,daniel rodriguez,Daniel Rodriguez,14,14.0,,2026-10-31,Daniel Rodriguez,Welterweight,17.0,15.0,17.0,0.2576590854138996,17.0,3.0
-UFC media,Welterweight,kevin holland,Kevin Holland,15,15.0,,2026-10-31,Kevin Holland,Welterweight,23.0,16.900000000000002,28.0,0.1853372124502514,23.0,8.0
+UFC media,Welterweight,ian machado garry,Ian Machado Garry,1,1.0,,2026-11-24,Ian Machado Garry,Welterweight,4.0,4.0,4.0,0.7271132635247401,4.0,3.0
+UFC media,Welterweight,carlos prates,Carlos Prates,2,2.0,,2026-11-24,Carlos Prates,Welterweight,3.0,1.0,3.0,0.7388856354885637,3.0,1.0
+UFC media,Welterweight,michael morales,Michael Morales,3,3.0,,2026-11-24,Michael Morales,Welterweight,1.0,1.0,2.0,0.6396625828729264,1.0,-2.0
+UFC media,Welterweight,jack della maddalena,Jack Della Maddalena,4,4.0,,2026-11-24,Jack Della Maddalena,Welterweight,5.0,5.0,6.0,0.513695333043417,5.0,1.0
+UFC media,Welterweight,gabriel bonfim,Gabriel Bonfim,5,5.0,,2026-11-24,Gabriel Bonfim,Welterweight,6.0,5.0,6.0,0.5263216323638263,6.0,1.0
+UFC media,Welterweight,sean brady,Sean Brady,6,6.0,,2026-11-24,Sean Brady,Welterweight,2.0,2.0,3.0,0.7397852924790513,2.0,-4.0
+UFC media,Welterweight,belal muhammad,Belal Muhammad,7,7.0,,2026-11-24,Belal Muhammad,Welterweight,7.0,7.0,7.0,0.5274893228614199,7.0,0.0
+UFC media,Welterweight,leon edwards,Leon Edwards,8,8.0,,2026-11-24,Leon Edwards,Welterweight,8.0,8.0,8.0,0.496688831388374,8.0,0.0
+UFC media,Welterweight,mike malott,Mike Malott,9,9.0,,2026-11-24,Mike Malott,Welterweight,9.0,9.0,10.0,0.4361958611346807,9.0,0.0
+UFC media,Welterweight,kamaru usman,Kamaru Usman,10,10.0,,2026-11-24,Kamaru Usman,Welterweight,11.0,11.0,11.0,0.3737963168724587,11.0,1.0
+UFC media,Welterweight,uros medic,Uroš Medić,11,11.0,,2026-11-24,Uros Medic,Welterweight,13.0,13.0,14.0,0.3022368952313022,13.0,2.0
+UFC media,Welterweight,yaroslav amosov,Yaroslav Amosov,12,12.0,,2026-11-24,Yaroslav Amosov,Welterweight,14.0,14.0,21.0,0.2317858399319658,14.0,2.0
+UFC media,Welterweight,joaquin buckley,Joaquin Buckley,13,13.0,,2026-11-24,Joaquin Buckley,Welterweight,22.0,21.0,23.0,0.1867183174194971,22.0,9.0
+UFC media,Welterweight,kevin holland,Kevin Holland,14,14.0,,2026-11-24,Kevin Holland,Welterweight,23.0,16.900000000000002,28.0,0.1853372124502514,23.0,9.0
+UFC media,Welterweight,daniel rodriguez,Daniel Rodriguez,15,15.0,,2026-11-24,Daniel Rodriguez,Welterweight,17.0,15.0,17.0,0.2576590854138996,17.0,2.0
 UFC media,Middleweight,sean strickland,Sean Strickland,0,,title holder,,Sean Strickland,Middleweight,,0.0,0.0,1.004078961257044,,
-UFC media,Middleweight,khamzat chimaev,Khamzat Chimaev,1,1.0,,2026-10-31,Khamzat Chimaev,Middleweight,1.0,1.0,1.0,0.9810656494321328,1.0,0.0
-UFC media,Middleweight,dricus du plessis,Dricus Du Plessis,2,2.0,,2026-10-31,Dricus Du Plessis,Middleweight,2.0,2.0,2.0,1.1685825788960331,2.0,0.0
-UFC media,Middleweight,nassourdine imavov,Nassourdine Imavov,3,3.0,,2026-10-31,Nassourdine Imavov,Middleweight,4.0,3.0,4.0,0.873467999899157,4.0,1.0
-UFC media,Middleweight,brendan allen,Brendan Allen,4,4.0,,2026-10-31,Brendan Allen,Middleweight,3.0,3.0,4.0,0.9011529751999474,3.0,-1.0
-UFC media,Middleweight,caio borralho,Caio Borralho,5,5.0,,2026-10-31,Caio Borralho,Middleweight,9.0,6.0,9.0,0.5542154518444643,9.0,4.0
-UFC media,Middleweight,joe pyfer,Joe Pyfer,6,6.0,,2026-10-31,Joe Pyfer,Middleweight,6.0,6.0,7.0,0.5929155761440951,6.0,0.0
-UFC media,Middleweight,gregory rodrigues,Gregory Rodrigues,7,7.0,,2026-10-31,Gregory Rodrigues,Middleweight,7.0,7.0,8.0,0.5769625990214302,7.0,0.0
-UFC media,Middleweight,anthony hernandez,Anthony Hernandez,8,8.0,,2026-10-31,Anthony Hernandez,Middleweight,8.0,8.0,9.0,0.5635283314778776,8.0,0.0
-UFC media,Middleweight,israel adesanya,Israel Adesanya,9,9.0,,2026-10-31,Israel Adesanya,Middleweight,25.0,18.0,31.0,0.1213321889920362,25.0,16.0
-UFC media,Middleweight,christian leroy duncan,Christian Leroy Duncan,10,10.0,,2026-10-31,Christian Leroy Duncan,Middleweight,10.0,10.0,10.0,0.5022385322751464,10.0,0.0
-UFC media,Middleweight,abus magomedov,Abus Magomedov,11,11.0,,2026-10-31,Abus Magomedov,Middleweight,12.0,12.0,13.0,0.3027351941040124,12.0,1.0
-UFC media,Middleweight,jared cannonier,Jared Cannonier,12,12.0,,2026-10-31,Jared Cannonier,Middleweight,67.0,66.0,67.0,-0.4646086445746075,67.0,55.0
-UFC media,Middleweight,ikram aliskerov,Ikram Aliskerov,13,13.0,,2026-10-31,Ikram Aliskerov,Middleweight,11.0,11.0,11.0,0.3777545277182946,11.0,-2.0
-UFC media,Middleweight,bo nickal,Bo Nickal,14,14.0,,2026-10-31,Bo Nickal,Middleweight,14.0,13.0,15.0,0.273766163111982,14.0,0.0
-UFC media,Middleweight,shara magomedov,Shara Magomedov,15,15.0,,2026-10-31,Shara Magomedov,Middleweight,18.0,18.0,20.0,0.2208961613422127,18.0,3.0
+UFC media,Middleweight,khamzat chimaev,Khamzat Chimaev,1,1.0,,2026-11-24,Khamzat Chimaev,Middleweight,1.0,1.0,1.0,0.9810656494321328,1.0,0.0
+UFC media,Middleweight,dricus du plessis,Dricus Du Plessis,2,2.0,,2026-11-24,Dricus Du Plessis,Middleweight,2.0,2.0,2.0,1.1685825788960331,2.0,0.0
+UFC media,Middleweight,nassourdine imavov,Nassourdine Imavov,3,3.0,,2026-11-24,Nassourdine Imavov,Middleweight,4.0,3.0,4.0,0.873467999899157,4.0,1.0
+UFC media,Middleweight,brendan allen,Brendan Allen,4,4.0,,2026-11-24,Brendan Allen,Middleweight,3.0,3.0,4.0,0.9011529751999474,3.0,-1.0
+UFC media,Middleweight,caio borralho,Caio Borralho,5,5.0,,2026-11-24,Caio Borralho,Middleweight,9.0,6.0,9.0,0.5542154518444643,9.0,4.0
+UFC media,Middleweight,joe pyfer,Joe Pyfer,6,6.0,,2026-11-24,Joe Pyfer,Middleweight,6.0,6.0,7.0,0.5929155761440951,6.0,0.0
+UFC media,Middleweight,gregory rodrigues,Gregory Rodrigues,7,7.0,,2026-11-24,Gregory Rodrigues,Middleweight,7.0,7.0,8.0,0.5769625990214302,7.0,0.0
+UFC media,Middleweight,anthony hernandez,Anthony Hernandez,8,8.0,,2026-11-24,Anthony Hernandez,Middleweight,8.0,8.0,9.0,0.5635283314778776,8.0,0.0
+UFC media,Middleweight,israel adesanya,Israel Adesanya,9,9.0,,2026-11-24,Israel Adesanya,Middleweight,25.0,18.0,31.0,0.1213321889920362,25.0,16.0
+UFC media,Middleweight,christian leroy duncan,Christian Leroy Duncan,10,10.0,,2026-11-24,Christian Leroy Duncan,Middleweight,10.0,10.0,10.0,0.5022385322751464,10.0,0.0
+UFC media,Middleweight,ikram aliskerov,Ikram Aliskerov,11,11.0,,2026-11-24,Ikram Aliskerov,Middleweight,11.0,11.0,11.0,0.3777545277182946,11.0,0.0
+UFC media,Middleweight,abus magomedov,Abus Magomedov,12,12.0,,2026-11-24,Abus Magomedov,Middleweight,12.0,12.0,13.0,0.3027351941040124,12.0,0.0
+UFC media,Middleweight,bo nickal,Bo Nickal,13,13.0,,2026-11-24,Bo Nickal,Middleweight,14.0,13.0,15.0,0.273766163111982,14.0,1.0
+UFC media,Middleweight,shara magomedov,Shara Magomedov,14,14.0,,2026-11-24,Shara Magomedov,Middleweight,18.0,18.0,20.0,0.2208961613422127,18.0,4.0
+UFC media,Middleweight,jared cannonier,Jared Cannonier,15,15.0,,2026-11-24,Jared Cannonier,Middleweight,67.0,66.0,67.0,-0.4646086445746075,67.0,52.0
 UFC media,Light Heavyweight,carlos ulberg,Carlos Ulberg,0,,title holder,,Carlos Ulberg,Light Heavyweight,,0.0,0.0,0.8038904897098098,,
-UFC media,Light Heavyweight,magomed ankalaev,Magomed Ankalaev,1,1.0,,2026-10-31,Magomed Ankalaev,Light Heavyweight,1.0,1.0,1.0,0.9509372182846209,1.0,0.0
-UFC media,Light Heavyweight,jiri prochazka,Jiří Procházka,2,2.0,,2026-10-31,Jiri Prochazka,Light Heavyweight,5.0,5.0,5.0,0.5022818632884316,5.0,3.0
-UFC media,Light Heavyweight,alex pereira,Alex Pereira,3,3.0,,2026-10-31,Alex Pereira,Heavyweight,4.0,4.0,4.0,1.1568946862284482,,
-UFC media,Light Heavyweight,khalil rountree jr,Khalil Rountree Jr.,4,4.0,,2026-10-31,Khalil Rountree Jr.,Light Heavyweight,8.0,8.0,11.0,0.3824528670906098,8.0,4.0
-UFC media,Light Heavyweight,navajo stirling,Navajo Stirling,5,5.0,,2026-10-31,Navajo Stirling,Light Heavyweight,3.0,3.0,3.0,0.6664532894401776,3.0,-2.0
-UFC media,Light Heavyweight,paulo costa,Paulo Costa,6,6.0,,2026-10-31,Paulo Costa,Light Heavyweight,2.0,2.0,2.0,0.7058439225331453,2.0,-4.0
-UFC media,Light Heavyweight,dominick reyes,Dominick Reyes,7,7.0,,2026-10-31,Dominick Reyes,Light Heavyweight,4.0,4.0,4.0,0.5878004306420724,4.0,-3.0
-UFC media,Light Heavyweight,bogdan guskov,Bogdan Guskov,8,8.0,,2026-10-31,Bogdan Guskov,Light Heavyweight,7.0,7.0,7.0,0.4263185645329125,7.0,-1.0
-UFC media,Light Heavyweight,jan blachowicz,Jan Błachowicz,9,9.0,,2026-10-31,Jan Blachowicz,Light Heavyweight,26.0,25.0,26.0,-0.0621304660192847,26.0,17.0
-UFC media,Light Heavyweight,azamat murzakanov,Azamat Murzakanov,10,10.0,,2026-10-31,Azamat Murzakanov,Light Heavyweight,10.0,9.0,11.0,0.3318135443029749,10.0,0.0
-UFC media,Light Heavyweight,robert whittaker,Robert Whittaker,11,11.0,,2026-10-31,Robert Whittaker,Middleweight,5.0,5.0,5.0,0.7588192999550731,,
-UFC media,Light Heavyweight,abdul rakhman yakhyaev,Abdul Rakhman Yakhyaev,12,12.0,,2026-10-31,Abdul Rakhman Yakhyaev,Light Heavyweight,9.0,8.0,9.0,0.3647643754179738,9.0,-3.0
-UFC media,Light Heavyweight,alonzo menifield,Alonzo Menifield,13,13.0,,2026-10-31,Alonzo Menifield,Light Heavyweight,12.0,12.0,20.0,0.0464358595423597,12.0,-1.0
-UFC media,Light Heavyweight,reinier de ridder,Reinier de Ridder,14,14.0,,2026-10-31,Reinier de Ridder,Light Heavyweight,11.0,10.0,11.0,0.3254843324076752,11.0,-3.0
-UFC media,Light Heavyweight,nikita krylov,Nikita Krylov,15,15.0,,2026-10-31,Nikita Krylov,Light Heavyweight,44.0,43.0,45.0,-0.492648284307559,44.0,29.0
+UFC media,Light Heavyweight,magomed ankalaev,Magomed Ankalaev,1,1.0,,2026-11-24,Magomed Ankalaev,Light Heavyweight,1.0,1.0,1.0,0.9509372182846209,1.0,0.0
+UFC media,Light Heavyweight,navajo stirling,Navajo Stirling,2,2.0,,2026-11-24,Navajo Stirling,Light Heavyweight,3.0,3.0,3.0,0.6664532894401776,3.0,1.0
+UFC media,Light Heavyweight,jiri prochazka,Jiří Procházka,3,3.0,,2026-11-24,Jiri Prochazka,Light Heavyweight,5.0,5.0,5.0,0.5022818632884316,5.0,2.0
+UFC media,Light Heavyweight,alex pereira,Alex Pereira,4,4.0,,2026-11-24,Alex Pereira,Heavyweight,4.0,4.0,4.0,1.1568946862284482,,
+UFC media,Light Heavyweight,khalil rountree jr,Khalil Rountree Jr.,5,5.0,,2026-11-24,Khalil Rountree Jr.,Light Heavyweight,8.0,8.0,11.0,0.3824528670906098,8.0,3.0
+UFC media,Light Heavyweight,dominick reyes,Dominick Reyes,6,6.0,,2026-11-24,Dominick Reyes,Light Heavyweight,4.0,4.0,4.0,0.5878004306420724,4.0,-2.0
+UFC media,Light Heavyweight,paulo costa,Paulo Costa,7,7.0,,2026-11-24,Paulo Costa,Light Heavyweight,2.0,2.0,2.0,0.7058439225331453,2.0,-5.0
+UFC media,Light Heavyweight,bogdan guskov,Bogdan Guskov,8,8.0,,2026-11-24,Bogdan Guskov,Light Heavyweight,7.0,7.0,7.0,0.4263185645329125,7.0,-1.0
+UFC media,Light Heavyweight,azamat murzakanov,Azamat Murzakanov,9,9.0,,2026-11-24,Azamat Murzakanov,Light Heavyweight,10.0,9.0,11.0,0.3318135443029749,10.0,1.0
+UFC media,Light Heavyweight,robert whittaker,Robert Whittaker,10,10.0,,2026-11-24,Robert Whittaker,Middleweight,5.0,5.0,5.0,0.7588192999550731,,
+UFC media,Light Heavyweight,jan blachowicz,Jan Błachowicz,11,11.0,,2026-11-24,Jan Blachowicz,Light Heavyweight,26.0,25.0,26.0,-0.0621304660192847,26.0,15.0
+UFC media,Light Heavyweight,abdul rakhman yakhyaev,Abdul Rakhman Yakhyaev,12,12.0,,2026-11-24,Abdul Rakhman Yakhyaev,Light Heavyweight,9.0,8.0,9.0,0.3647643754179738,9.0,-3.0
+UFC media,Light Heavyweight,alonzo menifield,Alonzo Menifield,13,13.0,,2026-11-24,Alonzo Menifield,Light Heavyweight,12.0,12.0,20.0,0.0464358595423597,12.0,-1.0
+UFC media,Light Heavyweight,reinier de ridder,Reinier de Ridder,14,14.0,,2026-11-24,Reinier de Ridder,Light Heavyweight,11.0,10.0,11.0,0.3254843324076752,11.0,-3.0
+UFC media,Light Heavyweight,nikita krylov,Nikita Krylov,15,15.0,,2026-11-24,Nikita Krylov,Light Heavyweight,44.0,43.0,45.0,-0.492648284307559,44.0,29.0
 UFC media,Heavyweight,ciryl gane,Ciryl Gane,0,,title holder,,,,,,,,,
-UFC media,Heavyweight,tom aspinall,Tom Aspinall,1,1.0,,2026-10-31,Tom Aspinall,Heavyweight,,0.0,0.0,0.843353280806867,,
-UFC media,Heavyweight,alexander volkov,Alexander Volkov,2,2.0,,2026-10-31,Alexander Volkov,Heavyweight,1.0,1.0,1.0,1.1514751523306996,1.0,-1.0
-UFC media,Heavyweight,sergei pavlovich,Sergei Pavlovich,3,3.0,,2026-10-31,Sergei Pavlovich,Heavyweight,2.0,2.0,2.0,0.7085965937405951,2.0,-1.0
-UFC media,Heavyweight,josh hokit,Josh Hokit,4,4.0,,2026-10-31,Josh Hokit,Heavyweight,5.0,5.0,5.0,0.5177366019542404,5.0,1.0
-UFC media,Heavyweight,curtis blaydes,Curtis Blaydes,5,5.0,,2026-10-31,Curtis Blaydes,Heavyweight,6.0,6.0,6.0,0.8107002719355825,6.0,1.0
-UFC media,Heavyweight,waldo cortes acosta,Waldo Cortes Acosta,6,6.0,,2026-10-31,Waldo Cortes Acosta,Heavyweight,7.0,7.0,7.0,0.4597367350599768,7.0,1.0
-UFC media,Heavyweight,rizvan kuniev,Rizvan Kuniev,7,7.0,,2026-10-31,Rizvan Kuniev,Heavyweight,12.0,12.0,13.0,0.2929800322279021,12.0,5.0
-UFC media,Heavyweight,vitor petrino,Vitor Petrino,8,8.0,,2026-10-31,Vitor Petrino,Heavyweight,13.0,11.0,13.0,0.2627089573912914,13.0,5.0
-UFC media,Heavyweight,serghei spivac,Serghei Spivac,9,9.0,,2026-10-31,Serghei Spivac,Heavyweight,23.0,21.0,24.0,-0.0020593073391473,23.0,14.0
-UFC media,Heavyweight,ante delija,Ante Delija,10,10.0,,2026-10-31,Ante Delija,Heavyweight,29.0,28.0,29.0,-0.072995070456425,29.0,19.0
-UFC media,Heavyweight,valter walker,Valter Walker,11,11.0,,2026-10-31,Valter Walker,Heavyweight,9.0,8.0,9.0,0.3598812610819147,9.0,-2.0
-UFC media,Heavyweight,derrick lewis,Derrick Lewis,12,12.0,,2026-10-31,Derrick Lewis,Heavyweight,8.0,8.0,12.0,0.365614776389663,8.0,-4.0
-UFC media,Heavyweight,tyrell fortune,Tyrell Fortune,12,13.0,,2026-10-31,Tyrell Fortune,Heavyweight,25.0,25.0,33.0,-0.0995101641916085,25.0,12.0
-UFC media,Heavyweight,aleksandar rakic,Aleksandar Rakić,14,14.0,,2026-10-31,Aleksandar Rakic,Light Heavyweight,32.0,32.0,35.0,-0.2117707901098801,,
-UFC media,Heavyweight,mario pinto,Mario Pinto,15,15.0,,2026-10-31,Mario Pinto,Heavyweight,10.0,9.0,10.0,0.3324391818878355,10.0,-5.0
+UFC media,Heavyweight,tom aspinall,Tom Aspinall,1,1.0,,2026-11-24,Tom Aspinall,Heavyweight,,0.0,0.0,0.843353280806867,,
+UFC media,Heavyweight,alexander volkov,Alexander Volkov,2,2.0,,2026-11-24,Alexander Volkov,Heavyweight,1.0,1.0,1.0,1.1514751523306996,1.0,-1.0
+UFC media,Heavyweight,sergei pavlovich,Sergei Pavlovich,3,3.0,,2026-11-24,Sergei Pavlovich,Heavyweight,2.0,2.0,2.0,0.7085965937405951,2.0,-1.0
+UFC media,Heavyweight,josh hokit,Josh Hokit,4,4.0,,2026-11-24,Josh Hokit,Heavyweight,5.0,5.0,5.0,0.5177366019542404,5.0,1.0
+UFC media,Heavyweight,curtis blaydes,Curtis Blaydes,5,5.0,,2026-11-24,Curtis Blaydes,Heavyweight,6.0,6.0,6.0,0.8107002719355825,6.0,1.0
+UFC media,Heavyweight,johnny walker,Johnny Walker,6,6.0,,2026-11-24,Johnny Walker,Heavyweight,3.0,3.0,3.0,0.5476277514730117,3.0,-3.0
+UFC media,Heavyweight,rizvan kuniev,Rizvan Kuniev,7,7.0,,2026-11-24,Rizvan Kuniev,Heavyweight,12.0,12.0,13.0,0.2929800322279021,12.0,5.0
+UFC media,Heavyweight,waldo cortes acosta,Waldo Cortes Acosta,8,8.0,,2026-11-24,Waldo Cortes Acosta,Heavyweight,7.0,7.0,7.0,0.4597367350599768,7.0,-1.0
+UFC media,Heavyweight,vitor petrino,Vitor Petrino,9,9.0,,2026-11-24,Vitor Petrino,Heavyweight,13.0,11.0,13.0,0.2627089573912914,13.0,4.0
+UFC media,Heavyweight,serghei spivac,Serghei Spivac,10,10.0,,2026-11-24,Serghei Spivac,Heavyweight,23.0,21.0,24.0,-0.0020593073391473,23.0,13.0
+UFC media,Heavyweight,ante delija,Ante Delija,11,11.0,,2026-11-24,Ante Delija,Heavyweight,29.0,28.0,29.0,-0.072995070456425,29.0,18.0
+UFC media,Heavyweight,valter walker,Valter Walker,12,12.0,,2026-11-24,Valter Walker,Heavyweight,9.0,8.0,9.0,0.3598812610819147,9.0,-3.0
+UFC media,Heavyweight,tyrell fortune,Tyrell Fortune,13,13.0,,2026-11-24,Tyrell Fortune,Heavyweight,25.0,25.0,33.0,-0.0995101641916085,25.0,12.0
+UFC media,Heavyweight,derrick lewis,Derrick Lewis,14,14.0,,2026-11-24,Derrick Lewis,Heavyweight,8.0,8.0,12.0,0.365614776389663,8.0,-6.0
+UFC media,Heavyweight,aleksandar rakic,Aleksandar Rakić,15,15.0,,2026-11-24,Aleksandar Rakic,Light Heavyweight,32.0,32.0,35.0,-0.2117707901098801,,
 UFC media,Women's Strawweight,mackenzie dern,Mackenzie Dern,0,,title holder,,Mackenzie Dern,Women's Strawweight,,0.0,0.0,0.7622825666977529,,
-UFC media,Women's Strawweight,zhang weili,Zhang Weili,1,1.0,,2026-10-31,Zhang Weili,Women's Strawweight,1.0,1.0,1.0,0.9357333383339874,1.0,0.0
-UFC media,Women's Strawweight,tatiana suarez,Tatiana Suarez,2,2.0,,2026-10-31,Tatiana Suarez,Women's Strawweight,2.0,2.0,2.0,0.9086060742957888,2.0,0.0
-UFC media,Women's Strawweight,virna jandiroba,Virna Jandiroba,3,3.0,,2026-10-31,Virna Jandiroba,Women's Strawweight,3.0,3.0,3.0,0.7068398308344697,3.0,0.0
-UFC media,Women's Strawweight,denise gomes,Denise Gomes,4,4.0,,2026-10-31,Denise Gomes,Women's Strawweight,6.0,6.0,7.0,0.4405418004827542,6.0,2.0
-UFC media,Women's Strawweight,gillian robertson,Gillian Robertson,5,5.0,,2026-10-31,Gillian Robertson,Women's Strawweight,4.0,4.0,4.0,0.5209543841187929,4.0,-1.0
-UFC media,Women's Strawweight,yan xiaonan,Yan Xiaonan,6,6.0,,2026-10-31,Yan Xiaonan,Women's Strawweight,17.0,16.0,18.0,0.0648686663152877,17.0,11.0
-UFC media,Women's Strawweight,fatima kline,Fatima Kline,7,7.0,,2026-10-31,Fatima Kline,Women's Strawweight,7.0,6.0,9.0,0.4018660471866742,7.0,0.0
-UFC media,Women's Strawweight,loopy godinez,Loopy Godinez,8,8.0,,2026-10-31,Loopy Godinez,Women's Strawweight,8.0,7.0,9.0,0.4012120613287661,8.0,0.0
-UFC media,Women's Strawweight,alexia thainara,Alexia Thainara,9,9.0,,2026-10-31,Alexia Thainara,Women's Strawweight,9.0,8.0,9.0,0.3789831348523516,9.0,0.0
-UFC media,Women's Strawweight,tabatha ricci,Tabatha Ricci,10,10.0,,2026-10-31,Tabatha Ricci,Women's Strawweight,16.0,15.0,19.0,0.066173034463265,16.0,6.0
-UFC media,Women's Strawweight,jessica andrade,Jéssica Andrade,11,11.0,,2026-10-31,Jessica Andrade,Women's Strawweight,12.0,10.0,15.0,0.1595245145622233,12.0,1.0
-UFC media,Women's Strawweight,amanda lemos,Amanda Lemos,12,12.0,,2026-10-31,Amanda Lemos,Women's Strawweight,33.0,32.0,34.0,-0.2746192693976778,33.0,21.0
-UFC media,Women's Strawweight,amanda ribas,Amanda Ribas,13,13.0,,2026-10-31,Amanda Ribas,Women's Strawweight,43.0,43.0,44.0,-0.7049036334607515,43.0,30.0
-UFC media,Women's Strawweight,angela hill,Angela Hill,14,14.0,,2026-10-31,Angela Hill,Women's Strawweight,26.0,22.0,26.0,-0.0849201195736291,26.0,12.0
-UFC media,Women's Strawweight,mizuki inoue,Mizuki,15,15.0,,2026-10-31,Mizuki,Women's Strawweight,25.0,22.0,26.0,-0.0542229450001018,25.0,10.0
+UFC media,Women's Strawweight,zhang weili,Zhang Weili,1,1.0,,2026-11-24,Zhang Weili,Women's Strawweight,1.0,1.0,1.0,0.9357333383339874,1.0,0.0
+UFC media,Women's Strawweight,tatiana suarez,Tatiana Suarez,2,2.0,,2026-11-24,Tatiana Suarez,Women's Strawweight,2.0,2.0,2.0,0.9086060742957888,2.0,0.0
+UFC media,Women's Strawweight,denise gomes,Denise Gomes,3,3.0,,2026-11-24,Denise Gomes,Women's Strawweight,6.0,6.0,7.0,0.4405418004827542,6.0,3.0
+UFC media,Women's Strawweight,gillian robertson,Gillian Robertson,4,4.0,,2026-11-24,Gillian Robertson,Women's Strawweight,4.0,4.0,4.0,0.5209543841187929,4.0,0.0
+UFC media,Women's Strawweight,fatima kline,Fatima Kline,5,5.0,,2026-11-24,Fatima Kline,Women's Strawweight,7.0,6.0,9.0,0.4018660471866742,7.0,2.0
+UFC media,Women's Strawweight,yan xiaonan,Yan Xiaonan,6,6.0,,2026-11-24,Yan Xiaonan,Women's Strawweight,17.0,16.0,18.0,0.0648686663152877,17.0,11.0
+UFC media,Women's Strawweight,loopy godinez,Loopy Godinez,7,7.0,,2026-11-24,Loopy Godinez,Women's Strawweight,8.0,7.0,9.0,0.4012120613287661,8.0,1.0
+UFC media,Women's Strawweight,alexia thainara,Alexia Thainara,8,8.0,,2026-11-24,Alexia Thainara,Women's Strawweight,9.0,8.0,9.0,0.3789831348523516,9.0,1.0
+UFC media,Women's Strawweight,tabatha ricci,Tabatha Ricci,9,9.0,,2026-11-24,Tabatha Ricci,Women's Strawweight,16.0,15.0,19.0,0.066173034463265,16.0,7.0
+UFC media,Women's Strawweight,amanda lemos,Amanda Lemos,10,10.0,,2026-11-24,Amanda Lemos,Women's Strawweight,33.0,32.0,34.0,-0.2746192693976778,33.0,23.0
+UFC media,Women's Strawweight,jessica andrade,Jéssica Andrade,11,11.0,,2026-11-24,Jessica Andrade,Women's Strawweight,12.0,10.0,15.0,0.1595245145622233,12.0,1.0
+UFC media,Women's Strawweight,amanda ribas,Amanda Ribas,12,12.0,,2026-11-24,Amanda Ribas,Women's Strawweight,43.0,43.0,44.0,-0.7049036334607515,43.0,31.0
+UFC media,Women's Strawweight,piera rodriguez,Piera Rodriguez,13,13.0,,2026-11-24,Piera Rodriguez,Women's Strawweight,13.0,12.0,14.0,0.1312471278432789,13.0,0.0
+UFC media,Women's Strawweight,angela hill,Angela Hill,14,14.0,,2026-11-24,Angela Hill,Women's Strawweight,26.0,22.0,26.0,-0.0849201195736291,26.0,12.0
+UFC media,Women's Strawweight,mizuki inoue,Mizuki,15,15.0,,2026-11-24,Mizuki,Women's Strawweight,25.0,22.0,26.0,-0.0542229450001018,25.0,10.0
 UFC media,Women's Flyweight,natalia silva,Natalia Silva,0,,title holder,,Natalia Silva,Women's Flyweight,,0.0,0.0,0.760776977142051,,
-UFC media,Women's Flyweight,valentina shevchenko,Valentina Shevchenko,1,1.0,,2026-10-31,Valentina Shevchenko,Women's Flyweight,,0.0,0.0,1.149364050070236,,
-UFC media,Women's Flyweight,alexa grasso,Alexa Grasso,2,2.0,,2026-10-31,Alexa Grasso,Women's Flyweight,1.0,1.0,1.0,0.5697709636014325,1.0,-1.0
-UFC media,Women's Flyweight,manon fiorot,Manon Fiorot,3,3.0,,2026-10-31,Manon Fiorot,Women's Flyweight,2.0,2.0,2.0,0.7985745619835132,2.0,-1.0
-UFC media,Women's Flyweight,jasmine jasudavicius,Jasmine Jasudavicius,4,4.0,,2026-10-31,Jasmine Jasudavicius,Women's Flyweight,4.0,4.0,4.0,0.4789173525571448,4.0,0.0
-UFC media,Women's Flyweight,erin blanchfield,Erin Blanchfield,5,5.0,,2026-10-31,Erin Blanchfield,Women's Flyweight,5.0,5.0,5.0,0.6550473179624334,5.0,0.0
-UFC media,Women's Flyweight,rose namajunas,Rose Namajunas,6,6.0,,2026-10-31,Rose Namajunas,Women's Flyweight,3.0,3.0,3.0,0.7657611674737437,3.0,-3.0
-UFC media,Women's Flyweight,maycee barber,Maycee Barber,7,7.0,,2026-10-31,Maycee Barber,Women's Flyweight,6.0,6.0,6.0,0.4941520487903196,6.0,-1.0
-UFC media,Women's Flyweight,wang cong,Wang Cong,8,8.0,,2026-10-31,Wang Cong,Women's Flyweight,9.0,8.0,9.0,0.3063314910765622,9.0,1.0
-UFC media,Women's Flyweight,tracy cortez,Tracy Cortez,9,9.0,,2026-10-31,Tracy Cortez,Women's Flyweight,15.0,15.0,16.0,0.0180110104639444,15.0,6.0
-UFC media,Women's Flyweight,miranda maverick,Miranda Maverick,10,10.0,,2026-10-31,Miranda Maverick,Women's Flyweight,11.0,11.0,11.0,0.1209143918253247,11.0,1.0
-UFC media,Women's Flyweight,karine silva,Karine Silva,11,11.0,,2026-10-31,Karine Silva,Women's Flyweight,19.0,19.0,19.0,-0.036090775159719,19.0,8.0
-UFC media,Women's Flyweight,casey oneill,Casey O'Neill,12,12.0,,2026-10-31,Casey O'Neill,Women's Flyweight,8.0,7.0,9.0,0.335967785962325,8.0,-4.0
-UFC media,Women's Flyweight,eduarda moura,Eduarda Moura,13,13.0,,2026-10-31,Eduarda Moura,Women's Flyweight,32.0,31.0,32.0,-0.3401336228289663,32.0,19.0
-UFC media,Women's Flyweight,regina tarin,Regina Tarin,14,14.0,,2026-10-31,Regina Tarin,Women's Flyweight,13.0,12.0,14.0,0.0452541583405878,13.0,-1.0
-UFC media,Women's Flyweight,gabriella fernandes,Gabriella Fernandes,15,15.0,,2026-10-31,Gabriella Fernandes,Women's Flyweight,27.0,25.0,29.0,-0.2222459848561619,27.0,12.0
+UFC media,Women's Flyweight,valentina shevchenko,Valentina Shevchenko,1,1.0,,2026-11-24,Valentina Shevchenko,Women's Flyweight,,0.0,0.0,1.149364050070236,,
+UFC media,Women's Flyweight,alexa grasso,Alexa Grasso,2,2.0,,2026-11-24,Alexa Grasso,Women's Flyweight,1.0,1.0,1.0,0.5697709636014325,1.0,-1.0
+UFC media,Women's Flyweight,manon fiorot,Manon Fiorot,3,3.0,,2026-11-24,Manon Fiorot,Women's Flyweight,2.0,2.0,2.0,0.7985745619835132,2.0,-1.0
+UFC media,Women's Flyweight,jasmine jasudavicius,Jasmine Jasudavicius,4,4.0,,2026-11-24,Jasmine Jasudavicius,Women's Flyweight,4.0,4.0,4.0,0.4789173525571448,4.0,0.0
+UFC media,Women's Flyweight,erin blanchfield,Erin Blanchfield,5,5.0,,2026-11-24,Erin Blanchfield,Women's Flyweight,5.0,5.0,5.0,0.6550473179624334,5.0,0.0
+UFC media,Women's Flyweight,rose namajunas,Rose Namajunas,6,6.0,,2026-11-24,Rose Namajunas,Women's Flyweight,3.0,3.0,3.0,0.7657611674737437,3.0,-3.0
+UFC media,Women's Flyweight,maycee barber,Maycee Barber,7,7.0,,2026-11-24,Maycee Barber,Women's Flyweight,6.0,6.0,6.0,0.4941520487903196,6.0,-1.0
+UFC media,Women's Flyweight,wang cong,Wang Cong,8,8.0,,2026-11-24,Wang Cong,Women's Flyweight,9.0,8.0,9.0,0.3063314910765622,9.0,1.0
+UFC media,Women's Flyweight,tracy cortez,Tracy Cortez,9,9.0,,2026-11-24,Tracy Cortez,Women's Flyweight,15.0,15.0,16.0,0.0180110104639444,15.0,6.0
+UFC media,Women's Flyweight,miranda maverick,Miranda Maverick,10,10.0,,2026-11-24,Miranda Maverick,Women's Flyweight,11.0,11.0,11.0,0.1209143918253247,11.0,1.0
+UFC media,Women's Flyweight,karine silva,Karine Silva,11,11.0,,2026-11-24,Karine Silva,Women's Flyweight,19.0,19.0,19.0,-0.036090775159719,19.0,8.0
+UFC media,Women's Flyweight,casey oneill,Casey O'Neill,12,12.0,,2026-11-24,Casey O'Neill,Women's Flyweight,8.0,7.0,9.0,0.335967785962325,8.0,-4.0
+UFC media,Women's Flyweight,eduarda moura,Eduarda Moura,13,13.0,,2026-11-24,Eduarda Moura,Women's Flyweight,32.0,31.0,32.0,-0.3401336228289663,32.0,19.0
+UFC media,Women's Flyweight,regina tarin,Regina Tarin,14,14.0,,2026-11-24,Regina Tarin,Women's Flyweight,13.0,12.0,14.0,0.0452541583405878,13.0,-1.0
+UFC media,Women's Flyweight,gabriella fernandes,Gabriella Fernandes,15,15.0,,2026-11-24,Gabriella Fernandes,Women's Flyweight,27.0,25.0,29.0,-0.2222459848561619,27.0,12.0
 UFC media,Women's Bantamweight,kayla harrison,Kayla Harrison,0,,title holder,,Kayla Harrison,Women's Bantamweight,,0.0,0.0,0.6936085116125557,,
-UFC media,Women's Bantamweight,julianna pena,Julianna Peña,1,1.0,,2026-10-31,Julianna Pena,Women's Bantamweight,9.0,9.0,9.0,0.1174167090003297,9.0,8.0
-UFC media,Women's Bantamweight,joselyne edwards,Joselyne Edwards,2,2.0,,2026-10-31,Joselyne Edwards,Women's Bantamweight,2.0,1.0,2.0,0.2238105595776009,2.0,0.0
-UFC media,Women's Bantamweight,ailin perez,Ailin Perez,3,3.0,,2026-10-31,Ailin Perez,Women's Bantamweight,3.0,2.0,3.0,0.271776121994231,3.0,0.0
-UFC media,Women's Bantamweight,norma dumont,Norma Dumont,4,4.0,,2026-10-31,Norma Dumont,Women's Bantamweight,5.0,3.0,5.0,0.2845265484081837,5.0,1.0
-UFC media,Women's Bantamweight,luana santos,Luana Santos,5,5.0,,2026-10-31,Luana Santos,Women's Bantamweight,6.0,6.0,7.0,0.2116232395051454,6.0,1.0
-UFC media,Women's Bantamweight,raquel pennington,Raquel Pennington,5,6.0,,2026-10-31,,,,,,,,
-UFC media,Women's Bantamweight,yana santos,Yana Santos,7,7.0,,2026-10-31,Yana Santos,Women's Bantamweight,8.0,8.0,8.0,0.1392106344451034,8.0,1.0
-UFC media,Women's Bantamweight,jacqueline cavalcanti,Jacqueline Cavalcanti,8,8.0,,2026-10-31,Jacqueline Cavalcanti,Women's Bantamweight,7.0,6.0,7.0,0.1956755421032591,7.0,-1.0
-UFC media,Women's Bantamweight,macy chiasson,Macy Chiasson,9,9.0,,2026-10-31,Macy Chiasson,Women's Bantamweight,19.0,19.0,19.0,-0.4956337559740078,19.0,10.0
-UFC media,Women's Bantamweight,karol rosa,Karol Rosa,10,10.0,,2026-10-31,Karol Rosa,Women's Bantamweight,13.0,13.0,13.0,-0.0951332939466273,13.0,3.0
-UFC media,Women's Bantamweight,beatriz mesquita,Bia Mesquita,11,11.0,,2026-10-31,Bia Mesquita,Women's Bantamweight,1.0,1.0,5.0,0.2971211791463437,1.0,-10.0
-UFC media,Women's Bantamweight,michelle montague,Michelle Montague,12,12.0,,2026-10-31,Michelle Montague,Women's Bantamweight,12.0,10.0,12.0,-0.0526800798041954,12.0,0.0
-UFC media,Women's Bantamweight,nora cornolle,Nora Cornolle,13,13.0,,2026-10-31,Nora Cornolle,Women's Bantamweight,16.0,15.0,16.0,-0.3087032989069981,16.0,3.0
-UFC media,Women's Bantamweight,chelsea chandler,Chelsea Chandler,14,14.0,,2026-10-31,Chelsea Chandler,Women's Bantamweight,14.0,14.0,14.0,-0.2462237887695866,14.0,0.0
-UFC media,Women's Bantamweight,alice pereira,Alice Pereira,15,15.0,,2026-10-31,Alice Pereira,Women's Bantamweight,11.0,10.0,12.0,-0.0419254658385093,11.0,-4.0
+UFC media,Women's Bantamweight,amanda nunes,Amanda Nunes,1,1.0,,2026-11-24,Amanda Nunes,Women's Bantamweight,4.0,4.0,4.0,1.0299392756640944,4.0,3.0
+UFC media,Women's Bantamweight,joselyne edwards,Joselyne Edwards,2,2.0,,2026-11-24,Joselyne Edwards,Women's Bantamweight,2.0,1.0,2.0,0.2238105595776009,2.0,0.0
+UFC media,Women's Bantamweight,julianna pena,Julianna Peña,2,3.0,,2026-11-24,Julianna Pena,Women's Bantamweight,9.0,9.0,9.0,0.1174167090003297,9.0,6.0
+UFC media,Women's Bantamweight,ailin perez,Ailin Perez,4,4.0,,2026-11-24,Ailin Perez,Women's Bantamweight,3.0,2.0,3.0,0.271776121994231,3.0,-1.0
+UFC media,Women's Bantamweight,luana santos,Luana Santos,5,5.0,,2026-11-24,Luana Santos,Women's Bantamweight,6.0,6.0,7.0,0.2116232395051454,6.0,1.0
+UFC media,Women's Bantamweight,yana santos,Yana Santos,6,6.0,,2026-11-24,Yana Santos,Women's Bantamweight,8.0,8.0,8.0,0.1392106344451034,8.0,2.0
+UFC media,Women's Bantamweight,beatriz mesquita,Bia Mesquita,7,7.0,,2026-11-24,Bia Mesquita,Women's Bantamweight,1.0,1.0,5.0,0.2971211791463437,1.0,-6.0
+UFC media,Women's Bantamweight,raquel pennington,Raquel Pennington,8,8.0,,2026-11-24,,,,,,,,
+UFC media,Women's Bantamweight,jacqueline cavalcanti,Jacqueline Cavalcanti,9,9.0,,2026-11-24,Jacqueline Cavalcanti,Women's Bantamweight,7.0,6.0,7.0,0.1956755421032591,7.0,-2.0
+UFC media,Women's Bantamweight,karol rosa,Karol Rosa,10,10.0,,2026-11-24,Karol Rosa,Women's Bantamweight,13.0,13.0,13.0,-0.0951332939466273,13.0,3.0
+UFC media,Women's Bantamweight,michelle montague,Michelle Montague,11,11.0,,2026-11-24,Michelle Montague,Women's Bantamweight,12.0,10.0,12.0,-0.0526800798041954,12.0,1.0
+UFC media,Women's Bantamweight,macy chiasson,Macy Chiasson,12,12.0,,2026-11-24,Macy Chiasson,Women's Bantamweight,19.0,19.0,19.0,-0.4956337559740078,19.0,7.0
+UFC media,Women's Bantamweight,nora cornolle,Nora Cornolle,13,13.0,,2026-11-24,Nora Cornolle,Women's Bantamweight,16.0,15.0,16.0,-0.3087032989069981,16.0,3.0
+UFC media,Women's Bantamweight,alice pereira,Alice Pereira,14,14.0,,2026-11-24,Alice Pereira,Women's Bantamweight,11.0,10.0,12.0,-0.0419254658385093,11.0,-3.0
+UFC media,Women's Bantamweight,chelsea chandler,Chelsea Chandler,15,15.0,,2026-11-24,Chelsea Chandler,Women's Bantamweight,14.0,14.0,14.0,-0.2462237887695866,14.0,-1.0
 Meta,Flyweight,joshua van,Joshua Van,0,,title holder,,Joshua Van,Flyweight,,0.0,0.0,0.8739194121449816,,
 Meta,Flyweight,manel kape,Manel Kape,1,1.0,,2026-10-31,Manel Kape,Flyweight,1.0,1.0,1.0,0.8504261309392122,1.0,0.0
 Meta,Flyweight,alexandre pantoja,Alexandre Pantoja,2,2.0,,2026-10-31,Alexandre Pantoja,Flyweight,4.0,4.0,5.0,0.8382734864798045,4.0,2.0

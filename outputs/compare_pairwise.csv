@@ -1,9 +1,9 @@
 a,b,shared,mean_abs_gap,top10_overlap_pct
-UFC media,Meta,138,1.36,0.855
-UFC media,Sherdog,82,0.95,0.718
-UFC media,Fight Matrix,121,1.48,0.855
-UFC media,ESPN (Jun),88,1.32,0.745
-UFC media,Our board,121,1.82,0.782
+UFC media,Meta,139,1.55,0.836
+UFC media,Sherdog,80,0.98,0.718
+UFC media,Fight Matrix,119,1.46,0.845
+UFC media,ESPN (Jun),86,1.36,0.727
+UFC media,Our board,123,1.88,0.791
 Meta,Sherdog,81,1.46,0.691
 Meta,Fight Matrix,111,1.58,0.836
 Meta,ESPN (Jun),87,1.86,0.691

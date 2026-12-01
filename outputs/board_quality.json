@@ -399,21 +399,23 @@
     ]
   },
   "overrides_recent": {
-    "count": 5,
+    "count": 7,
     "entries": [
       "roster_exclusions.yaml: Stephen Thompson since 2026-11-15",
       "roster_exclusions.yaml: Brian Ortega since 2026-11-22",
       "short_notice.yaml: Alatengheili since 2026-11-14",
       "short_notice.yaml: John Mitchell since 2026-11-21",
-      "short_notice.yaml: Shoaib Yousaf since 2026-11-21"
+      "short_notice.yaml: Shoaib Yousaf since 2026-11-21",
+      "short_notice.yaml: Chris Gutierrez since 2026-12-12",
+      "short_notice.yaml: Cody Haddon since 2026-12-12"
     ]
   },
   "external_agreement": [
     {
       "board": "UFC media",
-      "shared": 121,
-      "mean_abs_gap": 1.82,
-      "top10_overlap": 0.782
+      "shared": 123,
+      "mean_abs_gap": 1.88,
+      "top10_overlap": 0.791
     },
     {
       "board": "Meta",
