@@ -1,34 +1,33 @@
 {
-  "fetched_at_utc": "2026-12-01T03:24:30Z",
-  "bouts_from_api": 46,
-  "bouts_with_consensus": 24,
-  "matched_to_pending_picks": 11,
-  "credits_remaining": "497",
-  "credits_used_this_month": "3",
+  "fetched_at_utc": "2026-12-04T21:26:32Z",
+  "bouts_from_api": 63,
+  "bouts_with_consensus": 36,
+  "matched_to_pending_picks": 19,
+  "credits_remaining": "494",
+  "credits_used_this_month": "6",
   "window_days": 2,
   "horizon_days": 14,
   "unmatched_pending_picks": [
     "Abdul Hussein vs Hecher Sosa (2026-12-05)",
     "Marco Tulio vs JunYong Park (2026-12-05)",
     "Serghei Spivac vs Mario Pinto (2026-12-05)",
+    "Israel Adesanya vs Shara Magomedov (2026-12-05)",
     "Mateusz Rebecki vs Elves Brener (2026-12-05)",
-    "Jacqueline Cavalcanti vs Michelle Montague (2026-12-12)",
-    "Roque Concei\u00e7\u00e3o vs Nilson Rojas (2026-12-12)",
-    "Quentin Pasley vs Junior Tafa (2026-12-12)",
-    "Kyler Phillips vs Ethyn Ewing (2026-12-12)",
     "Damian Pinas vs Baisangur Susurkaev (2026-12-12)",
-    "Brandon Moreno vs Charles Johnson (2026-12-12)",
-    "Alex Pereira vs Sergei Pavlovich (2026-12-12)",
-    "Anvarbek Daniyalbekov vs Robert Bryczek (2026-12-05)",
-    "Chris Gutierrez vs Cody Haddon (2026-12-12)",
-    "Chase Hooper vs Chris Padilla (2026-12-12)"
+    "Alex Pereira vs Sergei Pavlovich (2026-12-12)"
   ],
   "unmatched_market_bouts": [
-    "Enrique Hecher Sosa vs Abdul Hussein (2026-12-05, 26 books)",
+    "Jun Yong Park vs Marco Tulio Silva (2026-12-05, 25 books)",
     "Elves Brenner vs Mateusz Rebecki (2026-12-05, 23 books)",
-    "Jun Yong Park vs Marco Tulio Silva (2026-12-05, 26 books)",
     "Modestino Rodrigues vs Matthieu Letho (2026-12-05, 9 books)",
-    "Sergey Spivak vs Mario Pinto (2026-12-05, 14 books)",
-    "Sergey Pavlovich vs Alex Pereira (2026-12-13, 19 books)"
+    "Enrique Hecher Sosa vs Abdul Hussein (2026-12-05, 26 books)",
+    "Chris Bungard vs Leon Aliu (2026-12-05, 2 books)",
+    "Chris Morris vs Morgann Gbolou (2026-12-05, 2 books)",
+    "Geoff Pavey vs Lewis Urquhart (2026-12-05, 2 books)",
+    "Stevie Lee vs Cristiano Oliveira (2026-12-05, 2 books)",
+    "Jack Foote vs Sofian Bougamoun (2026-12-05, 2 books)",
+    "George Hardwick vs Gavin Hughes (2026-12-05, 2 books)",
+    "Angela Hill vs Shanelle Dyer (2026-12-13, 2 books)",
+    "Sergey Pavlovich vs Alex Pereira (2026-12-13, 20 books)"
   ]
 }

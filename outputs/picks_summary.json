@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-01T03:24:30Z",
+  "updated_utc": "2026-12-04T21:26:32Z",
   "graded": 80,
-  "pending": 25,
+  "pending": 26,
   "void": 15,
   "no_pick": 7,
   "protocol": "PREREGISTRATION.md, appendix A",
   "feed_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-01T03:24:29Z"
+    "checked_at_utc": "2026-12-04T21:26:31Z"
   },
   "record": {
     "correct": 46,
@@ -171,6 +171,13 @@
       "picks": 13,
       "no_pick": 2,
       "locked_at_utc": "2026-11-16T22:42:10Z"
+    },
+    {
+      "event": "UFC Fight Night: Adesanya vs Kopylov",
+      "date": "2026-12-05",
+      "picks": 1,
+      "no_pick": 0,
+      "locked_at_utc": "2026-12-04T21:26:32Z"
     },
     {
       "event": "UFC 335: Oliveira vs. Lopes",
