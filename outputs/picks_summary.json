@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-04T21:26:32Z",
+  "updated_utc": "2026-12-08T02:43:46Z",
   "graded": 80,
-  "pending": 26,
+  "pending": 29,
   "void": 15,
   "no_pick": 7,
   "protocol": "PREREGISTRATION.md, appendix A",
   "feed_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-04T21:26:31Z"
+    "checked_at_utc": "2026-12-08T02:43:45Z"
   },
   "record": {
     "correct": 46,
@@ -182,7 +182,7 @@
     {
       "event": "UFC 335: Oliveira vs. Lopes",
       "date": "2026-12-12",
-      "picks": 9,
+      "picks": 12,
       "no_pick": 1,
       "locked_at_utc": "2026-11-27T21:53:29Z"
     }
