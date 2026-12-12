@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-08T02:43:46Z",
-  "bouts_from_api": 41,
-  "bouts_with_consensus": 21,
-  "matched_to_pending_picks": 10,
-  "credits_remaining": "491",
-  "credits_used_this_month": "9",
+  "fetched_at_utc": "2026-12-12T06:26:48Z",
+  "bouts_from_api": 51,
+  "bouts_with_consensus": 23,
+  "matched_to_pending_picks": 11,
+  "credits_remaining": "488",
+  "credits_used_this_month": "12",
   "window_days": 2,
   "horizon_days": 14,
   "unmatched_pending_picks": [
@@ -13,8 +13,9 @@
     "Damian Pinas vs Chris Ewert (2026-12-12)"
   ],
   "unmatched_market_bouts": [
-    "Damian Pinas vs Christopher Ewert (2026-12-13, 20 books)",
-    "Malcolm Wellmaker vs John Yannis (2026-12-13, 20 books)",
-    "Sergey Pavlovich vs Alex Pereira (2026-12-13, 25 books)"
+    "Juliet Ukah vs Benita van Rooij (2026-12-12, 2 books)",
+    "Dwight Joseph vs Raphael Uchegbu (2026-12-12, 3 books)",
+    "Damian Pinas vs Christopher Ewert (2026-12-13, 26 books)",
+    "Sergey Pavlovich vs Alex Pereira (2026-12-13, 26 books)"
   ]
 }

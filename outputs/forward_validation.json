@@ -1,6 +1,6 @@
 {
   "version": "v1.0",
-  "snapshots": 135,
+  "snapshots": 136,
   "freeze_date": "2026-10-01",
   "probability_map_slope": 1.36,
   "protocol": "PREREGISTRATION.md",
@@ -148,108 +148,108 @@
   },
   "prospective_since_freeze": {
     "primary_both_scored": {
-      "bouts": 62,
-      "real_concordance": 0.548,
+      "bouts": 70,
+      "real_concordance": 0.586,
       "real_concordance_wilson95": [
-        0.425,
-        0.666
+        0.469,
+        0.694
       ],
       "real_probability": {
-        "n": 62,
-        "log_loss": 0.7418,
-        "brier": 0.2702,
-        "accuracy": 0.5323
+        "n": 70,
+        "log_loss": 0.7247,
+        "brier": 0.2624,
+        "accuracy": 0.5571
       },
       "results_only_elo": {
-        "n": 62,
-        "log_loss": 0.7302,
-        "brier": 0.2681,
-        "accuracy": 0.4355
+        "n": 70,
+        "log_loss": 0.7215,
+        "brier": 0.2639,
+        "accuracy": 0.4429
       },
       "performance_adjusted_elo": {
-        "n": 62,
-        "log_loss": 0.7287,
-        "brier": 0.2661,
-        "accuracy": 0.5323
+        "n": 70,
+        "log_loss": 0.7315,
+        "brier": 0.2675,
+        "accuracy": 0.5429
       },
       "official_board": {
-        "bouts_both_ranked": 20,
-        "official_concordance": 0.5,
+        "bouts_both_ranked": 21,
+        "official_concordance": 0.524,
         "official_wilson95": [
-          0.299,
-          0.701
+          0.324,
+          0.717
         ],
-        "real_concordance_same_bouts": 0.7
+        "real_concordance_same_bouts": 0.714
       }
     },
     "secondary_both_top30": {
-      "bouts": 31,
-      "real_concordance": 0.677,
+      "bouts": 34,
+      "real_concordance": 0.706,
       "real_concordance_wilson95": [
-        0.501,
-        0.814
+        0.538,
+        0.832
       ],
       "real_probability": {
-        "n": 31,
-        "log_loss": 0.6806,
-        "brier": 0.2432,
-        "accuracy": 0.6452
+        "n": 34,
+        "log_loss": 0.6727,
+        "brier": 0.2395,
+        "accuracy": 0.6471
       },
       "results_only_elo": {
-        "n": 31,
-        "log_loss": 0.6766,
-        "brier": 0.2419,
-        "accuracy": 0.5484
+        "n": 34,
+        "log_loss": 0.6736,
+        "brier": 0.2406,
+        "accuracy": 0.5294
       },
       "performance_adjusted_elo": {
-        "n": 31,
-        "log_loss": 0.6741,
-        "brier": 0.2411,
-        "accuracy": 0.5484
+        "n": 34,
+        "log_loss": 0.688,
+        "brier": 0.2478,
+        "accuracy": 0.5294
       },
       "official_board": {
-        "bouts_both_ranked": 17,
-        "official_concordance": 0.529,
+        "bouts_both_ranked": 18,
+        "official_concordance": 0.556,
         "official_wilson95": [
-          0.31,
-          0.738
+          0.337,
+          0.754
         ],
-        "real_concordance_same_bouts": 0.706
+        "real_concordance_same_bouts": 0.722
       }
     },
     "secondary_both_top15": {
-      "bouts": 17,
-      "real_concordance": 0.765,
+      "bouts": 18,
+      "real_concordance": 0.778,
       "real_concordance_wilson95": [
-        0.527,
-        0.904
+        0.548,
+        0.91
       ],
       "real_probability": {
-        "n": 17,
-        "log_loss": 0.6854,
-        "brier": 0.2436,
-        "accuracy": 0.7059
+        "n": 18,
+        "log_loss": 0.6702,
+        "brier": 0.2364,
+        "accuracy": 0.7222
       },
       "results_only_elo": {
-        "n": 17,
-        "log_loss": 0.6594,
-        "brier": 0.2333,
-        "accuracy": 0.6471
+        "n": 18,
+        "log_loss": 0.6426,
+        "brier": 0.2254,
+        "accuracy": 0.6667
       },
       "performance_adjusted_elo": {
-        "n": 17,
-        "log_loss": 0.6719,
-        "brier": 0.24,
-        "accuracy": 0.5882
+        "n": 18,
+        "log_loss": 0.6572,
+        "brier": 0.2329,
+        "accuracy": 0.6111
       },
       "official_board": {
-        "bouts_both_ranked": 15,
-        "official_concordance": 0.533,
+        "bouts_both_ranked": 16,
+        "official_concordance": 0.562,
         "official_wilson95": [
-          0.301,
-          0.752
+          0.332,
+          0.769
         ],
-        "real_concordance_same_bouts": 0.733
+        "real_concordance_same_bouts": 0.75
       }
     },
     "secondary_title_fights": {
