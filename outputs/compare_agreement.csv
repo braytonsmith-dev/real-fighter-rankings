@@ -1,56 +1,56 @@
 source,division,board_size,shared_in_lab_top15,spearman
 ESPN (Jun),Bantamweight,9,8,0.7
 ESPN (Jun),Featherweight,9,9,0.6166666666666666
-ESPN (Jun),Flyweight,8,7,0.6666666666666669
+ESPN (Jun),Flyweight,8,7,0.38095238095238104
 ESPN (Jun),Heavyweight,8,5,0.7142857142857143
 ESPN (Jun),Light Heavyweight,9,6,0.7142857142857144
-ESPN (Jun),Lightweight,8,8,0.6428571428571429
+ESPN (Jun),Lightweight,8,8,0.6190476190476191
 ESPN (Jun),Middleweight,9,7,0.7142857142857144
 ESPN (Jun),Welterweight,9,8,0.8166666666666667
-ESPN (Jun),Women's Bantamweight,10,8,0.7333333333333334
+ESPN (Jun),Women's Bantamweight,10,7,0.9285714285714288
 ESPN (Jun),Women's Flyweight,8,6,0.2
-ESPN (Jun),Women's Strawweight,9,6,0.8666666666666667
+ESPN (Jun),Women's Strawweight,9,6,0.7619047619047621
 Fight Matrix,Bantamweight,12,9,0.8881118881118882
 Fight Matrix,Featherweight,12,8,0.7334870966009104
-Fight Matrix,Flyweight,12,10,0.5384615384615385
+Fight Matrix,Flyweight,12,9,0.5874125874125874
 Fight Matrix,Heavyweight,9,7,0.8571428571428572
 Fight Matrix,Light Heavyweight,13,9,0.5393939393939393
 Fight Matrix,Lightweight,11,10,0.9090909090909091
 Fight Matrix,Middleweight,11,10,0.9
 Fight Matrix,Welterweight,12,11,0.8951048951048951
-Fight Matrix,Women's Bantamweight,12,9,0.406060606060606
+Fight Matrix,Women's Bantamweight,12,8,0.19047619047619052
 Fight Matrix,Women's Flyweight,9,7,0.8095238095238096
-Fight Matrix,Women's Strawweight,14,11,0.7626373626373627
-Meta,Bantamweight,15,13,0.8571428571428571
-Meta,Featherweight,15,11,0.5516483516483517
-Meta,Flyweight,15,11,0.7071428571428571
-Meta,Heavyweight,15,13,0.7318681318681319
-Meta,Light Heavyweight,15,12,0.7912087912087913
-Meta,Lightweight,15,12,0.914285714285714
-Meta,Middleweight,15,12,0.907142857142857
-Meta,Welterweight,15,13,0.9214285714285713
-Meta,Women's Bantamweight,15,13,0.7318681318681319
-Meta,Women's Flyweight,15,11,0.8571428571428571
-Meta,Women's Strawweight,15,10,0.932142857142857
+Fight Matrix,Women's Strawweight,14,11,0.6428571428571429
+Meta,Bantamweight,15,12,0.907142857142857
+Meta,Featherweight,16,11,0.83149397050868
+Meta,Flyweight,15,11,0.6035714285714285
+Meta,Heavyweight,15,12,0.8285714285714285
+Meta,Light Heavyweight,15,12,0.8076923076923077
+Meta,Lightweight,15,13,0.9252747252747253
+Meta,Middleweight,15,12,0.9178571428571428
+Meta,Welterweight,15,13,0.8749999999999999
+Meta,Women's Bantamweight,15,13,0.7912087912087913
+Meta,Women's Flyweight,15,11,0.8406593406593407
+Meta,Women's Strawweight,15,11,0.8749999999999999
 Sherdog,Bantamweight,8,7,0.8571428571428572
 Sherdog,Featherweight,8,8,0.4285714285714286
-Sherdog,Flyweight,9,8,0.6666666666666667
+Sherdog,Flyweight,9,7,0.48333333333333334
 Sherdog,Heavyweight,6,5,0.9999999999999999
 Sherdog,Light Heavyweight,9,7,0.5952380952380953
-Sherdog,Lightweight,8,7,0.8095238095238096
+Sherdog,Lightweight,8,7,0.9285714285714287
 Sherdog,Middleweight,8,8,0.6666666666666669
 Sherdog,Welterweight,6,6,0.7142857142857143
-Sherdog,Women's Bantamweight,9,7,0.3214285714285715
+Sherdog,Women's Bantamweight,9,6,0.3714285714285715
 Sherdog,Women's Flyweight,6,5,0.7
-Sherdog,Women's Strawweight,9,7,0.6666666666666667
-UFC media,Bantamweight,15,12,0.807142857142857
-UFC media,Featherweight,16,10,0.823950284328632
-UFC media,Flyweight,15,11,0.7499999999999999
-UFC media,Heavyweight,15,10,0.7857142857142857
-UFC media,Light Heavyweight,15,11,0.8626373626373626
-UFC media,Lightweight,15,12,0.807142857142857
+Sherdog,Women's Strawweight,9,7,0.4047619047619048
+UFC media,Bantamweight,15,11,0.8464285714285712
+UFC media,Featherweight,16,11,0.8167772630660485
+UFC media,Flyweight,15,10,0.7249999999999999
+UFC media,Heavyweight,15,11,0.8417582417582418
+UFC media,Light Heavyweight,15,11,0.8296703296703297
+UFC media,Lightweight,15,12,0.9164835164835166
 UFC media,Middleweight,15,12,0.9214285714285713
-UFC media,Welterweight,15,12,0.95
-UFC media,Women's Bantamweight,15,12,0.7967032967032966
+UFC media,Welterweight,15,12,0.9464285714285712
+UFC media,Women's Bantamweight,15,13,0.8296703296703297
 UFC media,Women's Flyweight,15,10,0.8901098901098902
-UFC media,Women's Strawweight,15,9,0.8392857142857142
+UFC media,Women's Strawweight,15,11,0.8571428571428571

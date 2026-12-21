@@ -1,90 +1,90 @@
 {
-  "updated_utc": "2026-12-12T06:26:48Z",
-  "graded": 91,
-  "pending": 17,
-  "void": 15,
-  "no_pick": 9,
+  "updated_utc": "2026-12-21T21:25:04Z",
+  "graded": 102,
+  "pending": 1,
+  "void": 19,
+  "no_pick": 10,
   "protocol": "PREREGISTRATION.md, appendix A",
   "feed_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-12T06:26:47Z"
+    "checked_at_utc": "2026-12-21T21:25:04Z"
   },
   "record": {
-    "correct": 53,
-    "incorrect": 38,
-    "accuracy": 0.582,
+    "correct": 58,
+    "incorrect": 44,
+    "accuracy": 0.569,
     "accuracy_wilson95": [
-      0.48,
-      0.678
+      0.472,
+      0.661
     ],
-    "log_loss": 0.6895,
-    "brier": 0.2478,
+    "log_loss": 0.6876,
+    "brier": 0.247,
     "coin_flip_log_loss": 0.6931
   },
   "baselines_same_bouts": {
     "results_only_elo": {
-      "n": 91,
-      "accuracy": 0.505,
-      "log_loss": 0.6942,
-      "model_accuracy_same_bouts": 0.582,
-      "model_log_loss_same_bouts": 0.6895,
+      "n": 102,
+      "accuracy": 0.5,
+      "log_loss": 0.6994,
+      "model_accuracy_same_bouts": 0.569,
+      "model_log_loss_same_bouts": 0.6876,
       "no_pick": 0
     },
     "real_board": {
-      "n": 58,
-      "accuracy": 0.5,
-      "log_loss": 0.7535,
-      "model_accuracy_same_bouts": 0.552,
-      "model_log_loss_same_bouts": 0.7289,
+      "n": 65,
+      "accuracy": 0.508,
+      "log_loss": 0.7523,
+      "model_accuracy_same_bouts": 0.538,
+      "model_log_loss_same_bouts": 0.7252,
       "no_pick": 0
     },
     "shadow_v11": {
-      "n": 89,
-      "accuracy": 0.663,
-      "log_loss": 0.6636,
-      "model_accuracy_same_bouts": 0.596,
-      "model_log_loss_same_bouts": 0.6861,
-      "no_pick": 2
+      "n": 99,
+      "accuracy": 0.657,
+      "log_loss": 0.6715,
+      "model_accuracy_same_bouts": 0.586,
+      "model_log_loss_same_bouts": 0.6825,
+      "no_pick": 3
     },
     "market_devigged_lock": {
-      "n": 57,
-      "accuracy": 0.737,
-      "log_loss": 0.6355,
-      "model_accuracy_same_bouts": 0.632,
-      "model_log_loss_same_bouts": 0.6715
+      "n": 66,
+      "accuracy": 0.697,
+      "log_loss": 0.6557,
+      "model_accuracy_same_bouts": 0.591,
+      "model_log_loss_same_bouts": 0.6765
     },
     "market_devigged_last_before_event": {
-      "n": 49,
-      "accuracy": 0.694,
-      "log_loss": 0.6743,
-      "model_accuracy_same_bouts": 0.612,
-      "model_log_loss_same_bouts": 0.6752
+      "n": 58,
+      "accuracy": 0.655,
+      "log_loss": 0.6918,
+      "model_accuracy_same_bouts": 0.569,
+      "model_log_loss_same_bouts": 0.6802
     }
   },
   "by_confidence": [
     {
       "band": "50%-55%",
-      "n": 30,
-      "accuracy": 0.567,
-      "mean_p_pick": 0.526
+      "n": 34,
+      "accuracy": 0.529,
+      "mean_p_pick": 0.527
     },
     {
       "band": "55%-60%",
-      "n": 18,
-      "accuracy": 0.667,
-      "mean_p_pick": 0.574
+      "n": 21,
+      "accuracy": 0.619,
+      "mean_p_pick": 0.576
     },
     {
       "band": "60%-65%",
-      "n": 19,
-      "accuracy": 0.632,
-      "mean_p_pick": 0.626
+      "n": 21,
+      "accuracy": 0.619,
+      "mean_p_pick": 0.624
     },
     {
       "band": "65%-70%",
-      "n": 15,
-      "accuracy": 0.467,
-      "mean_p_pick": 0.667
+      "n": 17,
+      "accuracy": 0.529,
+      "mean_p_pick": 0.67
     },
     {
       "band": "70%+",
@@ -95,10 +95,18 @@
   ],
   "feed_order_matches_ufcstats_first_listed": 1.0,
   "provisional": {
-    "n": 57,
-    "accuracy": 0.526
+    "n": 64,
+    "accuracy": 0.516
   },
   "by_event": [
+    {
+      "event": "UFC 335: Oliveira vs. Lopes",
+      "date": "2026-12-12",
+      "n": 11,
+      "correct": 5,
+      "no_pick": 1,
+      "log_loss": 0.6717
+    },
     {
       "event": "UFC Fight Night: Adesanya vs Magomedov",
       "date": "2026-12-05",
@@ -182,17 +190,10 @@
   ],
   "upcoming": [
     {
-      "event": "UFC Fight Night: Adesanya vs Magomedov",
-      "date": "2026-12-05",
-      "picks": 3,
-      "no_pick": 0,
-      "locked_at_utc": "2026-11-16T22:42:10Z"
-    },
-    {
       "event": "UFC 335: Oliveira vs. Lopes",
       "date": "2026-12-12",
-      "picks": 13,
-      "no_pick": 1,
+      "picks": 1,
+      "no_pick": 0,
       "locked_at_utc": "2026-11-27T21:53:29Z"
     }
   ],
@@ -202,60 +203,60 @@
     "ledger": "predictions/market_at_lock.csv",
     "store_raw_prices": false,
     "favourite_rule": "fighter_a when p_a_market >= 0.5, same convention as the model's pick",
-    "graded_with_market": 57,
-    "graded_without_market": 34,
+    "graded_with_market": 66,
+    "graded_without_market": 36,
     "baselines_same_bouts": {
       "market_devigged_lock": {
-        "n": 57,
-        "accuracy": 0.737,
-        "log_loss": 0.6355,
-        "model_accuracy_same_bouts": 0.632,
-        "model_log_loss_same_bouts": 0.6715
+        "n": 66,
+        "accuracy": 0.697,
+        "log_loss": 0.6557,
+        "model_accuracy_same_bouts": 0.591,
+        "model_log_loss_same_bouts": 0.6765
       },
       "market_devigged_last_before_event": {
-        "n": 49,
-        "accuracy": 0.694,
-        "log_loss": 0.6743,
-        "model_accuracy_same_bouts": 0.612,
-        "model_log_loss_same_bouts": 0.6752
+        "n": 58,
+        "accuracy": 0.655,
+        "log_loss": 0.6918,
+        "model_accuracy_same_bouts": 0.569,
+        "model_log_loss_same_bouts": 0.6802
       }
     },
     "detail": {
       "lock": {
-        "n": 57,
-        "accuracy": 0.737,
-        "log_loss": 0.6355,
-        "model_accuracy_same_bouts": 0.632,
-        "model_log_loss_same_bouts": 0.6715,
-        "brier": 0.2194,
-        "model_brier_same_bouts": 0.2393,
+        "n": 66,
+        "accuracy": 0.697,
+        "log_loss": 0.6557,
+        "model_accuracy_same_bouts": 0.591,
+        "model_log_loss_same_bouts": 0.6765,
+        "brier": 0.2293,
+        "model_brier_same_bouts": 0.2418,
         "pickem_bouts": 0,
-        "mean_n_books": 15.6,
-        "agreement_rate": 0.649,
+        "mean_n_books": 15.1,
+        "agreement_rate": 0.652,
         "when_model_and_market_disagree": {
-          "n": 20,
-          "model_correct": 7,
-          "market_correct": 13
+          "n": 23,
+          "model_correct": 8,
+          "market_correct": 15
         },
-        "mean_market_p_for_model_pick": 0.551
+        "mean_market_p_for_model_pick": 0.554
       },
       "last_before_event": {
-        "n": 49,
-        "accuracy": 0.694,
-        "log_loss": 0.6743,
-        "model_accuracy_same_bouts": 0.612,
-        "model_log_loss_same_bouts": 0.6752,
-        "brier": 0.2368,
-        "model_brier_same_bouts": 0.2411,
+        "n": 58,
+        "accuracy": 0.655,
+        "log_loss": 0.6918,
+        "model_accuracy_same_bouts": 0.569,
+        "model_log_loss_same_bouts": 0.6802,
+        "brier": 0.2455,
+        "model_brier_same_bouts": 0.2437,
         "pickem_bouts": 0,
-        "mean_n_books": 25.1,
-        "agreement_rate": 0.592,
+        "mean_n_books": 25.2,
+        "agreement_rate": 0.603,
         "when_model_and_market_disagree": {
-          "n": 20,
-          "model_correct": 8,
-          "market_correct": 12
+          "n": 23,
+          "model_correct": 9,
+          "market_correct": 14
         },
-        "mean_market_p_for_model_pick": 0.545
+        "mean_market_p_for_model_pick": 0.549
       }
     }
   }

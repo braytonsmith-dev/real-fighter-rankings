@@ -2548,3 +2548,13 @@ date,event,division,fighter_a,pos_a,fighter_b,pos_b,top10_bout,top15_bout,title_
 2026-12-05,UFC Fight Night: Adesanya vs. Kopylov,Flyweight,Bruno Silva,32,Jafel Filho,999,False,False,False,False,SUB
 2026-12-05,UFC Fight Night: Adesanya vs. Kopylov,Lightweight,Mairon Santos,999,Akbar Abdullaev,999,False,False,False,False,KO/TKO
 2026-12-05,UFC Fight Night: Adesanya vs. Kopylov,Middleweight,Modestino Rodrigues,999,Matthieu Letho-Duclos,999,False,False,False,False,U-DEC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Flyweight,Brandon Moreno,15,Charles Johnson,999,False,False,False,False,U-DEC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Women's Bantamweight,Jacqueline Cavalcanti,8,Michelle Montague,16,False,True,False,False,SUB
+2026-12-12,UFC 335: Oliveira vs. Lopes,Light Heavyweight,Damian Pinas,999,Chris Ewert,999,False,False,False,False,KO/TKO
+2026-12-12,UFC 335: Oliveira vs. Lopes,Bantamweight,Chris Gutierrez,14,Cody Haddon,17,False,False,False,False,SUB
+2026-12-12,UFC 335: Oliveira vs. Lopes,Bantamweight,Kyler Phillips,27,Ethyn Ewing,24,False,False,False,False,U-DEC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Heavyweight,Alex Pereira,3,Sergei Pavlovich,4,True,True,False,True,KO/TKO
+2026-12-12,UFC 335: Oliveira vs. Lopes,Lightweight,Chase Hooper,47,Chris Padilla,16,False,False,False,False,NC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Featherweight,Malcolm Wellmaker,999,John Yannis,999,False,False,False,False,S-DEC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Flyweight,Roque Conceicao,999,Nilson Rojas,43,False,False,False,False,U-DEC
+2026-12-12,UFC 335: Oliveira vs. Lopes,Women's Strawweight,Angela Hill,17,Shanelle Dyer,13,False,False,False,False,U-DEC

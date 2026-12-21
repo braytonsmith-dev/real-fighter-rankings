@@ -1,337 +1,334 @@
 division,rank,fighter,placement,division_source,score,rating_term,ledger_term,form_penalty,rating,rating_raw,inactivity_penalty,injury,quality_wins,ledger_detail,top10_wins_15y,top15_wins_15y,entrenched,last5,streak,days_since,ko_risk,rank_p10,rank_p90
-Bantamweight,0,Petr Yan,title holder,title holder or reserved,1.219,0.653,0.566,0.0,1750.827,1750.827,0.0,False,8.15,+8.2 QW +0.0 proof -0.0 blowout -0.0 weak,8,11,True,5-0,W5,43,0.0,0.0,0.0
-Bantamweight,1,Sean O'Malley,score order #3; placement rules -> #1,fight record,0.99,0.582,0.408,0.0,1727.35,1727.35,0.0,False,5.6,+6.1 QW +0.0 proof -0.0 blowout -0.5 weak,5,5,True,3-2,W2,175,0.03,1.0,1.0
-Bantamweight,2,Song Yadong,score order #2,fight record,1.145,0.728,0.418,0.0,1775.426,1775.426,0.0,False,5.75,+5.5 QW +0.5 proof -0.0 blowout -0.2 weak,5,8,True,3-2,W2,99,0.013,2.0,2.0
-Bantamweight,3,Umar Nurmagomedov,score order #5; placement rules -> #3,fight record,0.806,0.564,0.241,0.0,1721.583,1721.583,0.0,False,2.9,+3.6 QW +0.0 proof -0.0 blowout -0.8 weak,3,3,False,3-2,L1,99,0.033,3.0,3.0
-Bantamweight,4,Merab Dvalishvili,score order #1; placement rules -> #4,fight record,1.432,0.749,0.684,0.0,1782.241,1782.241,0.0,False,10.05,+10.6 QW +0.0 proof -0.2 blowout -0.2 weak,8,11,True,3-2,L2,43,0.0,4.0,4.0
-Bantamweight,5,Mario Bautista,score order #6; placement rules -> #5,fight record,0.711,0.439,0.272,0.0,1680.306,1680.306,0.0,False,3.4,+3.6 QW +0.0 proof -0.2 blowout -0.0 weak,2,4,False,4-1,W2,148,0.039,5.0,5.0
-Bantamweight,6,Cory Sandhagen,score order #4; placement rules -> #6,fight record,0.808,0.594,0.314,0.1,1731.515,1731.515,0.0,False,4.075,+5.3 QW +0.0 proof -0.8 blowout -0.5 weak,8,8,True,2-3,L2,148,0.0,6.0,6.0
-Bantamweight,7,Marcus McGhee,score order #7,fight record,0.507,0.383,0.124,0.0,1661.905,1661.905,0.0,False,1.0,+0.5 QW +0.5 proof -0.0 blowout -0.0 weak,0,1,False,4-1,W2,64,0.0,7.0,8.0
-Bantamweight,8,Raul Rosas Jr.,score order #8,fight record,0.487,0.363,0.124,0.0,1655.457,1655.457,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,2,False,5-0,W6,71,0.0,8.0,9.0
-Bantamweight,9,David Martinez,score order #9,fight record,0.453,0.252,0.201,0.0,1618.817,1618.817,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,2,2,False,4-0,W4,85,0.0,8.0,10.0
-Bantamweight,10,Montel Jackson,score order #10,fight record,0.432,0.538,-0.006,0.1,1712.95,1712.95,0.0,False,-1.1,+0.4 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,W1,71,0.0,7.0,12.0
-Bantamweight,11,Payton Talbott,score order #11,fight record,0.388,0.364,0.124,0.1,1655.721,1655.721,0.0,False,1.0,+2.0 QW +0.0 proof -1.0 blowout -0.0 weak,2,2,False,4-1,W3,64,0.0,10.0,11.0
-Bantamweight,12,Elijah Smith,score order #12,fight record,0.331,0.253,0.077,0.0,1619.309,1619.309,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,29,0.0,12.0,14.0
-Bantamweight,13,Vinicius Oliveira,score order #13,fight record,0.323,0.231,0.093,0.0,1611.811,1611.811,0.0,False,0.5,+1.0 QW +0.0 proof -0.5 blowout -0.0 weak,0,1,False,4-1,W1,169,0.0,13.0,13.0
-Bantamweight,14,Marlon Vera,score order #14,fight record,0.284,0.457,0.127,0.3,1686.213,1686.213,0.0,False,1.05,+2.8 QW +0.0 proof -0.2 blowout -1.5 weak,4,5,True,1-4,W1,78,0.0,14.0,16.0
-Bantamweight,15,Aiemann Zahabi,score order #15,fight record,0.277,0.138,0.139,0.0,1581.201,1581.201,0.0,False,1.25,+1.5 QW +0.0 proof -0.0 blowout -0.2 weak,1,2,False,4-1,L1,175,0.075,14.0,16.0
-Bantamweight,16,Deiveson Figueiredo,score order #16,fight record,0.265,0.312,0.353,0.4,1638.707,1638.707,0.0,False,4.7,+6.4 QW +0.0 proof -1.8 blowout -0.0 weak,9,10,True,1-4,L3,64,0.037,11.0,22.0
-Bantamweight,17,Brady Hiestand,score order #17,fight record,0.261,0.299,0.062,0.1,1634.295,1634.295,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-1,W4,71,0.0,15.0,17.0
-Bantamweight,18,Raoni Barcelos,score order #18,fight record,0.207,0.23,0.077,0.1,1611.637,1611.637,0.0,False,0.25,+1.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,1,False,4-1,L1,71,0.089,17.0,19.0
-Bantamweight,19,Juan Diaz,score order #19,fight record,0.207,0.145,0.062,0.0,1583.828,1583.828,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,22,0.0,18.0,19.0
-Bantamweight,20,Cody Haddon,score order #20,fight record,0.196,0.135,0.062,0.0,1580.237,1580.237,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,190,0.0,20.0,21.0
-Bantamweight,21,Bryce Mitchell,score order #21,fight record,0.188,0.259,0.029,0.1,1621.038,1621.038,0.0,False,-0.525,+1.0 QW +0.0 proof -0.5 blowout -1.0 weak,1,2,False,3-2,W2,183,0.051,17.0,22.0
-Bantamweight,22,Ethyn Ewing,score order #22,fight record,0.159,0.097,0.062,0.0,1567.853,1567.853,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,246,0.0,21.0,23.0
-Bantamweight,23,Henry Cejudo,score order #23,fight record,0.158,0.41,0.148,0.4,1670.725,1670.725,0.0,False,1.4,+2.8 QW +0.3 proof -1.0 blowout -0.8 weak,7,8,True,1-4,L4,365,0.0,21.0,23.0
-Bantamweight,24,Abdul Hussein,score order #24,fight record,0.117,0.055,0.062,0.0,1554.128,1554.128,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,1,0.0,24.0,24.0
-Bantamweight,25,Jakub Wiklacz,score order #25,fight record,0.107,0.045,0.062,0.0,1550.781,1550.781,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,302,0.0,25.0,26.0
-Bantamweight,26,Pavel Andrusca,score order #26,fight record,0.098,0.021,0.077,0.0,1542.803,1542.803,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,1,0.0,25.0,30.0
-Bantamweight,27,Hector Santiago,score order #27,fight record,0.092,0.03,0.062,0.0,1545.896,1545.896,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,27.0,29.0
-Bantamweight,28,Rob Font,score order #28,fight record,0.072,0.283,0.09,0.3,1628.962,1628.962,0.0,False,0.45,+2.4 QW +0.0 proof -1.0 blowout -1.0 weak,4,6,True,2-3,L2,274,0.0,26.0,29.0
-Bantamweight,29,Francesco Nuzzi,score order #29,fight record,0.062,0.0,0.062,0.0,1535.967,1535.967,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,28.0,31.0
-Bantamweight,30,Chris Gutierrez,score order #30,fight record,0.05,0.163,-0.012,0.1,1589.505,1607.505,18.0,False,-1.2,+0.3 QW +0.0 proof -0.5 blowout -1.0 weak,0,1,False,3-2,L1,428,0.0,26.0,32.0
-Featherweight,0,Alexander Volkanovski,title holder,title holder or reserved,1.686,0.976,0.71,0.0,1849.648,1849.648,0.0,False,9.65,+9.9 QW +0.0 proof -0.0 blowout -0.2 weak,12,12,True,3-2,W3,43,0.026,0.0,0.0
-Featherweight,1,Kevin Vallejos,score order #5; placement rules -> #1,fight record,0.727,0.493,0.233,0.0,1691.882,1691.882,0.0,False,2.5,+2.5 QW +0.0 proof -0.0 blowout -0.0 weak,1,3,False,5-0,W5,15,0.0,1.0,1.0
-Featherweight,2,Aljamain Sterling,score order #1; placement rules -> #2,fight record,1.391,0.767,0.623,0.0,1781.382,1781.382,0.0,False,8.35,+8.2 QW +0.7 proof -0.5 blowout -0.0 weak,12,14,True,3-2,L1,15,0.051,2.0,2.0
-Featherweight,3,Diego Lopes,score order #2; placement rules -> #3,fight record,0.867,0.534,0.333,0.0,1704.981,1704.981,0.0,False,4.0,+4.5 QW +0.0 proof -0.5 blowout -0.0 weak,3,5,True,3-2,W1,175,0.0,3.0,3.0
-Featherweight,4,Movsar Evloev,score order #3; placement rules -> #4,fight record,0.802,0.43,0.372,0.0,1671.22,1671.22,0.0,False,4.575,+4.8 QW +0.0 proof -0.0 blowout -0.2 weak,4,5,True,4-1,L1,43,0.018,4.0,5.0
-Featherweight,5,Jean Silva,score order #4; placement rules -> #5,fight record,0.734,0.567,0.167,0.0,1715.989,1715.989,0.0,False,1.5,+1.8 QW +0.0 proof -0.2 blowout -0.0 weak,1,2,False,4-1,W2,85,0.058,4.0,5.0
-Featherweight,6,Steve Garcia,score order #6,fight record,0.663,0.496,0.167,0.0,1692.701,1692.701,0.0,False,1.5,+1.0 QW +0.5 proof -0.0 blowout -0.0 weak,0,2,False,4-1,L1,175,0.078,6.0,6.0
-Featherweight,7,Lerone Murphy,score order #7,fight record,0.616,0.433,0.183,0.0,1672.156,1672.156,0.0,False,1.75,+2.0 QW +0.0 proof -0.0 blowout -0.2 weak,1,3,False,4-1,L1,260,0.0,7.0,7.0
-Featherweight,8,Arnold Allen,score order #8,fight record,0.614,0.499,0.215,0.1,1693.592,1693.592,0.0,False,2.225,+3.2 QW +0.0 proof -0.0 blowout -1.0 weak,3,5,True,2-3,W1,204,0.0,8.0,8.0
-Featherweight,9,Youssef Zalal,score order #9,fight record,0.546,0.362,0.183,0.0,1649.086,1649.086,0.0,False,1.75,+2.0 QW +0.0 proof -0.2 blowout -0.0 weak,2,2,False,4-1,L1,225,0.0,9.0,9.0
-Featherweight,10,Mairon Santos,score order #10,fight record,0.399,0.332,0.067,0.0,1639.233,1639.233,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,1,0.0,10.0,10.0
-Featherweight,11,Pat Sabatini,score order #11,fight record,0.347,0.381,0.067,0.1,1655.02,1655.02,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-1,W4,211,0.136,11.0,12.0
-Featherweight,12,Luke Riley,score order #12,fight record,0.344,0.277,0.067,0.0,1621.109,1621.109,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,1,0.0,11.0,12.0
-Featherweight,13,Tommy McMillen,score order #13,fight record,0.282,0.215,0.067,0.0,1600.91,1600.91,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,85,0.0,13.0,14.0
-Featherweight,14,Melquizael Costa,score order #14,fight record,0.245,0.195,0.05,0.0,1594.308,1594.308,0.0,False,-0.25,+1.2 QW +0.0 proof -0.5 blowout -1.0 weak,0,1,False,4-1,W1,22,0.039,14.0,15.0
-Featherweight,15,Joanderson Brito,score order #15,fight record,0.227,0.467,-0.04,0.2,1683.351,1683.351,0.0,False,-1.6,+0.4 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W3,78,0.0,13.0,16.0
-Featherweight,16,Marcio Barbosa,score order #16,fight record,0.223,0.156,0.067,0.0,1581.648,1581.648,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,106,0.0,15.0,16.0
-Featherweight,17,Chepe Mariscal,score order #17,fight record,0.164,0.247,0.017,0.1,1611.414,1617.414,6.0,False,-0.75,+0.2 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,386,0.0,17.0,17.0
-Featherweight,18,Felipe Lima,score order #18,fight record,0.141,0.241,0.0,0.1,1609.478,1609.478,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,92,0.0,18.0,22.0
-Featherweight,19,Nathaniel Wood,score order #19,fight record,0.14,0.23,0.01,0.1,1605.868,1605.868,0.0,False,-0.85,+0.1 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,92,0.038,18.0,21.0
-Featherweight,20,Jamall Emmers,score order #20,fight record,0.132,0.232,0.0,0.1,1606.552,1606.552,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,W3,106,0.081,20.0,23.0
-Featherweight,21,Sean King III,score order #21,fight record,0.111,0.044,0.067,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,85,0.0,19.0,24.0
-Featherweight,22,Rodrigo Vera,score order #22,fight record,0.111,0.044,0.067,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,190,0.0,18.0,23.0
-Featherweight,23,Yadier del Valle,score order #23,fight record,0.101,0.185,0.017,0.1,1590.955,1590.955,0.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,120,0.0,21.0,27.0
-Featherweight,24,Murtazali Magomedov,score order #24,fight record,0.096,0.03,0.067,0.0,1540.305,1540.305,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,29,0.0,20.0,27.0
-Featherweight,25,David Onama,score order #25,fight record,0.094,0.144,0.05,0.1,1577.779,1587.779,10.0,False,-0.25,+0.5 QW +0.0 proof -0.8 blowout -0.0 weak,0,1,False,4-1,L1,400,0.033,22.0,25.0
-Featherweight,26,Aaron Pico,score order #26,fight record,0.081,0.048,0.033,0.0,1546.327,1546.327,0.0,False,-0.5,+0.0 QW +0.0 proof -0.5 blowout -0.0 weak,0,0,False,2-1,W2,43,0.176,25.0,26.0
-Featherweight,27,Shane Collins,score order #27,fight record,0.056,-0.011,0.067,0.0,1527.061,1527.061,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,169,0.0,26.0,30.0
-Featherweight,28,Dooho Choi,score order #33; placement rules -> #28,fight record,-0.035,0.163,0.002,0.2,1583.878,1583.878,0.0,False,-0.975,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-2,L1,78,0.217,27.0,33.0
-Featherweight,29,Daniel Santos,score order #28; placement rules -> #29,fight record,0.05,0.15,0.0,0.1,1579.539,1579.539,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,43,0.061,25.0,32.0
-Featherweight,30,Ezra Elliott,score order #29; placement rules -> #30,fight record,0.043,-0.024,0.067,0.0,1522.909,1522.909,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,141,0.0,28.0,32.0
-Flyweight,0,Joshua Van,title holder,title holder or reserved,0.894,0.522,0.373,0.0,1693.213,1693.213,0.0,False,6.5,+7.5 QW +0.0 proof -0.0 blowout -1.0 weak,4,6,True,5-0,W8,78,0.06,0.0,0.0
-Flyweight,1,Manel Kape,score order #2; placement rules -> #1,fight record,0.892,0.614,0.278,0.0,1721.508,1721.508,0.0,False,4.6,+5.1 QW +0.0 proof -0.0 blowout -0.5 weak,4,5,True,4-1,W4,169,0.0,1.0,1.0
-Flyweight,2,Kyoji Horiguchi,score order #4; placement rules -> #2,fight record,0.645,0.474,0.171,0.0,1678.684,1678.684,0.0,False,2.45,+2.7 QW +0.0 proof -0.0 blowout -0.2 weak,3,6,True,4-1,W1,15,0.0,2.0,2.0
-Flyweight,3,Asu Almabayev,score order #6; placement rules -> #3,fight record,0.516,0.342,0.174,0.0,1638.434,1638.434,0.0,False,2.5,+2.5 QW +0.5 proof -0.0 blowout -0.5 weak,2,3,False,3-2,L1,15,0.028,3.0,3.0
-Flyweight,4,Alexandre Pantoja,score order #1; placement rules -> #4,fight record,0.93,0.542,0.387,0.0,1699.594,1699.594,0.0,False,6.8,+7.3 QW +0.0 proof -0.5 blowout -0.0 weak,9,10,True,3-2,L2,78,0.028,4.0,4.0
-Flyweight,5,Tatsuro Taira,score order #3; placement rules -> #5,fight record,0.786,0.612,0.174,0.0,1720.939,1720.939,0.0,False,2.5,+3.0 QW +0.0 proof -0.0 blowout -0.5 weak,2,2,False,3-2,L1,211,0.032,5.0,5.0
-Flyweight,6,Brandon Moreno,score order #5; placement rules -> #6,fight record,0.608,0.402,0.305,0.1,1656.683,1656.683,0.0,False,5.15,+6.6 QW +0.0 proof -0.0 blowout -1.5 weak,10,10,True,3-2,W1,85,0.011,6.0,6.0
-Flyweight,7,Brandon Royval,score order #7,fight record,0.427,0.227,0.3,0.1,1603.137,1603.137,0.0,False,5.05,+6.5 QW +0.0 proof -0.8 blowout -0.8 weak,7,8,True,3-2,W1,148,0.057,7.0,8.0
-Flyweight,8,Amir Albazi,score order #8,fight record,0.333,0.276,0.057,0.0,1618.001,1618.001,0.0,False,0.15,+0.9 QW +0.0 proof -0.8 blowout -0.0 weak,1,1,False,3-2,W1,15,0.0,7.0,8.0
-Flyweight,9,Kai Kara-France,score order #9,fight record,0.225,0.133,0.191,0.1,1574.532,1620.532,46.0,False,2.85,+3.0 QW +0.1 proof -0.0 blowout -0.2 weak,4,5,True,2-3,L1,526,0.039,9.0,10.0
-Flyweight,10,Imanol Rodriguez,score order #10,fight record,0.172,0.122,0.05,0.0,1571.069,1571.069,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,64,0.0,9.0,10.0
-Flyweight,11,Ramazan Temirov,score order #11,fight record,0.099,0.0,0.099,0.0,1533.766,1533.766,0.0,False,1.0,+1.5 QW +0.0 proof -0.5 blowout -0.0 weak,1,2,False,3-1,L1,43,0.196,11.0,12.0
-Flyweight,12,Tagir Ulanbekov,score order #12,fight record,0.06,0.136,0.025,0.1,1575.206,1579.206,4.0,False,-0.5,+0.5 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,4-1,L1,379,0.0,11.0,13.0
-Flyweight,13,Fabia Sintes,score order #13,fight record,-0.002,-0.052,0.05,0.0,1517.873,1517.873,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,92,0.0,13.0,17.0
-Flyweight,14,Tim Elliott,score order #14,fight record,-0.009,0.097,0.094,0.2,1563.317,1563.317,0.0,False,0.9,+1.6 QW +0.1 proof -0.0 blowout -0.8 weak,1,6,True,3-2,W1,85,0.0,14.0,16.0
-Flyweight,15,Andre Lima,score order #15,fight record,-0.009,0.091,0.0,0.1,1561.521,1561.521,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,99,0.0,13.0,16.0
-Flyweight,16,Rei Tsuruya,score order #16,fight record,-0.032,0.068,0.0,0.1,1554.531,1554.531,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-1,W2,99,0.0,15.0,17.0
-Flyweight,17,Jose Ochoa,score order #17,fight record,-0.036,0.089,-0.025,0.1,1561.05,1561.05,0.0,False,-1.5,+0.0 QW +0.0 proof -0.5 blowout -1.0 weak,0,0,False,2-2,W1,211,0.0,14.0,18.0
-Flyweight,18,Sumudaerji,score order #18,fight record,-0.069,0.031,0.0,0.1,1543.271,1543.271,0.0,False,-1.0,+0.5 QW +0.0 proof -0.5 blowout -1.0 weak,0,1,False,4-1,W4,99,0.0,18.0,19.0
-Flyweight,19,Alex Perez,score order #19,fight record,-0.086,0.172,0.042,0.3,1586.338,1586.338,0.0,False,-0.15,+2.6 QW +0.0 proof -0.0 blowout -2.8 weak,2,4,False,2-3,L1,99,0.039,19.0,22.0
-Flyweight,20,Alden Coria,score order #20,fight record,-0.093,0.007,0.0,0.1,1535.941,1535.941,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-1,L1,64,0.106,20.0,22.0
-Flyweight,21,Charles Johnson,score order #21,fight record,-0.095,0.042,-0.037,0.1,1546.645,1546.645,0.0,False,-1.75,+0.5 QW +0.0 proof -0.8 blowout -1.5 weak,0,1,False,3-2,W1,113,0.041,19.0,25.0
-Flyweight,22,Nyamjargal Tumendemberel,score order #22,fight record,-0.102,-0.002,0.0,0.1,1533.237,1533.237,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W2,274,0.0,22.0,23.0
-Flyweight,23,Lone'er Kavanagh,score order #23,fight record,-0.104,-0.103,0.099,0.1,1502.309,1502.309,0.0,False,1.0,+2.0 QW +0.0 proof -0.0 blowout -1.0 weak,2,2,False,3-2,W1,43,0.116,11.0,28.0
-Flyweight,24,Bilal Hasan,score order #24,fight record,-0.118,-0.018,0.0,0.1,1528.258,1528.258,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,L1,22,0.0,24.0,25.0
-Flyweight,25,Alessandro Costa,score order #25,fight record,-0.12,0.004,-0.025,0.1,1535.138,1535.138,0.0,False,-1.5,+0.0 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,L1,15,0.114,23.0,26.0
-Flyweight,26,Steve Erceg,score order #26,fight record,-0.121,-0.025,0.104,0.2,1526.08,1526.08,0.0,False,1.1,+2.1 QW +0.5 proof -1.2 blowout -0.2 weak,2,3,False,2-3,L1,134,0.11,20.0,29.0
-Flyweight,27,Jafel Filho,score order #27,fight record,-0.135,0.114,-0.05,0.2,1568.766,1568.766,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W1,1,0.0,21.0,28.0
-Flyweight,28,Joseph Morales,score order #28,fight record,-0.141,0.134,0.025,0.3,1574.79,1574.79,0.0,False,-0.5,+0.0 QW +0.0 proof -0.0 blowout -0.5 weak,0,0,False,2-3,L1,85,0.071,26.0,28.0
-Flyweight,29,Edgar Chairez,score order #29,fight record,-0.167,0.045,-0.012,0.2,1547.654,1547.654,0.0,False,-1.25,+0.5 QW +0.0 proof -0.0 blowout -1.8 weak,0,1,False,3-2,L1,85,0.0,27.0,29.0
-Flyweight,30,HyunSung Park,score order #30,fight record,-0.188,-0.076,-0.012,0.1,1510.656,1524.656,14.0,False,-1.25,+0.0 QW +0.0 proof -0.5 blowout -0.8 weak,0,0,False,3-2,L2,414,0.0,29.0,30.0
-Heavyweight,0,Ciryl Gane,title holder,title holder or reserved,1.104,0.805,0.399,0.1,1811.344,1811.344,0.0,False,7.65,+7.7 QW +0.0 proof -0.0 blowout -0.0 weak,9,9,True,4-1,W4,22,0.0,0.0,0.0
-Heavyweight,0,Tom Aspinall,"reserved: vacated with injury, owed a title shot",title holder or reserved,0.861,0.638,0.223,0.0,1753.145,1753.145,0.0,True,3.825,+3.8 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,4-1,W3,407,0.024,0.0,0.0
-Heavyweight,1,Alexander Volkov,score order #2; placement rules -> #1,fight record,1.167,0.724,0.443,0.0,1783.098,1783.098,0.0,False,8.6,+8.8 QW +0.0 proof -0.0 blowout -0.2 weak,11,13,True,4-1,W3,43,0.008,1.0,1.0
-Heavyweight,2,Sergei Pavlovich,score order #4; placement rules -> #2,fight record,0.764,0.455,0.309,0.0,1689.331,1689.331,0.0,False,5.7,+5.9 QW +0.0 proof -0.2 blowout -0.0 weak,6,8,True,3-2,W3,190,0.048,2.0,2.0
-Heavyweight,3,Johnny Walker,score order #5; placement rules -> #3,fight record,0.634,0.486,0.148,0.0,1700.134,1700.134,0.0,False,2.2,+3.3 QW +0.1 proof -0.8 blowout -0.5 weak,3,6,True,3-2,W2,29,0.11,3.0,3.0
-Heavyweight,4,Alex Pereira,score order #1; placement rules -> #4,override (config),1.201,0.721,0.48,0.0,1782.076,1782.076,0.0,False,9.4,+9.9 QW +0.0 proof -0.2 blowout -0.2 weak,8,8,True,3-2,L1,175,0.027,4.0,4.0
-Heavyweight,5,Josh Hokit,score order #6; placement rules -> #5,fight record,0.519,0.369,0.15,0.0,1659.294,1659.294,0.0,False,2.25,+2.5 QW +0.0 proof -0.0 blowout -0.2 weak,2,2,False,4-1,L1,22,0.0,5.0,5.0
-Heavyweight,6,Curtis Blaydes,score order #3; placement rules -> #6,fight record,0.765,0.567,0.298,0.1,1728.527,1728.527,0.0,False,5.45,+6.7 QW +0.0 proof -0.2 blowout -1.0 weak,12,13,True,3-2,W1,85,0.045,6.0,6.0
-Heavyweight,7,Waldo Cortes Acosta,score order #7,fight record,0.431,0.458,0.173,0.2,1690.255,1690.255,0.0,False,2.75,+4.0 QW +0.5 proof -0.0 blowout -1.8 weak,3,4,False,2-3,L3,29,0.025,7.0,8.0
-Heavyweight,8,Derrick Lewis,score order #8,fight record,0.409,0.261,0.248,0.1,1621.59,1621.59,0.0,False,4.375,+4.9 QW +0.0 proof -0.0 blowout -0.5 weak,9,14,True,2-3,L2,175,0.102,7.0,11.0
-Heavyweight,9,Valter Walker,score order #9,fight record,0.364,0.33,0.035,0.0,1645.479,1645.479,0.0,False,-0.25,+0.8 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,5-0,W5,134,0.0,8.0,10.0
-Heavyweight,10,Mario Pinto,score order #10,fight record,0.339,0.281,0.058,0.0,1628.512,1628.512,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,92,0.0,9.0,11.0
-Heavyweight,11,Rizvan Kuniev,score order #11,fight record,0.338,0.188,0.15,0.0,1595.963,1595.963,0.0,False,2.25,+2.0 QW +0.5 proof -0.2 blowout -0.0 weak,2,2,False,2-2,L1,43,0.0,9.0,12.0
-Heavyweight,12,Brando Pericic,score order #12,fight record,0.33,0.261,0.069,0.0,1621.52,1621.52,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,3-0,W3,218,0.0,10.0,12.0
-Heavyweight,13,Anthony Wint,score order #13,fight record,0.2,0.154,0.046,0.0,1584.204,1584.204,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,64,0.0,13.0,14.0
-Heavyweight,14,Vitor Petrino,score order #14,fight record,0.187,0.264,0.023,0.1,1622.603,1622.603,0.0,False,-0.5,+1.0 QW +0.0 proof -0.5 blowout -1.0 weak,1,1,False,4-1,W4,106,0.061,13.0,14.0
-Heavyweight,15,Gokhan Saricam,score order #15,fight record,0.123,0.077,0.046,0.0,1557.334,1557.334,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,232,0.0,15.0,15.0
-Heavyweight,16,Joel Faglier,score order #16,fight record,0.114,0.067,0.046,0.0,1554.0,1554.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,50,0.0,16.0,16.0
-Heavyweight,17,Jovan Leka,score order #17,fight record,0.088,0.042,0.046,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,127,0.0,17.0,17.0
-Heavyweight,18,Jose Montanha,score order #18,fight record,0.08,0.034,0.046,0.0,1542.335,1542.335,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,120,0.0,18.0,18.0
-Heavyweight,19,Tallison Teixeira,score order #19,fight record,0.035,0.0,0.035,0.0,1530.456,1530.456,0.0,False,-0.25,+0.5 QW +0.0 proof -0.8 blowout -0.0 weak,0,1,False,3-2,W1,15,0.09,19.0,19.0
-Heavyweight,20,Ante Delija,score order #20,fight record,-0.025,-0.071,0.046,0.0,1505.571,1505.571,0.0,False,0.0,+1.0 QW +0.0 proof -0.5 blowout -0.5 weak,1,1,False,1-2,L2,288,0.176,20.0,22.0
-Heavyweight,21,Mick Parkin,score order #21,fight record,-0.032,0.079,-0.012,0.1,1558.15,1558.15,0.0,False,-1.25,+0.0 QW +0.0 proof -0.8 blowout -0.5 weak,0,0,False,3-2,L2,64,0.069,20.0,22.0
-Heavyweight,22,Steven Asplund,score order #22,fight record,-0.063,0.037,0.0,0.1,1543.204,1543.204,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W1,120,0.0,21.0,23.0
-Heavyweight,23,Tyrell Fortune,score order #23,fight record,-0.071,-0.14,0.069,0.0,1481.592,1481.592,0.0,False,0.5,+1.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,1,False,1-1,L1,134,0.338,21.0,23.0
-Heavyweight,24,Serghei Spivac,score order #24,fight record,-0.112,0.098,0.09,0.3,1564.612,1564.612,0.0,False,0.95,+3.2 QW +0.0 proof -1.5 blowout -0.8 weak,3,6,True,2-3,L1,106,0.085,24.0,24.0
-Heavyweight,25,Allen Frye Jr.,score order #25,fight record,-0.167,-0.067,0.0,0.1,1507.167,1507.167,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,W1,57,0.0,25.0,26.0
-Heavyweight,26,RJ Harris,score order #26,fight record,-0.172,-0.072,0.0,0.1,1505.403,1505.403,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,57,0.296,26.0,27.0
-Heavyweight,27,Ryan Spann,score order #27,fight record,-0.174,0.057,-0.031,0.2,1550.364,1550.364,0.0,False,-1.675,+1.1 QW +0.0 proof -0.0 blowout -2.8 weak,1,2,False,3-2,L1,92,0.107,25.0,29.0
-Heavyweight,28,Gable Steveson,score order #28,fight record,-0.197,-0.097,0.0,0.1,1496.67,1496.67,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,78,0.338,27.0,28.0
-Heavyweight,29,Martin Buday,score order #29,fight record,-0.21,-0.122,0.012,0.1,1487.959,1525.959,38.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W3,498,0.053,28.0,31.0
-Heavyweight,30,Tanner Boser,score order #30,fight record,-0.244,0.152,0.003,0.4,1583.636,1583.636,0.0,False,-0.925,+0.1 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-3,W1,50,0.092,29.0,35.0
-Light Heavyweight,0,Carlos Ulberg,title holder,title holder or reserved,0.803,0.476,0.327,0.0,1711.097,1711.097,0.0,False,5.5,+5.5 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,5-0,W10,239,0.061,0.0,0.0
-Light Heavyweight,1,Magomed Ankalaev,score order #1,fight record,0.986,0.551,0.435,0.0,1737.525,1737.525,0.0,False,7.65,+7.9 QW +0.0 proof -0.2 blowout -0.0 weak,8,8,True,4-1,W1,134,0.0,1.0,1.0
-Light Heavyweight,2,Paulo Costa,score order #2,override (config),0.691,0.511,0.18,0.0,1723.433,1723.433,0.0,False,2.575,+2.3 QW +0.5 proof -0.0 blowout -0.2 weak,3,4,False,3-2,W2,239,0.008,2.0,3.0
-Light Heavyweight,3,Navajo Stirling,score order #3,fight record,0.667,0.465,0.201,0.0,1707.543,1707.543,0.0,False,3.0,+3.0 QW +0.0 proof -0.0 blowout -0.0 weak,2,2,False,5-0,W7,15,0.0,2.0,3.0
-Light Heavyweight,4,Jiri Prochazka,score order #4,fight record,0.652,0.414,0.337,0.1,1689.6,1689.6,0.0,False,5.7,+6.5 QW +0.0 proof -0.8 blowout -0.0 weak,6,6,True,2-3,L2,15,0.06,4.0,5.0
-Light Heavyweight,5,Dominick Reyes,score order #5,fight record,0.625,0.391,0.234,0.0,1681.376,1681.376,0.0,False,3.65,+3.9 QW +0.0 proof -0.2 blowout -0.0 weak,5,7,True,4-1,W2,43,0.112,4.0,5.0
-Light Heavyweight,6,Volkan Oezdemir,score order #6,fight record,0.462,0.248,0.214,0.0,1631.398,1635.398,4.0,False,3.25,+3.8 QW +0.0 proof -0.5 blowout -0.0 weak,7,8,True,3-2,W1,379,0.047,6.0,6.0
-Light Heavyweight,7,Bogdan Guskov,score order #7,fight record,0.424,0.273,0.151,0.0,1640.047,1640.047,0.0,False,2.0,+1.5 QW +0.5 proof -0.0 blowout -0.0 weak,1,2,False,4-1,L1,134,0.037,7.0,7.0
-Light Heavyweight,8,Reinier de Ridder,score order #8,override (config),0.375,0.249,0.126,0.0,1631.703,1631.703,0.0,False,1.5,+2.5 QW +0.0 proof -0.5 blowout -0.5 weak,1,2,False,3-2,W1,106,0.078,8.0,9.0
-Light Heavyweight,9,Abdul Rakhman Yakhyaev,score order #9,fight record,0.365,0.289,0.076,0.0,1645.808,1645.808,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,4-0,W4,43,0.0,8.0,10.0
-Light Heavyweight,10,Khalil Rountree Jr.,score order #10,fight record,0.326,0.145,0.181,0.0,1595.102,1613.102,18.0,False,2.6,+3.1 QW +0.0 proof -0.0 blowout -0.5 weak,2,4,False,3-2,L1,428,0.061,9.0,11.0
-Light Heavyweight,11,Azamat Murzakanov,score order #11,fight record,0.269,0.291,0.078,0.1,1646.223,1646.223,0.0,False,0.55,+1.8 QW +0.0 proof -0.5 blowout -0.8 weak,1,3,False,3-2,L2,43,0.082,10.0,11.0
-Light Heavyweight,12,Jan Blachowicz,score order #12,fight record,0.167,0.391,0.176,0.4,1681.398,1681.398,0.0,False,2.5,+3.8 QW +0.0 proof -0.8 blowout -0.5 weak,7,8,True,1-4,L3,127,0.029,12.0,12.0
-Light Heavyweight,13,Muhammad Saidov,score order #13,fight record,0.112,0.049,0.063,0.0,1561.442,1561.442,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,134,0.0,13.0,15.0
-Light Heavyweight,14,Lucas Fernando,score order #14,fight record,0.096,0.046,0.05,0.0,1560.382,1560.382,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,29,0.0,14.0,16.0
-Light Heavyweight,15,Alonzo Menifield,score order #15,fight record,0.082,0.101,-0.019,0.0,1579.615,1579.615,0.0,False,-1.375,+0.9 QW +0.0 proof -1.5 blowout -0.8 weak,0,2,False,4-1,W2,78,0.1,13.0,17.0
-Light Heavyweight,16,Jamahal Hill,score order #16,fight record,0.078,0.057,0.121,0.1,1564.483,1612.483,48.0,False,1.4,+2.4 QW +0.0 proof -0.8 blowout -0.2 weak,3,5,True,2-3,L3,533,0.097,14.0,18.0
-Light Heavyweight,17,Aleksandar Rakic,score order #17,fight record,0.077,0.299,0.078,0.3,1649.34,1649.34,0.0,False,0.55,+1.5 QW +0.0 proof -0.5 blowout -0.5 weak,2,4,False,1-4,W1,127,0.045,14.0,17.0
-Light Heavyweight,18,Iwo Baraniewski,score order #18,fight record,0.044,0.131,0.013,0.1,1590.447,1590.447,0.0,False,-0.75,+0.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,3-1,L1,78,0.0,17.0,20.0
-Light Heavyweight,19,Liu Ce,score order #19,fight record,0.036,-0.015,0.05,0.0,1539.164,1539.164,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,18.0,19.0
-Light Heavyweight,20,Luis Hernandez,score order #20,fight record,0.025,-0.025,0.05,0.0,1535.429,1535.429,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,71,0.0,19.0,20.0
-Light Heavyweight,21,Uran Satybaldiev,score order #21,fight record,-0.029,0.071,0.0,0.1,1569.288,1569.288,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W2,1,0.0,21.0,22.0
-Light Heavyweight,22,Magomed Tuchalov,score order #22,fight record,-0.06,-0.11,0.05,0.0,1505.601,1505.601,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,1,0.0,21.0,25.0
-Light Heavyweight,23,Modestas Bukauskas,score order #23,fight record,-0.067,0.021,0.013,0.1,1551.537,1551.537,0.0,False,-0.75,+0.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W2,92,0.174,22.0,23.0
-Light Heavyweight,24,Christian Edwards,score order #24,fight record,-0.074,0.026,0.0,0.1,1553.609,1553.609,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,W1,71,0.0,23.0,24.0
-Light Heavyweight,25,Dustin Jacoby,score order #25,fight record,-0.139,0.136,-0.076,0.2,1592.133,1592.133,0.0,False,-2.5,+0.0 QW +0.0 proof -0.8 blowout -1.8 weak,0,0,False,3-2,L1,134,0.056,24.0,26.0
-Light Heavyweight,26,Jimmy Crute,score order #26,fight record,-0.166,0.08,0.054,0.3,1572.377,1592.377,20.0,False,0.075,+0.1 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-3,W2,435,0.087,25.0,26.0
-Light Heavyweight,27,Zhang Mingyang,score order #27,fight record,-0.195,0.005,0.0,0.2,1545.978,1545.978,0.0,False,-1.0,+0.5 QW +0.0 proof -1.5 blowout -0.0 weak,0,1,False,3-2,L2,190,0.242,27.0,27.0
-Light Heavyweight,28,Billy Elekana,score order #28,fight record,-0.245,-0.007,-0.038,0.2,1541.856,1541.856,0.0,False,-1.75,+0.0 QW +0.0 proof -0.0 blowout -1.8 weak,0,0,False,3-2,L1,29,0.0,28.0,28.0
-Light Heavyweight,29,Diyar Nurgozhay,score order #29,fight record,-0.27,-0.02,-0.05,0.2,1537.314,1537.314,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W3,15,0.0,29.0,29.0
-Light Heavyweight,30,Ivan Gnizditskiy,score order #30,fight record,-0.345,-0.245,0.0,0.1,1458.605,1458.605,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,0-1,L1,1,0.675,30.0,32.0
-Lightweight,0,Justin Gaethje,title holder,title holder or reserved,1.157,0.569,0.588,0.0,1735.537,1735.537,0.0,False,7.65,+7.9 QW +0.0 proof -0.0 blowout -0.2 weak,10,11,True,4-1,W3,175,0.07,0.0,0.0
-Lightweight,1,Ilia Topuria,score order #3; placement rules -> #1,fight record,1.211,0.718,0.493,0.0,1785.344,1785.344,0.0,False,6.25,+6.5 QW +0.0 proof -0.0 blowout -0.2 weak,5,5,True,4-1,L1,175,0.039,1.0,1.0
-Lightweight,2,Charles Oliveira,score order #2,fight record,1.512,0.935,0.576,0.0,1858.168,1858.168,0.0,False,7.475,+7.9 QW +0.1 proof -0.2 blowout -0.2 weak,12,12,True,3-2,W2,274,0.036,2.0,2.0
-Lightweight,3,Max Holloway,score order #1; placement rules -> #3,fight record,1.523,0.95,0.573,0.0,1863.14,1863.14,0.0,False,7.425,+7.9 QW +0.0 proof -0.2 blowout -0.2 weak,15,15,True,3-2,W1,148,0.0,3.0,3.0
-Lightweight,4,Arman Tsarukyan,score order #4,fight record,1.089,0.702,0.388,0.0,1780.035,1780.035,0.0,False,4.7,+4.7 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,5-0,W6,78,0.0,4.0,4.0
-Lightweight,5,Paddy Pimblett,score order #5,fight record,0.79,0.518,0.272,0.0,1718.659,1718.659,0.0,False,3.0,+3.2 QW +0.0 proof -0.2 blowout -0.0 weak,2,3,False,4-1,W1,148,0.0,5.0,5.0
-Lightweight,6,Benoit Saint Denis,score order #6,fight record,0.675,0.468,0.207,0.0,1701.828,1701.828,0.0,False,2.05,+2.8 QW +0.5 proof -1.2 blowout -0.0 weak,2,4,False,4-1,L1,148,0.064,6.0,6.0
-Lightweight,7,Quillan Salkilld,score order #7,fight record,0.628,0.442,0.187,0.0,1692.993,1692.993,0.0,False,1.75,+1.8 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W6,120,0.0,7.0,7.0
-Lightweight,8,Grant Dawson,score order #8,fight record,0.512,0.574,0.037,0.1,1737.327,1737.327,0.0,False,-0.45,+0.6 QW +0.0 proof -1.0 blowout -0.0 weak,0,1,False,4-1,W2,43,0.069,8.0,8.0
-Lightweight,9,Mateusz Gamrot,score order #9,fight record,0.343,0.486,0.156,0.3,1707.925,1707.925,0.0,False,1.3,+2.3 QW +0.5 proof -0.8 blowout -0.8 weak,2,5,True,2-3,L1,120,0.0,9.0,9.0
-Lightweight,10,Chris Padilla,score order #10,fight record,0.329,0.244,0.085,0.0,1626.923,1626.923,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,106,0.0,10.0,10.0
-Lightweight,11,Tom Nolan,score order #12; placement rules -> #11,fight record,0.276,0.208,0.068,0.0,1614.832,1614.832,0.0,False,0.0,+1.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,2,False,5-0,W6,36,0.085,11.0,12.0
-Lightweight,12,Renato Moicano,score order #11; placement rules -> #12,fight record,0.295,0.322,0.173,0.2,1653.044,1653.044,0.0,False,1.55,+3.0 QW +0.0 proof -0.2 blowout -1.2 weak,3,6,True,2-3,L1,36,0.107,12.0,13.0
-Lightweight,13,Tommy Gantt,score order #13,fight record,0.229,0.144,0.085,0.0,1593.4,1593.4,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,85,0.0,13.0,15.0
-Lightweight,14,Mauricio Ruffy,score order #16; placement rules -> #14,fight record,0.216,0.197,0.119,0.1,1611.252,1611.252,0.0,False,0.75,+1.8 QW +0.0 proof -0.2 blowout -0.8 weak,1,2,False,3-2,L1,78,0.042,13.0,16.0
-Lightweight,15,King Green,score order #14; placement rules -> #15,fight record,0.227,0.358,-0.031,0.1,1665.0,1665.0,0.0,False,-1.45,+1.5 QW +0.0 proof -3.0 blowout -0.0 weak,2,2,False,4-1,L1,64,0.097,11.0,20.0
-Lightweight,16,Rafael Fiziev,score order #15; placement rules -> #16,fight record,0.225,0.263,0.161,0.2,1633.361,1633.361,0.0,False,1.375,+1.3 QW +0.8 proof -0.0 blowout -0.8 weak,1,3,False,2-3,W1,162,0.101,14.0,17.0
-Lightweight,17,MarQuel Mederos,score order #17,fight record,0.212,0.144,0.068,0.0,1593.528,1593.528,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,106,0.0,15.0,18.0
-Lightweight,18,Salahdine Parnasse,score order #19; placement rules -> #18,fight record,0.123,-0.013,0.136,0.0,1540.879,1540.879,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,1,1,False,1-0,W1,92,0.0,17.0,21.0
-Lightweight,19,Dan Hooker,score order #18; placement rules -> #19,fight record,0.177,0.211,0.167,0.2,1615.755,1615.755,0.0,False,1.45,+3.2 QW +0.0 proof -1.2 blowout -0.5 weak,3,6,True,2-3,W1,15,0.12,18.0,22.0
-Lightweight,20,Alexander Hernandez,score order #20,fight record,0.121,0.212,0.008,0.1,1616.364,1616.364,0.0,False,-0.875,+1.1 QW +0.0 proof -0.0 blowout -2.0 weak,0,1,False,4-1,W1,64,0.071,18.0,23.0
-Lightweight,21,Chris Duncan,score order #21,fight record,0.113,0.13,-0.017,0.0,1588.81,1588.81,0.0,False,-1.25,+0.2 QW +0.0 proof -1.0 blowout -0.5 weak,0,0,False,4-1,W1,22,0.0,21.0,24.0
-Lightweight,22,Esteban Ribovics,score order #22,fight record,0.113,0.213,0.0,0.1,1616.431,1616.431,0.0,False,-1.0,+0.5 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,W2,64,0.0,17.0,22.0
-Lightweight,23,John Mitchell,score order #23,fight record,0.094,0.026,0.068,0.0,1554.0,1554.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,15,0.0,20.0,26.0
-Lightweight,24,Jalin Turner,score order #24,fight record,0.088,0.281,0.007,0.2,1639.247,1639.247,0.0,False,-0.9,+0.8 QW +0.0 proof -1.0 blowout -0.8 weak,0,2,False,3-2,W2,113,0.084,23.0,29.0
-Lightweight,25,Manoel Sousa,score order #25,fight record,0.074,0.006,0.068,0.0,1547.204,1547.204,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,120,0.0,22.0,27.0
-Lightweight,26,Axel Sola,score order #26,fight record,0.061,0.144,0.017,0.1,1593.579,1593.579,0.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W2,92,0.0,25.0,30.0
-Lightweight,27,Cristian Perez,score order #27,fight record,0.055,-0.013,0.068,0.0,1541.166,1541.166,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,50,0.0,24.0,31.0
-Lightweight,28,Magomed Zaynukov,score order #28,fight record,0.049,-0.019,0.068,0.0,1538.95,1538.95,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,134,0.0,25.0,32.1
-Lightweight,29,Tofiq Musayev,score order #35; placement rules -> #29,fight record,-0.054,0.029,0.017,0.1,1555.089,1555.089,0.0,False,-0.75,+0.2 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,2-1,W2,127,0.0,27.0,37.0
-Lightweight,30,Ignacio Bahamondes,score order #29; placement rules -> #30,fight record,0.04,0.24,0.0,0.2,1625.555,1625.555,0.0,False,-1.0,+0.8 QW +0.0 proof -0.8 blowout -1.0 weak,0,1,False,3-2,W1,85,0.0,23.0,30.0
-Middleweight,0,Sean Strickland,title holder,title holder or reserved,1.092,0.601,0.491,0.0,1752.419,1752.419,0.0,False,6.775,+7.0 QW +0.3 proof -0.2 blowout -0.2 weak,6,7,True,3-2,W2,211,0.056,0.0,0.0
-Middleweight,1,Khamzat Chimaev,score order #2; placement rules -> #1,fight record,1.017,0.616,0.401,0.0,1757.609,1757.609,0.0,False,5.35,+5.6 QW +0.0 proof -0.0 blowout -0.2 weak,4,5,True,4-1,L1,211,0.0,1.0,1.0
-Middleweight,2,Dricus Du Plessis,score order #1; placement rules -> #2,fight record,1.28,0.683,0.597,0.0,1781.294,1781.294,0.0,False,8.45,+8.7 QW +0.0 proof -0.2 blowout -0.0 weak,7,8,True,4-1,W1,141,0.0,2.0,2.0
-Middleweight,3,Nassourdine Imavov,score order #3,fight record,0.916,0.464,0.452,0.0,1704.484,1730.484,26.0,False,6.15,+6.2 QW +0.0 proof -0.0 blowout -0.0 weak,5,6,True,5-0,W5,456,0.0,3.0,4.0
-Middleweight,4,Brendan Allen,score order #4,fight record,0.865,0.602,0.363,0.1,1752.674,1752.674,0.0,False,4.75,+5.0 QW +0.5 proof -0.0 blowout -0.8 weak,3,6,True,4-1,W4,57,0.035,3.0,4.0
-Middleweight,5,Gregory Rodrigues,score order #5,fight record,0.633,0.475,0.158,0.0,1708.271,1708.271,0.0,False,1.5,+2.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,2,False,4-1,W4,106,0.071,5.0,7.0
-Middleweight,6,Caio Borralho,score order #6,fight record,0.631,0.394,0.237,0.0,1679.86,1679.86,0.0,False,2.75,+3.0 QW +0.0 proof -0.2 blowout -0.0 weak,2,3,False,4-1,W2,22,0.0,5.0,6.0
-Middleweight,7,Robert Whittaker,score order #7,fight record,0.616,0.516,0.3,0.2,1722.587,1722.587,0.0,False,3.75,+5.2 QW +0.0 proof -0.8 blowout -0.8 weak,10,13,True,3-2,W1,148,0.028,6.0,7.0
-Middleweight,8,Joe Pyfer,score order #8,fight record,0.532,0.497,0.136,0.1,1715.818,1715.818,0.0,False,1.15,+1.9 QW +0.0 proof -0.0 blowout -0.8 weak,1,1,False,4-1,W4,253,0.0,8.0,9.0
-Middleweight,9,Christian Leroy Duncan,score order #9,fight record,0.527,0.385,0.142,0.0,1676.715,1676.715,0.0,False,1.25,+1.8 QW +0.5 proof -1.0 blowout -0.0 weak,1,2,False,4-1,L1,57,0.0,8.0,9.0
-Middleweight,10,Anthony Hernandez,score order #10,fight record,0.479,0.421,0.158,0.1,1689.453,1689.453,0.0,False,1.5,+2.5 QW +0.0 proof -0.0 blowout -1.0 weak,2,3,False,3-2,L2,106,0.095,10.0,10.0
-Middleweight,11,Ikram Aliskerov,score order #11,fight record,0.441,0.337,0.104,0.0,1659.874,1659.874,0.0,False,0.65,+0.9 QW +0.0 proof -0.2 blowout -0.0 weak,0,1,False,4-1,W4,15,0.056,11.0,11.0
-Middleweight,12,Michael Page,score order #12,fight record,0.329,0.171,0.158,0.0,1601.647,1601.647,0.0,False,1.5,+2.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,3,False,4-1,W4,92,0.0,12.0,12.0
-Middleweight,13,Baisangur Susurkaev,score order #13,fight record,0.272,0.209,0.063,0.0,1614.837,1614.837,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,211,0.0,13.0,13.0
-Middleweight,14,Damian Pinas,score order #14,fight record,0.259,0.196,0.063,0.0,1610.279,1610.279,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,64,0.0,14.0,15.0
-Middleweight,15,Edmen Shahbazyan,score order #15,fight record,0.257,0.2,0.057,0.0,1611.736,1611.736,0.0,False,-0.1,+0.4 QW +0.5 proof -0.0 blowout -1.0 weak,0,1,False,4-1,W1,78,0.099,14.0,15.0
-Middleweight,16,Yousri Belgaroui,score order #16,fight record,0.243,0.196,0.047,0.0,1610.242,1610.242,0.0,False,-0.25,+0.0 QW +0.0 proof -0.2 blowout -0.0 weak,0,0,False,3-1,L1,22,0.0,16.0,16.0
-Middleweight,17,Abus Magomedov,score order #17,fight record,0.218,0.255,0.063,0.1,1631.014,1631.014,0.0,False,0.0,+1.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,4-1,W2,43,0.05,17.0,18.0
-Middleweight,18,Ryan Gandra,score order #18,fight record,0.207,0.143,0.063,0.0,1591.912,1591.912,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,78,0.0,17.0,19.0
-Middleweight,19,Bo Nickal,score order #19,fight record,0.201,0.269,0.032,0.1,1636.056,1636.056,0.0,False,-0.5,+0.2 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W2,175,0.096,18.0,19.0
-Middleweight,20,Shara Magomedov,score order #20,fight record,0.147,0.215,0.032,0.1,1617.153,1617.153,0.0,False,-0.5,+0.2 QW +0.0 proof -0.8 blowout -0.0 weak,0,0,False,4-1,W2,162,0.0,20.0,21.0
-Middleweight,21,Roman Dolidze,score order #21,fight record,0.136,0.251,0.085,0.2,1629.598,1629.598,0.0,False,0.35,+3.1 QW +0.0 proof -0.5 blowout -2.2 weak,3,4,False,2-3,L3,106,0.045,21.0,21.0
-Middleweight,22,Ateba Gautier,score order #22,fight record,0.089,0.189,0.0,0.1,1607.994,1607.994,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,64,0.083,22.0,29.0
-Middleweight,23,Nick Galanti,score order #23,fight record,0.082,0.019,0.063,0.0,1548.099,1548.099,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,50,0.0,22.0,24.0
-Middleweight,24,Cezary Oleksiejczuk,score order #24,fight record,0.069,0.006,0.063,0.0,1543.564,1543.564,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,358,0.0,24.0,26.0
-Middleweight,25,Anvarbek Daniyalbekov,score order #25,fight record,0.054,-0.009,0.063,0.0,1538.393,1538.393,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,1,0.0,25.0,27.0
-Middleweight,26,Roman Kopylov,score order #32; placement rules -> #26,fight record,-0.011,0.22,-0.032,0.2,1618.932,1618.932,0.0,False,-1.5,+1.0 QW +0.0 proof -1.8 blowout -0.8 weak,1,1,False,3-2,W3,1,0.0,22.0,33.0
-Middleweight,27,Israel Adesanya,score order #26; placement rules -> #27,fight record,0.054,0.344,0.309,0.6,1662.343,1662.343,0.0,False,3.9,+6.1 QW +0.0 proof -0.0 blowout -2.2 weak,10,11,True,0-5,L5,1,0.056,22.0,33.0
-Middleweight,28,Matthieu Duclos,score order #27; placement rules -> #28,fight record,0.046,-0.017,0.063,0.0,1535.557,1535.557,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,92,0.0,26.0,29.0
-Middleweight,29,Cam Rowston,score order #28; placement rules -> #29,fight record,0.043,0.112,0.032,0.1,1580.845,1580.845,0.0,False,-0.5,+0.2 QW +0.0 proof -0.8 blowout -0.0 weak,0,0,False,3-1,L1,43,0.0,25.0,30.0
-Middleweight,30,Joe Kropschot,score order #29; placement rules -> #30,fight record,0.043,-0.021,0.063,0.0,1534.357,1534.357,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,36,0.0,27.0,30.0
-Welterweight,0,Islam Makhachev,title holder,title holder or reserved,1.49,0.957,0.532,0.0,1882.284,1882.284,0.0,False,10.125,+10.1 QW +0.0 proof -0.0 blowout -0.0 weak,8,9,True,5-0,W17,113,0.0,0.0,0.0
-Welterweight,1,Carlos Prates,score order #2; placement rules -> #1,fight record,0.764,0.537,0.227,0.0,1738.494,1738.494,0.0,False,3.75,+4.2 QW +0.0 proof -0.0 blowout -0.5 weak,2,4,False,4-1,W3,218,0.0,1.0,1.0
-Welterweight,2,Michael Morales,score order #5; placement rules -> #2,fight record,0.627,0.429,0.199,0.0,1701.611,1707.611,6.0,False,3.15,+3.1 QW +0.0 proof -0.0 blowout -0.0 weak,2,3,False,5-0,W7,386,0.0,2.0,2.0
-Welterweight,3,Sean Brady,score order #3,fight record,0.754,0.526,0.227,0.0,1734.952,1734.952,0.0,False,3.75,+4.2 QW +0.0 proof -0.5 blowout -0.0 weak,4,5,True,4-1,W1,211,0.09,3.0,3.0
-Welterweight,4,Ian Machado Garry,score order #1; placement rules -> #4,fight record,0.845,0.566,0.28,0.0,1748.34,1748.34,0.0,False,4.85,+4.6 QW +0.5 proof -0.2 blowout -0.0 weak,2,7,True,3-2,W1,1,0.0,4.0,4.0
-Welterweight,5,Kamaru Usman,score order #4; placement rules -> #5,override (config),0.7,0.737,0.263,0.3,1806.8,1806.8,0.0,False,4.5,+4.8 QW +0.0 proof -0.2 blowout -0.0 weak,9,9,True,1-4,L1,141,0.038,5.0,5.0
-Welterweight,6,Jack Della Maddalena,score order #6,fight record,0.535,0.322,0.213,0.0,1664.955,1664.955,0.0,False,3.45,+4.0 QW +0.0 proof -0.2 blowout -0.2 weak,2,3,False,3-2,L2,218,0.03,6.0,8.0
-Welterweight,7,Gabriel Bonfim,score order #7,fight record,0.525,0.37,0.156,0.0,1681.418,1681.418,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W5,183,0.106,6.0,8.0
-Welterweight,8,Leon Edwards,score order #8,fight record,0.525,0.411,0.214,0.1,1695.497,1701.497,6.0,False,3.475,+4.5 QW +0.0 proof -0.0 blowout -1.0 weak,4,7,True,2-3,L3,386,0.021,7.0,8.0
-Welterweight,9,Belal Muhammad,score order #9,fight record,0.493,0.445,0.248,0.2,1707.095,1707.095,0.0,False,4.175,+5.7 QW +0.0 proof -1.2 blowout -0.2 weak,6,6,True,2-3,L3,183,0.0,9.0,9.0
-Welterweight,10,Mike Malott,score order #10,fight record,0.449,0.342,0.108,0.0,1671.81,1671.81,0.0,False,1.25,+2.0 QW +0.0 proof -0.0 blowout -0.8 weak,1,3,False,5-0,W5,50,0.083,10.0,10.0
-Welterweight,11,Jacobe Smith,score order #11,fight record,0.423,0.363,0.06,0.0,1679.064,1679.064,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,36,0.0,11.0,11.0
-Welterweight,12,Daniil Donchenko,score order #12,fight record,0.334,0.274,0.06,0.0,1648.753,1648.753,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,92,0.0,12.0,12.0
-Welterweight,13,Yaroslav Amosov,score order #13,fight record,0.281,0.185,0.096,0.0,1618.204,1618.204,0.0,False,1.0,+0.5 QW +0.5 proof -0.0 blowout -0.0 weak,0,0,False,2-1,L1,1,0.121,13.0,13.0
-Welterweight,14,Rinat Fakhretdinov,score order #14,fight record,0.257,0.19,0.067,0.0,1619.968,1645.968,26.0,False,0.4,+0.4 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W6,456,0.0,14.0,14.0
-Welterweight,15,Joaquin Buckley,score order #15,fight record,0.21,0.307,0.103,0.2,1659.855,1659.855,0.0,False,1.15,+2.6 QW +0.0 proof -1.5 blowout -0.0 weak,2,3,False,2-3,L3,50,0.131,15.0,15.0
-Welterweight,16,Uros Medic,score order #16,fight record,0.202,0.231,0.072,0.1,1633.837,1633.837,0.0,False,0.5,+1.5 QW +0.0 proof -1.0 blowout -0.0 weak,0,2,False,4-1,W4,22,0.044,16.0,16.0
-Welterweight,17,Conor McGregor,score order #17,fight record,0.181,0.378,0.103,0.3,1684.079,1684.079,0.0,False,1.15,+1.4 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,1-4,L3,148,0.116,17.0,17.0
-Welterweight,18,Tahir Abdullayev,score order #18,fight record,0.143,0.083,0.06,0.0,1583.391,1583.391,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,15,0.0,18.0,20.0
-Welterweight,19,Sam Patterson,score order #19,fight record,0.138,0.214,0.024,0.1,1628.194,1628.194,0.0,False,-0.5,+0.2 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W1,134,0.061,18.0,21.0
-Welterweight,20,Jean-Paul Lebosnoyani,score order #20,fight record,0.119,0.071,0.048,0.0,1579.27,1579.27,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,36,0.0,19.0,21.1
-Welterweight,21,Ty Miller,score order #21,fight record,0.109,0.061,0.048,0.0,1575.966,1575.966,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,120,0.0,20.0,23.1
-Welterweight,22,Jonathan Micallef,score order #22,fight record,0.099,0.052,0.048,0.0,1572.566,1572.566,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,218,0.0,22.0,26.0
-Welterweight,23,Neil Magny,score order #23,fight record,0.085,0.28,0.005,0.2,1650.634,1650.634,0.0,False,-0.9,+2.1 QW +0.0 proof -3.0 blowout -0.0 weak,3,7,True,3-2,W1,113,0.059,19.0,26.0
-Welterweight,24,Levan Chokheli,score order #24,fight record,0.075,0.027,0.048,0.0,1564.127,1564.127,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,1,0.0,23.0,29.0
-Welterweight,25,Daniel Rodriguez,score order #25,fight record,0.071,0.234,0.037,0.2,1635.059,1635.059,0.0,False,-0.225,+1.5 QW +0.0 proof -0.8 blowout -1.0 weak,0,3,False,3-2,L1,127,0.057,23.0,25.0
-Welterweight,26,Jeremiah Wells,score order #26,fight record,0.054,0.243,0.011,0.2,1638.172,1638.172,0.0,False,-0.775,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-2,W2,113,0.0,25.0,29.0
-Welterweight,27,Seokhyeon Ko,score order #27,fight record,0.041,0.141,0.0,0.1,1603.3,1603.3,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,29,0.0,27.0,30.0
-Welterweight,28,Jose Souza,score order #28,fight record,0.019,-0.029,0.048,0.0,1545.167,1545.167,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,29,0.0,25.0,31.0
-Welterweight,29,Kevin Holland,score order #29,fight record,0.018,0.298,-0.08,0.2,1656.801,1656.801,0.0,False,-2.675,+1.8 QW +0.0 proof -1.5 blowout -3.0 weak,0,2,False,3-2,W1,22,0.029,21.9,36.0
-Welterweight,30,Michael Oliveira,score order #30,fight record,0.017,-0.031,0.048,0.0,1544.506,1544.506,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,127,0.0,27.0,32.0
-Women's Bantamweight,0,Kayla Harrison,title holder,title holder or reserved,0.683,0.451,0.232,0.0,1704.114,1704.114,0.0,False,5.25,+5.2 QW +0.0 proof -0.0 blowout -0.0 weak,3,3,False,4-0,W4,22,0.0,0.0,0.0
-Women's Bantamweight,1,Bia Mesquita,score order #2; placement rules -> #1,fight record,0.292,0.265,0.027,0.0,1647.62,1647.62,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,1,1,False,4-0,W4,22,0.0,1.0,2.0
-Women's Bantamweight,2,Ailin Perez,score order #3; placement rules -> #2,fight record,0.276,0.129,0.147,0.0,1606.028,1606.028,0.0,False,3.5,+3.5 QW +0.0 proof -0.0 blowout -0.0 weak,3,3,False,5-0,W7,71,0.0,1.0,2.0
-Women's Bantamweight,3,Joselyne Edwards,score order #4; placement rules -> #3,fight record,0.223,0.173,0.051,0.0,1619.371,1619.371,0.0,False,1.5,+2.5 QW +0.0 proof -0.0 blowout -1.0 weak,1,3,False,5-0,W5,225,0.0,3.0,3.0
-Women's Bantamweight,4,Amanda Nunes,score order #1; placement rules -> #4,fight record,1.003,0.73,0.273,0.0,1788.927,1788.927,0.0,False,6.1,+5.6 QW +0.5 proof -0.0 blowout -0.0 weak,13,13,True,3-2,L1,22,0.0,4.0,4.0
-Women's Bantamweight,5,Jacqueline Cavalcanti,score order #5,fight record,0.198,0.124,0.075,0.0,1604.469,1604.469,0.0,False,2.0,+1.5 QW +0.5 proof -0.0 blowout -0.0 weak,1,2,False,4-1,L1,204,0.0,5.0,6.0
-Women's Bantamweight,6,Norma Dumont,score order #6,fight record,0.188,0.147,0.14,0.1,1611.75,1611.75,0.0,False,3.35,+4.3 QW +0.0 proof -0.0 blowout -1.0 weak,4,5,True,3-2,L2,71,0.013,5.0,6.0
-Women's Bantamweight,7,Luana Santos,score order #8; placement rules -> #7,fight record,0.122,0.184,0.039,0.1,1622.731,1622.731,0.0,False,1.25,+2.0 QW +0.0 proof -0.8 blowout -0.0 weak,2,2,False,4-1,W4,36,0.0,6.0,7.0
-Women's Bantamweight,8,Yana Santos,score order #7; placement rules -> #8,fight record,0.168,0.049,0.118,0.0,1581.891,1581.891,0.0,False,2.9,+3.2 QW +0.1 proof -0.0 blowout -0.5 weak,3,6,True,3-2,L1,36,0.059,8.0,8.0
-Women's Bantamweight,9,Nina Milosevic,score order #9,fight record,-0.029,-0.007,-0.022,0.0,1564.754,1564.754,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,29,0.0,9.0,10.0
-Women's Bantamweight,10,Michelle Montague,score order #10,fight record,-0.044,-0.071,0.027,0.0,1545.342,1545.342,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,2,False,2-0,W2,225,0.0,9.0,10.0
-Women's Bantamweight,11,Alice Pereira,score order #11,fight record,-0.139,0.007,-0.046,0.1,1569.029,1569.029,0.0,False,-0.5,+0.5 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,2-1,W2,57,0.0,11.0,11.0
-Women's Bantamweight,12,Karol Rosa,score order #12,fight record,-0.219,0.059,0.022,0.3,1584.891,1584.891,0.0,False,0.9,+1.9 QW +0.5 proof -0.8 blowout -0.8 weak,1,4,False,2-3,L1,169,0.0,12.0,12.0
-Women's Bantamweight,13,Macy Chiasson,score order #13,fight record,-0.255,0.099,0.046,0.4,1596.879,1596.879,0.0,False,1.4,+3.1 QW +0.3 proof -0.8 blowout -1.2 weak,3,4,False,1-4,L4,22,0.027,13.0,13.0
-Women's Bantamweight,14,Nora Cornolle,score order #14,fight record,-0.422,-0.016,-0.106,0.3,1562.045,1562.045,0.0,False,-1.75,+0.5 QW +0.0 proof -0.0 blowout -2.2 weak,0,1,False,2-3,W1,92,0.0,14.0,15.0
-Women's Bantamweight,15,Chelsea Chandler,score order #15,fight record,-0.426,-0.168,-0.058,0.2,1515.813,1515.813,0.0,False,-0.75,+1.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,2,False,3-2,W2,50,0.119,14.0,15.0
-Women's Bantamweight,16,Melissa Croden,score order #16,fight record,-0.476,-0.169,-0.106,0.2,1515.383,1515.383,0.0,False,-1.75,+0.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,0,False,2-2,L1,50,0.0,16.0,16.0
-Women's Bantamweight,17,Klaudia Sygula,score order #17,fight record,-0.545,-0.239,-0.106,0.2,1494.161,1494.161,0.0,False,-1.75,+0.0 QW +0.0 proof -0.8 blowout -1.0 weak,0,0,False,2-2,L1,92,0.169,17.0,17.0
-Women's Bantamweight,18,Montse Rendon,score order #18,fight record,-0.638,-0.319,-0.118,0.2,1469.795,1469.795,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,2-2,L1,267,0.0,18.0,18.0
-Women's Bantamweight,19,Irina Alekseeva,score order #19,fight record,-0.909,-0.491,-0.118,0.3,1417.637,1433.637,16.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,1-3,L3,421,0.0,19.0,21.0
-Women's Bantamweight,20,Melissa Mullins,score order #20,fight record,-0.92,-0.365,-0.155,0.4,1455.712,1455.712,0.0,False,-2.75,+0.0 QW +0.0 proof -1.8 blowout -1.0 weak,0,0,False,2-3,L2,169,0.118,19.0,20.0
-Women's Bantamweight,21,Daria Zhelezniakova,score order #21,fight record,-0.94,-0.386,-0.155,0.4,1449.534,1449.534,0.0,False,-2.75,+0.0 QW +0.0 proof -1.8 blowout -1.0 weak,0,0,False,2-3,L2,57,0.085,20.0,21.0
-Women's Bantamweight,22,Tainara Lisboa,score order #22,fight record,-1.063,-0.497,-0.167,0.4,1415.802,1415.802,0.0,False,-3.0,+0.0 QW +0.0 proof -0.0 blowout -3.0 weak,0,0,False,2-3,L3,36,0.17,22.0,22.0
-Women's Bantamweight,23,Priscila Cachoeira,score order #23,fight record,-1.41,-0.558,-0.251,0.6,1397.006,1397.006,0.0,False,-4.75,+0.0 QW +0.0 proof -2.8 blowout -2.0 weak,0,0,False,1-4,L4,29,0.079,23.0,23.0
-Women's Flyweight,0,Natalia Silva,title holder,title holder or reserved,0.697,0.437,0.26,0.0,1695.756,1695.756,0.0,False,5.8,+5.8 QW +0.0 proof -0.0 blowout -0.0 weak,5,6,True,5-0,W9,64,0.0,0.0,0.0
-Women's Flyweight,0,Valentina Shevchenko,"reserved: vacated with injury, owed a title shot",title holder or reserved,1.071,0.644,0.427,0.0,1763.82,1763.82,0.0,True,9.85,+9.8 QW +0.1 proof -0.0 blowout -0.0 weak,14,14,True,4-1,W3,386,0.0,0.0,0.0
-Women's Flyweight,1,Alexa Grasso,score order #4; placement rules -> #1,fight record,0.566,0.3,0.266,0.0,1650.91,1650.91,0.0,False,5.95,+6.4 QW +0.0 proof -0.5 blowout -0.0 weak,8,9,True,3-2,W2,85,0.0,1.0,1.0
-Women's Flyweight,2,Manon Fiorot,score order #1; placement rules -> #2,fight record,0.709,0.474,0.235,0.0,1707.753,1707.753,0.0,False,5.2,+5.7 QW +0.0 proof -0.0 blowout -0.5 weak,5,5,True,3-2,L1,85,0.0,2.0,2.0
-Women's Flyweight,3,Rose Namajunas,score order #2; placement rules -> #3,fight record,0.662,0.421,0.241,0.0,1690.528,1690.528,0.0,False,5.35,+5.1 QW +0.5 proof -0.0 blowout -0.2 weak,9,11,True,3-2,L1,316,0.022,3.0,5.0
-Women's Flyweight,4,Jasmine Jasudavicius,score order #6; placement rules -> #4,fight record,0.445,0.216,0.229,0.0,1623.202,1623.202,0.0,False,5.05,+5.3 QW +0.0 proof -0.2 blowout -0.0 weak,4,6,True,4-1,W2,50,0.015,3.0,4.0
-Women's Flyweight,5,Erin Blanchfield,score order #3; placement rules -> #5,fight record,0.651,0.472,0.179,0.0,1707.168,1707.168,0.0,False,3.85,+4.6 QW +0.0 proof -0.2 blowout -0.5 weak,4,5,True,3-2,L1,50,0.0,4.0,5.0
-Women's Flyweight,6,Maycee Barber,score order #5; placement rules -> #6,fight record,0.467,0.279,0.188,0.0,1643.875,1643.875,0.0,False,4.05,+4.3 QW +0.0 proof -0.2 blowout -0.0 weak,4,7,True,4-1,L1,253,0.057,6.0,6.0
-Women's Flyweight,7,Katlyn Cerminara,score order #7,fight record,0.322,0.159,0.163,0.0,1604.512,1604.512,0.0,False,3.45,+3.9 QW +0.0 proof -0.5 blowout -0.0 weak,8,10,True,3-2,W1,50,0.038,7.0,7.0
-Women's Flyweight,8,Wang Cong,score order #8,fight record,0.246,0.164,0.082,0.0,1606.121,1606.121,0.0,False,1.5,+2.0 QW +0.5 proof -0.0 blowout -1.0 weak,1,3,False,4-1,L1,64,0.0,8.0,8.0
-Women's Flyweight,9,Casey O'Neill,score order #9,fight record,0.181,0.248,0.033,0.1,1633.83,1633.83,0.0,False,0.3,+1.3 QW +0.0 proof -0.0 blowout -1.0 weak,0,3,False,3-2,W3,78,0.0,9.0,9.0
-Women's Flyweight,10,Miranda Maverick,score order #10,fight record,0.067,0.04,0.027,0.0,1565.454,1615.454,50.0,False,0.15,+0.7 QW +0.0 proof -0.5 blowout -0.0 weak,0,2,False,4-1,L1,540,0.0,10.0,11.0
-Women's Flyweight,11,Carli Judice,score order #11,fight record,0.053,0.174,-0.021,0.1,1609.365,1609.365,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W4,106,0.0,10.0,11.0
-Women's Flyweight,12,Karine Silva,score order #12,fight record,-0.013,0.077,0.01,0.1,1577.597,1577.597,0.0,False,-0.25,+1.0 QW +0.0 proof -0.0 blowout -1.2 weak,0,2,False,2-3,W1,29,0.0,12.0,14.0
-Women's Flyweight,13,Regina Tarin,score order #13,fight record,-0.019,-0.061,0.041,0.0,1532.461,1532.461,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,2-0,W2,85,0.0,12.0,14.0
-Women's Flyweight,14,Lucia Szabova,score order #14,fight record,-0.019,-0.04,0.021,0.0,1539.205,1539.205,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,36,0.0,13.0,14.0
-Women's Flyweight,15,Tracy Cortez,score order #15,fight record,-0.061,0.108,0.031,0.2,1587.769,1587.769,0.0,False,0.25,+1.0 QW +0.5 proof -0.5 blowout -0.8 weak,1,1,False,2-3,L2,148,0.0,15.0,15.0
-Women's Flyweight,16,Dione Barbosa,score order #16,fight record,-0.158,0.093,-0.052,0.2,1582.989,1582.989,0.0,False,-1.75,+0.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,0,False,3-2,W2,141,0.0,16.0,17.0
-Women's Flyweight,17,Viviane Araujo,score order #17,fight record,-0.191,-0.178,0.087,0.1,1493.905,1539.905,46.0,False,1.6,+2.6 QW +0.0 proof -0.5 blowout -0.5 weak,4,7,True,2-3,L1,526,0.0,16.0,19.0
-Women's Flyweight,18,JJ Aldrich,score order #21; placement rules -> #18,fight record,-0.33,-0.068,-0.062,0.2,1530.086,1530.086,0.0,False,-2.0,+0.0 QW +0.0 proof -0.0 blowout -2.0 weak,0,0,False,3-2,L1,85,0.017,17.0,19.0
-Women's Flyweight,19,Jamey-Lyn Horth,score order #18; placement rules -> #19,fight record,-0.207,0.045,-0.052,0.2,1567.062,1567.062,0.0,False,-1.75,+0.0 QW +0.0 proof -0.0 blowout -1.8 weak,0,0,False,3-2,L1,232,0.0,18.0,20.0
-Women's Flyweight,20,Lauren Murphy,score order #19; placement rules -> #20,fight record,-0.238,-0.094,0.056,0.2,1521.58,1563.58,42.0,False,0.85,+1.8 QW +0.1 proof -0.0 blowout -1.0 weak,5,5,True,2-3,L2,512,0.019,18.0,20.0
-Women's Flyweight,21,Melissa Gatto,score order #20; placement rules -> #21,fight record,-0.32,0.101,-0.021,0.4,1585.415,1585.415,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-3,L1,57,0.0,21.0,23.0
-Women's Flyweight,22,Mackenzie Stiller,score order #22,fight record,-0.333,-0.212,-0.021,0.1,1482.678,1482.678,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,0-1,L1,50,0.872,21.0,22.0
-Women's Flyweight,23,Veronica Hardy,score order #23,fight record,-0.354,-0.244,-0.01,0.1,1472.285,1490.285,18.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,428,0.0,22.0,23.0
-Women's Flyweight,24,Jeisla Chaves,score order #24,fight record,-0.389,-0.268,-0.021,0.1,1464.421,1464.421,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,106,0.213,24.0,25.0
-Women's Flyweight,25,Anna Melisano,score order #25,fight record,-0.395,-0.274,-0.021,0.1,1462.436,1462.436,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,0-1,L1,141,0.0,25.0,26.0
-Women's Flyweight,26,Ernesta Kareckaite,score order #26,fight record,-0.42,-0.158,-0.062,0.2,1500.594,1500.594,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,1-2,L1,57,0.0,24.0,26.0
-Women's Flyweight,27,Luana Carolina,score order #27,fight record,-0.461,-0.24,-0.021,0.2,1473.597,1493.597,20.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-2,L1,435,0.081,27.0,28.0
-Women's Flyweight,28,Gabriella Fernandes,score order #28,fight record,-0.466,-0.225,-0.041,0.2,1478.525,1478.525,0.0,False,-1.5,+0.0 QW +0.0 proof -0.8 blowout -0.8 weak,0,0,False,3-2,L2,29,0.067,27.0,28.0
-Women's Flyweight,29,Tereza Bleda,score order #29,fight record,-0.501,-0.281,-0.021,0.2,1460.253,1460.253,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-2,L1,358,0.458,29.0,30.0
-Women's Flyweight,30,Yuneisy Duben,score order #30,fight record,-0.52,-0.258,-0.062,0.2,1467.673,1467.673,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,0-2,L2,183,0.296,29.0,30.0
-Women's Strawweight,0,Mackenzie Dern,title holder,title holder or reserved,0.736,0.355,0.381,0.0,1651.438,1651.438,0.0,False,7.0,+6.5 QW +0.5 proof -0.0 blowout -0.0 weak,6,8,True,4-1,W4,113,0.025,0.0,0.0
-Women's Strawweight,1,Zhang Weili,score order #1,fight record,0.955,0.605,0.35,0.0,1726.28,1732.28,6.0,False,6.35,+6.6 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,4-1,L1,386,0.026,1.0,1.0
-Women's Strawweight,2,Tatiana Suarez,score order #2,fight record,0.937,0.618,0.319,0.0,1730.139,1730.139,0.0,False,5.7,+5.9 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,4-1,W3,29,0.0,2.0,2.0
-Women's Strawweight,3,Virna Jandiroba,score order #3,fight record,0.711,0.385,0.326,0.0,1660.156,1660.156,0.0,False,5.85,+6.3 QW +0.0 proof -0.2 blowout -0.2 weak,5,7,True,3-2,L1,29,0.0,3.0,3.0
-Women's Strawweight,4,Gillian Robertson,score order #4,fight record,0.552,0.349,0.202,0.0,1649.608,1649.608,0.0,False,3.25,+3.5 QW +0.0 proof -0.2 blowout -0.0 weak,2,4,False,4-1,L1,113,0.007,4.0,4.0
-Women's Strawweight,5,Iasmin Lucindo,score order #5,fight record,0.456,0.289,0.167,0.0,1631.684,1631.684,0.0,False,2.5,+2.0 QW +0.5 proof -0.0 blowout -0.0 weak,1,3,False,4-1,W2,43,0.0,5.0,5.0
-Women's Strawweight,6,Denise Gomes,score order #6,fight record,0.435,0.28,0.155,0.0,1628.928,1628.928,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W5,99,0.0,6.0,7.0
-Women's Strawweight,7,Loopy Godinez,score order #7,fight record,0.415,0.229,0.186,0.0,1613.718,1613.718,0.0,False,2.9,+2.4 QW +1.0 proof -0.0 blowout -0.5 weak,2,3,False,3-2,W1,57,0.0,6.0,7.0
-Women's Strawweight,8,Alexia Thainara,score order #8,fight record,0.376,0.257,0.119,0.0,1621.936,1621.936,0.0,False,1.5,+1.5 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,4-0,W4,120,0.0,8.0,8.0
-Women's Strawweight,9,Fatima Kline,score order #9,fight record,0.318,0.335,0.083,0.1,1645.249,1645.249,0.0,False,0.75,+1.5 QW +0.0 proof -0.8 blowout -0.0 weak,1,2,False,4-1,W4,141,0.0,9.0,9.0
-Women's Strawweight,10,Jaqueline Amorim,score order #10,fight record,0.143,0.243,0.0,0.1,1617.832,1617.832,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,W1,190,0.0,10.0,13.0
-Women's Strawweight,11,Jessica Andrade,score order #11,fight record,0.136,0.076,0.26,0.2,1567.889,1599.889,32.0,False,4.45,+6.2 QW +0.0 proof -1.0 blowout -0.8 weak,12,13,True,2-3,L3,477,0.068,10.0,15.0
-Women's Strawweight,12,Shanelle Dyer,score order #12,fight record,0.121,0.074,0.048,0.0,1567.089,1567.089,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,106,0.0,11.0,12.0
-Women's Strawweight,13,Yan Xiaonan,score order #13,fight record,0.096,0.146,0.15,0.2,1588.84,1588.84,0.0,False,2.15,+3.4 QW +0.0 proof -1.2 blowout -0.0 weak,4,5,True,2-3,L2,99,0.081,11.0,14.0
-Women's Strawweight,14,Stephanie Luciano,score order #14,fight record,0.09,0.19,0.0,0.1,1601.809,1601.809,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W2,127,0.0,11.0,17.0
-Women's Strawweight,15,Tabatha Ricci,score order #15,fight record,0.057,0.119,0.138,0.2,1580.605,1580.605,0.0,False,1.9,+2.4 QW +0.5 proof -1.0 blowout -0.0 weak,2,2,False,2-3,L2,141,0.035,14.0,18.0
-Women's Strawweight,16,Delphine Benouaich,score order #16,fight record,0.048,0.0,0.048,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,92,0.0,16.0,17.0
-Women's Strawweight,17,Tina Black,score order #17,fight record,0.048,0.0,0.048,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,71,0.0,15.0,18.0
-Women's Strawweight,18,Piera Rodriguez,score order #18,fight record,0.036,0.136,0.0,0.1,1585.741,1585.741,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W4,36,0.0,13.0,18.0
-Women's Strawweight,19,Tecia Pennington,score order #19,fight record,-0.046,0.204,0.05,0.3,1606.029,1614.029,8.0,False,0.05,+1.2 QW +0.3 proof -0.8 blowout -0.8 weak,1,4,False,2-3,L1,393,0.0,19.0,21.0
-Women's Strawweight,20,Carol Foro,score order #20,fight record,-0.048,-0.096,0.048,0.0,1516.224,1516.224,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,120,0.0,19.0,20.0
-Women's Strawweight,21,Amanda Lemos,score order #21,fight record,-0.07,0.177,0.152,0.4,1598.084,1598.084,0.0,False,2.2,+4.0 QW +0.0 proof -0.0 blowout -1.8 weak,4,6,True,1-4,L3,120,0.042,20.0,21.0
-Women's Strawweight,22,Alice Ardelean,score order #22,fight record,-0.174,0.073,-0.048,0.2,1566.932,1566.932,0.0,False,-2.0,+0.0 QW +0.0 proof -0.0 blowout -2.0 weak,0,0,False,3-2,W3,204,0.0,22.0,24.0
-Women's Strawweight,23,Mizuki,score order #23,fight record,-0.177,-0.124,0.048,0.1,1507.827,1519.827,12.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-1,W2,407,0.0,22.0,26.0
-Women's Strawweight,24,Talita Alencar,score order #28; placement rules -> #24,fight record,-0.306,-0.058,-0.048,0.2,1527.511,1527.511,0.0,False,-2.0,+0.0 QW +0.0 proof -2.0 blowout -0.0 weak,0,0,False,3-2,L1,36,0.0,22.0,25.0
-Women's Strawweight,25,Julia Polastri,score order #24; placement rules -> #25,fight record,-0.179,0.104,-0.083,0.2,1576.156,1576.156,0.0,False,-2.75,+0.0 QW +0.0 proof -0.0 blowout -2.8 weak,0,0,False,3-2,W1,99,0.0,23.0,26.0
-Women's Strawweight,26,Angela Hill,score order #25; placement rules -> #26,fight record,-0.194,0.097,0.01,0.3,1573.963,1573.963,0.0,False,-0.8,+1.4 QW +0.0 proof -1.5 blowout -0.8 weak,1,3,False,2-3,W1,190,0.0,24.0,26.0
-Women's Strawweight,27,Yazmin Jauregui,score order #26; placement rules -> #27,fight record,-0.255,-0.055,0.0,0.2,1528.633,1528.633,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-2,W1,71,0.071,27.0,27.0
-Women's Strawweight,28,Gigi Canuto,score order #27; placement rules -> #28,fight record,-0.304,-0.204,0.0,0.1,1483.776,1483.776,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,0-1,L1,120,0.0,28.0,29.0
-Women's Strawweight,29,Shi Ming,score order #29,fight record,-0.308,-0.208,0.0,0.1,1482.733,1512.733,30.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,L1,470,0.0,29.0,30.0
-Women's Strawweight,30,Ketlen Souza,score order #30,fight record,-0.354,0.006,-0.06,0.3,1546.743,1546.743,0.0,False,-2.25,+0.0 QW +0.0 proof -0.0 blowout -2.2 weak,0,0,False,2-3,L1,57,0.0,28.0,34.0
+Bantamweight,0,Petr Yan,title holder,title holder or reserved,1.157,0.611,0.546,0.0,1750.827,1750.827,0.0,False,8.15,+8.2 QW +0.0 proof -0.0 blowout -0.0 weak,8,11,True,5-0,W5,50,0.0,0.0,0.0
+Bantamweight,1,Sean O'Malley,score order #3; placement rules -> #1,fight record,0.935,0.541,0.394,0.0,1727.35,1727.35,0.0,False,5.6,+6.1 QW +0.0 proof -0.0 blowout -0.5 weak,5,5,True,3-2,W2,182,0.03,1.0,1.0
+Bantamweight,2,Song Yadong,score order #2,fight record,1.075,0.685,0.391,0.0,1775.426,1775.426,0.0,False,5.55,+5.3 QW +0.5 proof -0.0 blowout -0.2 weak,5,8,True,3-2,W2,106,0.013,2.0,2.0
+Bantamweight,3,Umar Nurmagomedov,score order #4; placement rules -> #3,fight record,0.757,0.524,0.233,0.0,1721.583,1721.583,0.0,False,2.9,+3.6 QW +0.0 proof -0.0 blowout -0.8 weak,3,3,False,3-2,L1,106,0.033,3.0,3.0
+Bantamweight,4,Merab Dvalishvili,score order #1; placement rules -> #4,fight record,1.364,0.705,0.659,0.0,1782.241,1782.241,0.0,False,10.05,+10.6 QW +0.0 proof -0.2 blowout -0.2 weak,8,11,True,3-2,L2,50,0.0,4.0,4.0
+Bantamweight,5,Mario Bautista,score order #6; placement rules -> #5,fight record,0.663,0.401,0.262,0.0,1680.306,1680.306,0.0,False,3.4,+3.6 QW +0.0 proof -0.2 blowout -0.0 weak,2,4,False,4-1,W2,155,0.039,5.0,5.0
+Bantamweight,6,Cory Sandhagen,score order #5; placement rules -> #6,fight record,0.756,0.554,0.303,0.1,1731.515,1731.515,0.0,False,4.075,+5.3 QW +0.0 proof -0.8 blowout -0.5 weak,8,8,True,2-3,L2,155,0.0,6.0,6.0
+Bantamweight,7,Marcus McGhee,score order #7,fight record,0.465,0.346,0.119,0.0,1661.905,1661.905,0.0,False,1.0,+0.5 QW +0.5 proof -0.0 blowout -0.0 weak,0,1,False,4-1,W2,71,0.0,7.0,8.0
+Bantamweight,8,Raul Rosas Jr.,score order #8,fight record,0.446,0.327,0.119,0.0,1655.457,1655.457,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,2,False,5-0,W6,78,0.0,8.0,9.0
+Bantamweight,9,David Martinez,score order #9,fight record,0.411,0.217,0.194,0.0,1618.817,1618.817,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,2,2,False,4-0,W4,92,0.0,8.0,11.0
+Bantamweight,10,Montel Jackson,score order #10,fight record,0.392,0.498,-0.006,0.1,1712.95,1712.95,0.0,False,-1.1,+0.4 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,W1,78,0.0,7.0,12.0
+Bantamweight,11,Cody Haddon,score order #11,fight record,0.351,0.276,0.075,0.0,1638.466,1638.466,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,1,0.0,10.0,12.0
+Bantamweight,12,Payton Talbott,score order #12,fight record,0.347,0.328,0.119,0.1,1655.721,1655.721,0.0,False,1.0,+2.0 QW +0.0 proof -1.0 blowout -0.0 weak,2,2,False,4-1,W3,71,0.0,10.0,12.0
+Bantamweight,13,Elijah Smith,score order #13,fight record,0.293,0.219,0.075,0.0,1619.309,1619.309,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,36,0.0,13.0,15.0
+Bantamweight,14,Vinicius Oliveira,score order #14,fight record,0.286,0.197,0.089,0.0,1611.811,1611.811,0.0,False,0.5,+1.0 QW +0.0 proof -0.5 blowout -0.0 weak,0,1,False,4-1,W1,176,0.0,14.0,14.0
+Bantamweight,15,Marlon Vera,score order #15,fight record,0.241,0.418,0.122,0.3,1686.213,1686.213,0.0,False,1.05,+2.8 QW +0.0 proof -0.2 blowout -1.5 weak,4,5,True,1-4,W1,85,0.0,15.0,17.0
+Bantamweight,16,Aiemann Zahabi,score order #16,fight record,0.239,0.105,0.134,0.0,1581.201,1581.201,0.0,False,1.25,+1.5 QW +0.0 proof -0.0 blowout -0.2 weak,1,2,False,4-1,L1,182,0.075,15.0,18.0
+Bantamweight,17,Brady Hiestand,score order #17,fight record,0.223,0.264,0.06,0.1,1634.295,1634.295,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-1,W4,78,0.0,16.0,19.0
+Bantamweight,18,Ethyn Ewing,score order #18,fight record,0.222,0.163,0.06,0.0,1600.395,1600.395,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,1,0.0,17.0,18.0
+Bantamweight,19,Deiveson Figueiredo,score order #19,fight record,0.217,0.277,0.34,0.4,1638.707,1638.707,0.0,False,4.7,+6.4 QW +0.0 proof -1.8 blowout -0.0 weak,9,10,True,1-4,L3,71,0.037,13.0,22.0
+Bantamweight,20,Juan Diaz,score order #20,fight record,0.173,0.113,0.06,0.0,1583.828,1583.828,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,29,0.0,20.0,21.0
+Bantamweight,21,Raoni Barcelos,score order #21,fight record,0.171,0.196,0.075,0.1,1611.637,1611.637,0.0,False,0.25,+1.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,1,False,4-1,L1,78,0.089,19.0,21.0
+Bantamweight,22,Bryce Mitchell,score order #22,fight record,0.152,0.224,0.028,0.1,1621.038,1621.038,0.0,False,-0.525,+1.0 QW +0.0 proof -0.5 blowout -1.0 weak,1,2,False,3-2,W2,190,0.051,19.0,22.0
+Bantamweight,23,Abdul Hussein,score order #23,fight record,0.084,0.025,0.06,0.0,1554.128,1554.128,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,8,0.0,23.0,23.0
+Bantamweight,24,Jakub Wiklacz,score order #24,fight record,0.074,0.015,0.06,0.0,1550.781,1550.781,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,309,0.0,24.0,25.0
+Bantamweight,25,Pavel Andrusca,score order #25,fight record,0.065,-0.009,0.075,0.0,1542.803,1542.803,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,8,0.0,24.0,28.0
+Bantamweight,26,Hector Santiago,score order #26,fight record,0.06,0.0,0.06,0.0,1545.896,1545.896,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,106,0.0,26.0,27.0
+Bantamweight,27,Rob Font,score order #27,fight record,0.034,0.248,0.086,0.3,1628.962,1628.962,0.0,False,0.45,+2.4 QW +0.0 proof -1.0 blowout -1.0 weak,4,6,True,2-3,L2,281,0.0,25.0,28.0
+Bantamweight,28,Francesco Nuzzi,score order #28,fight record,0.03,-0.03,0.06,0.0,1535.967,1535.967,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,106,0.0,27.0,29.0
+Bantamweight,29,Charles Jourdain,score order #29,fight record,-0.019,0.156,-0.075,0.1,1598.155,1598.155,0.0,False,-2.25,+0.2 QW +0.0 proof -0.0 blowout -2.5 weak,0,0,False,3-2,L1,85,0.052,25.0,31.0
+Bantamweight,30,Borislav Nikolic,score order #30,fight record,-0.021,-0.081,0.06,0.0,1518.72,1518.72,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,134,0.0,29.0,32.0
+Featherweight,0,Alexander Volkanovski,title holder,title holder or reserved,1.715,1.013,0.702,0.0,1849.648,1849.648,0.0,False,9.65,+9.9 QW +0.0 proof -0.0 blowout -0.2 weak,12,12,True,3-2,W3,50,0.026,0.0,0.0
+Featherweight,1,Kevin Vallejos,score order #5; placement rules -> #1,fight record,0.743,0.512,0.231,0.0,1691.882,1691.882,0.0,False,2.5,+2.5 QW +0.0 proof -0.0 blowout -0.0 weak,1,3,False,5-0,W5,22,0.0,1.0,1.0
+Featherweight,2,Aljamain Sterling,score order #1; placement rules -> #2,fight record,1.413,0.796,0.616,0.0,1781.382,1781.382,0.0,False,8.35,+8.2 QW +0.7 proof -0.5 blowout -0.0 weak,12,14,True,3-2,L1,22,0.051,2.0,2.0
+Featherweight,3,Diego Lopes,score order #2; placement rules -> #3,fight record,1.077,0.648,0.429,0.0,1734.683,1734.683,0.0,False,5.5,+6.0 QW +0.0 proof -0.5 blowout -0.0 weak,4,6,True,3-2,W2,1,0.0,3.0,3.0
+Featherweight,4,Movsar Evloev,score order #3; placement rules -> #4,fight record,0.814,0.447,0.368,0.0,1671.22,1671.22,0.0,False,4.575,+4.8 QW +0.0 proof -0.0 blowout -0.2 weak,4,5,True,4-1,L1,50,0.018,4.0,6.0
+Featherweight,5,Jean Silva,score order #4; placement rules -> #5,fight record,0.754,0.589,0.165,0.0,1715.989,1715.989,0.0,False,1.5,+1.8 QW +0.0 proof -0.2 blowout -0.0 weak,1,2,False,4-1,W2,92,0.058,4.0,6.0
+Featherweight,6,Yair Rodriguez,score order #6,fight record,0.733,0.521,0.213,0.0,1694.547,1694.547,0.0,True,2.225,+2.5 QW +0.0 proof -0.0 blowout -0.2 weak,4,4,True,3-2,W1,610,0.041,5.0,6.0
+Featherweight,7,Steve Garcia,score order #7,fight record,0.68,0.515,0.165,0.0,1692.701,1692.701,0.0,False,1.5,+1.0 QW +0.5 proof -0.0 blowout -0.0 weak,0,2,False,4-1,L1,182,0.078,7.0,7.0
+Featherweight,8,Lerone Murphy,score order #8,fight record,0.631,0.45,0.181,0.0,1672.156,1672.156,0.0,False,1.75,+2.0 QW +0.0 proof -0.0 blowout -0.2 weak,1,3,False,4-1,L1,267,0.0,8.0,9.0
+Featherweight,9,Arnold Allen,score order #9,fight record,0.63,0.518,0.213,0.1,1693.592,1693.592,0.0,False,2.225,+3.2 QW +0.0 proof -0.0 blowout -1.0 weak,3,5,True,2-3,W1,211,0.0,8.0,9.0
+Featherweight,10,Youssef Zalal,score order #10,fight record,0.558,0.376,0.181,0.0,1649.086,1649.086,0.0,False,1.75,+2.0 QW +0.0 proof -0.2 blowout -0.0 weak,2,2,False,4-1,L1,232,0.0,10.0,10.0
+Featherweight,11,Mairon Santos,score order #11,fight record,0.411,0.345,0.066,0.0,1639.233,1639.233,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,8,0.0,11.0,11.0
+Featherweight,12,Pat Sabatini,score order #12,fight record,0.361,0.395,0.066,0.1,1655.02,1655.02,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-1,W4,218,0.136,12.0,14.0
+Featherweight,13,Luke Riley,score order #13,fight record,0.354,0.288,0.066,0.0,1621.109,1621.109,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,8,0.0,12.0,13.0
+Featherweight,14,Melquizael Costa,score order #14,fight record,0.318,0.203,0.115,0.0,1594.308,1594.308,0.0,False,0.75,+1.2 QW +0.0 proof -0.5 blowout -0.0 weak,0,1,False,4-1,W1,29,0.039,13.0,15.0
+Featherweight,15,Tommy McMillen,score order #15,fight record,0.29,0.224,0.066,0.0,1600.91,1600.91,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,92,0.0,15.0,16.0
+Featherweight,16,Joanderson Brito,score order #16,fight record,0.246,0.485,-0.04,0.2,1683.351,1683.351,0.0,False,-1.6,+0.4 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W3,85,0.0,14.0,17.0
+Featherweight,17,Marcio Barbosa,score order #17,fight record,0.228,0.162,0.066,0.0,1581.648,1581.648,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,113,0.0,16.0,17.0
+Featherweight,18,Chepe Mariscal,score order #18,fight record,0.167,0.251,0.016,0.1,1609.414,1617.414,8.0,False,-0.75,+0.2 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,393,0.0,18.0,18.0
+Featherweight,19,Felipe Lima,score order #19,fight record,0.151,0.251,0.0,0.1,1609.478,1609.478,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,99,0.0,19.0,23.0
+Featherweight,20,Nathaniel Wood,score order #20,fight record,0.149,0.239,0.01,0.1,1605.868,1605.868,0.0,False,-0.85,+0.1 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,99,0.038,19.0,22.0
+Featherweight,21,Jamall Emmers,score order #21,fight record,0.142,0.242,0.0,0.1,1606.552,1606.552,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,W3,113,0.081,21.0,24.0
+Featherweight,22,Sean King III,score order #22,fight record,0.112,0.046,0.066,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,92,0.0,20.0,25.0
+Featherweight,23,Rodrigo Vera,score order #23,fight record,0.112,0.046,0.066,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,197,0.0,19.0,24.0
+Featherweight,24,Yadier del Valle,score order #24,fight record,0.109,0.192,0.016,0.1,1590.955,1590.955,0.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,127,0.0,22.0,27.0
+Featherweight,25,Murtazali Magomedov,score order #25,fight record,0.097,0.031,0.066,0.0,1540.305,1540.305,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,36,0.0,21.0,28.0
+Featherweight,26,David Onama,score order #26,fight record,0.093,0.144,0.049,0.1,1575.779,1587.779,12.0,False,-0.25,+0.5 QW +0.0 proof -0.8 blowout -0.0 weak,0,1,False,4-1,L1,407,0.033,23.0,26.0
+Featherweight,27,Aaron Pico,score order #27,fight record,0.083,0.05,0.033,0.0,1546.327,1546.327,0.0,False,-0.5,+0.0 QW +0.0 proof -0.5 blowout -0.0 weak,0,0,False,2-1,W2,50,0.176,26.0,27.0
+Featherweight,28,Dooho Choi,score order #34; placement rules -> #28,fight record,-0.029,0.17,0.002,0.2,1583.878,1583.878,0.0,False,-0.975,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-2,L1,85,0.248,28.0,34.0
+Featherweight,29,Daniel Santos,score order #28; placement rules -> #29,fight record,0.056,0.156,0.0,0.1,1579.539,1579.539,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,50,0.061,26.0,33.0
+Featherweight,30,Shane Collins,score order #29; placement rules -> #30,fight record,0.055,-0.011,0.066,0.0,1527.061,1527.061,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,176,0.0,28.0,31.1
+Flyweight,0,Joshua Van,title holder,title holder or reserved,0.865,0.508,0.357,0.0,1693.213,1693.213,0.0,False,6.5,+7.5 QW +0.0 proof -0.0 blowout -1.0 weak,4,6,True,5-0,W8,85,0.06,0.0,0.0
+Flyweight,1,Manel Kape,score order #2; placement rules -> #1,fight record,0.865,0.599,0.267,0.0,1721.508,1721.508,0.0,False,4.6,+5.1 QW +0.0 proof -0.0 blowout -0.5 weak,4,5,True,4-1,W4,176,0.0,1.0,1.0
+Flyweight,2,Kyoji Horiguchi,score order #4; placement rules -> #2,fight record,0.625,0.461,0.164,0.0,1678.684,1678.684,0.0,False,2.45,+2.7 QW +0.0 proof -0.0 blowout -0.2 weak,3,6,True,4-1,W1,22,0.0,2.0,3.0
+Flyweight,3,Brandon Moreno,score order #5; placement rules -> #3,fight record,0.619,0.403,0.317,0.1,1660.533,1660.533,0.0,False,5.65,+7.1 QW +0.0 proof -0.0 blowout -1.5 weak,10,11,True,3-2,W2,1,0.01,2.0,3.0
+Flyweight,4,Alexandre Pantoja,score order #1; placement rules -> #4,fight record,0.9,0.528,0.371,0.0,1699.594,1699.594,0.0,False,6.8,+7.3 QW +0.0 proof -0.5 blowout -0.0 weak,9,10,True,3-2,L2,85,0.028,4.0,4.0
+Flyweight,5,Tatsuro Taira,score order #3; placement rules -> #5,fight record,0.763,0.597,0.167,0.0,1720.939,1720.939,0.0,False,2.5,+3.0 QW +0.0 proof -0.0 blowout -0.5 weak,2,2,False,3-2,L1,218,0.032,5.0,5.0
+Flyweight,6,Asu Almabayev,score order #6,fight record,0.498,0.332,0.167,0.0,1638.434,1638.434,0.0,False,2.5,+2.5 QW +0.5 proof -0.0 blowout -0.5 weak,2,3,False,3-2,L1,22,0.028,6.0,6.0
+Flyweight,7,Brandon Royval,score order #7,fight record,0.406,0.218,0.288,0.1,1603.137,1603.137,0.0,False,5.05,+6.5 QW +0.0 proof -0.8 blowout -0.8 weak,7,8,True,3-2,W1,155,0.057,7.0,8.0
+Flyweight,8,Amir Albazi,score order #8,fight record,0.321,0.266,0.055,0.0,1618.001,1618.001,0.0,False,0.15,+0.9 QW +0.0 proof -0.8 blowout -0.0 weak,1,1,False,3-2,W1,22,0.0,7.0,8.0
+Flyweight,9,Kai Kara-France,score order #9,fight record,0.189,0.12,0.169,0.1,1572.532,1620.532,48.0,False,2.55,+2.6 QW +0.1 proof -0.0 blowout -0.2 weak,4,5,True,2-3,L1,533,0.039,9.0,10.0
+Flyweight,10,Imanol Rodriguez,score order #10,fight record,0.163,0.115,0.048,0.0,1571.069,1571.069,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,71,0.0,9.0,10.0
+Flyweight,11,Ramazan Temirov,score order #11,fight record,0.091,-0.004,0.095,0.0,1533.766,1533.766,0.0,False,1.0,+1.5 QW +0.0 proof -0.5 blowout -0.0 weak,1,2,False,3-1,L1,50,0.196,11.0,12.0
+Flyweight,12,Tagir Ulanbekov,score order #12,fight record,0.046,0.122,0.024,0.1,1573.206,1579.206,6.0,False,-0.5,+0.5 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,4-1,L1,386,0.0,11.0,13.0
+Flyweight,13,Roque Conceicao,score order #13,fight record,0.017,-0.031,0.048,0.0,1525.476,1525.476,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,1,0.0,13.0,14.0
+Flyweight,14,Fabia Sintes,score order #14,fight record,-0.008,-0.055,0.048,0.0,1517.873,1517.873,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,14.0,17.0
+Flyweight,15,Andre Lima,score order #15,fight record,-0.015,0.085,0.0,0.1,1561.521,1561.521,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,106,0.0,13.0,16.0
+Flyweight,16,Tim Elliott,score order #16,fight record,-0.029,0.091,0.081,0.2,1563.317,1563.317,0.0,False,0.7,+1.4 QW +0.1 proof -0.0 blowout -0.8 weak,1,6,True,3-2,W1,92,0.0,15.0,18.0
+Flyweight,17,Rei Tsuruya,score order #17,fight record,-0.038,0.062,0.0,0.1,1554.531,1554.531,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-1,W2,106,0.0,16.0,18.0
+Flyweight,18,Jose Ochoa,score order #18,fight record,-0.041,0.083,-0.024,0.1,1561.05,1561.05,0.0,False,-1.5,+0.0 QW +0.0 proof -0.5 blowout -1.0 weak,0,0,False,2-2,W1,218,0.0,15.0,20.0
+Flyweight,19,Sumudaerji,score order #19,fight record,-0.05,0.026,0.024,0.1,1543.271,1543.271,0.0,False,-0.5,+0.5 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,4-1,W4,106,0.0,17.9,19.0
+Flyweight,20,Alex Perez,score order #20,fight record,-0.095,0.164,0.04,0.3,1586.338,1586.338,0.0,False,-0.15,+2.6 QW +0.0 proof -0.0 blowout -2.8 weak,2,4,False,2-3,L1,106,0.039,20.0,24.0
+Flyweight,21,Alden Coria,score order #21,fight record,-0.097,0.003,0.0,0.1,1535.941,1535.941,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-1,L1,71,0.106,21.0,22.0
+Flyweight,22,Nyamjargal Tumendemberel,score order #22,fight record,-0.106,-0.006,0.0,0.1,1533.237,1533.237,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W2,281,0.0,22.0,23.1
+Flyweight,23,Lone'er Kavanagh,score order #23,fight record,-0.11,-0.105,0.095,0.1,1502.309,1502.309,0.0,False,1.0,+2.0 QW +0.0 proof -0.0 blowout -1.0 weak,2,2,False,3-2,W1,50,0.116,19.0,28.0
+Flyweight,24,Bilal Hasan,score order #24,fight record,-0.122,-0.022,0.0,0.1,1528.258,1528.258,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,L1,29,0.0,24.0,25.0
+Flyweight,25,Alessandro Costa,score order #25,fight record,-0.124,0.0,-0.024,0.1,1535.138,1535.138,0.0,False,-1.5,+0.0 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,L1,22,0.114,23.0,26.0
+Flyweight,26,Steve Erceg,score order #26,fight record,-0.129,-0.029,0.1,0.2,1526.08,1526.08,0.0,False,1.1,+2.1 QW +0.5 proof -1.2 blowout -0.2 weak,2,3,False,2-3,L1,141,0.11,21.0,29.0
+Flyweight,27,Jafel Filho,score order #27,fight record,-0.14,0.108,-0.048,0.2,1568.766,1568.766,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W1,8,0.0,22.0,28.0
+Flyweight,28,Joseph Morales,score order #28,fight record,-0.149,0.127,0.024,0.3,1574.79,1574.79,0.0,False,-0.5,+0.0 QW +0.0 proof -0.0 blowout -0.5 weak,0,0,False,2-3,L1,92,0.071,26.0,28.0
+Flyweight,29,Edgar Chairez,score order #29,fight record,-0.172,0.04,-0.012,0.2,1547.654,1547.654,0.0,False,-1.25,+0.5 QW +0.0 proof -0.0 blowout -1.8 weak,0,1,False,3-2,L1,92,0.0,27.0,29.0
+Flyweight,30,HyunSung Park,score order #30,fight record,-0.197,-0.085,-0.012,0.1,1508.656,1524.656,16.0,False,-1.25,+0.0 QW +0.0 proof -0.5 blowout -0.8 weak,0,0,False,3-2,L2,421,0.0,30.0,31.0
+Heavyweight,0,Ciryl Gane,title holder,title holder or reserved,1.08,0.789,0.391,0.1,1811.344,1811.344,0.0,False,7.65,+7.7 QW +0.0 proof -0.0 blowout -0.0 weak,9,9,True,4-1,W4,29,0.0,0.0,0.0
+Heavyweight,0,Tom Aspinall,"reserved: vacated with injury, owed a title shot",title holder or reserved,0.843,0.625,0.218,0.0,1753.145,1753.145,0.0,True,3.825,+3.8 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,4-1,W3,414,0.024,0.0,0.0
+Heavyweight,1,Alex Pereira,score order #1,override (config),1.307,0.769,0.538,0.0,1804.252,1804.252,0.0,False,10.9,+11.4 QW +0.0 proof -0.2 blowout -0.2 weak,9,9,True,3-2,W1,1,0.025,1.0,1.0
+Heavyweight,2,Alexander Volkov,score order #2,fight record,1.143,0.709,0.434,0.0,1783.098,1783.098,0.0,False,8.6,+8.8 QW +0.0 proof -0.0 blowout -0.2 weak,11,13,True,4-1,W3,50,0.008,2.0,2.0
+Heavyweight,3,Sergei Pavlovich,score order #4; placement rules -> #3,fight record,0.674,0.383,0.291,0.0,1667.154,1667.154,0.0,False,5.45,+5.9 QW +0.0 proof -0.2 blowout -0.2 weak,6,8,True,3-2,L1,1,0.044,3.0,6.0
+Heavyweight,4,Josh Hokit,score order #6; placement rules -> #4,fight record,0.507,0.36,0.147,0.0,1659.294,1659.294,0.0,False,2.25,+2.5 QW +0.0 proof -0.0 blowout -0.2 weak,2,2,False,4-1,L1,29,0.0,4.0,4.0
+Heavyweight,5,Curtis Blaydes,score order #3; placement rules -> #5,fight record,0.747,0.556,0.291,0.1,1728.527,1728.527,0.0,False,5.45,+6.7 QW +0.0 proof -0.2 blowout -1.0 weak,12,13,True,3-2,W1,92,0.045,5.0,5.0
+Heavyweight,6,Johnny Walker,score order #5; placement rules -> #6,fight record,0.62,0.476,0.145,0.0,1700.134,1700.134,0.0,False,2.2,+3.3 QW +0.1 proof -0.8 blowout -0.5 weak,3,6,True,3-2,W2,36,0.11,3.0,6.0
+Heavyweight,7,Waldo Cortes Acosta,score order #7,fight record,0.417,0.448,0.169,0.2,1690.255,1690.255,0.0,False,2.75,+4.0 QW +0.5 proof -0.0 blowout -1.8 weak,3,4,False,2-3,L3,36,0.025,7.0,8.0
+Heavyweight,8,Derrick Lewis,score order #8,fight record,0.392,0.254,0.238,0.1,1621.59,1621.59,0.0,False,4.275,+4.8 QW +0.0 proof -0.0 blowout -0.5 weak,9,14,True,2-3,L2,182,0.107,7.0,11.0
+Heavyweight,9,Valter Walker,score order #9,fight record,0.355,0.321,0.034,0.0,1645.479,1645.479,0.0,False,-0.25,+0.8 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,5-0,W5,141,0.0,8.0,10.0
+Heavyweight,10,Mario Pinto,score order #10,fight record,0.33,0.274,0.056,0.0,1628.512,1628.512,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,99,0.0,9.0,11.0
+Heavyweight,11,Rizvan Kuniev,score order #11,fight record,0.329,0.182,0.147,0.0,1595.963,1595.963,0.0,False,2.25,+2.0 QW +0.5 proof -0.2 blowout -0.0 weak,2,2,False,2-2,L1,50,0.0,9.0,12.0
+Heavyweight,12,Brando Pericic,score order #12,fight record,0.322,0.254,0.068,0.0,1621.52,1621.52,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,3-0,W3,225,0.0,10.0,12.0
+Heavyweight,13,Anthony Wint,score order #13,fight record,0.194,0.149,0.045,0.0,1584.204,1584.204,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,71,0.0,13.0,14.0
+Heavyweight,14,Vitor Petrino,score order #14,fight record,0.18,0.257,0.023,0.1,1622.603,1622.603,0.0,False,-0.5,+1.0 QW +0.0 proof -0.5 blowout -1.0 weak,1,1,False,4-1,W4,113,0.061,13.0,14.0
+Heavyweight,15,Gokhan Saricam,score order #15,fight record,0.118,0.073,0.045,0.0,1557.334,1557.334,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,239,0.0,15.0,15.0
+Heavyweight,16,Joel Faglier,score order #16,fight record,0.109,0.064,0.045,0.0,1554.0,1554.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,57,0.0,16.0,16.0
+Heavyweight,17,Jovan Leka,score order #17,fight record,0.083,0.038,0.045,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,134,0.0,17.0,17.0
+Heavyweight,18,Jose Montanha,score order #18,fight record,0.076,0.031,0.045,0.0,1542.335,1542.335,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,127,0.0,18.0,18.0
+Heavyweight,19,Tallison Teixeira,score order #19,fight record,0.031,-0.003,0.034,0.0,1530.456,1530.456,0.0,False,-0.25,+0.5 QW +0.0 proof -0.8 blowout -0.0 weak,0,1,False,3-2,W1,22,0.09,19.0,19.0
+Heavyweight,20,Ante Delija,score order #20,fight record,-0.028,-0.073,0.045,0.0,1505.571,1505.571,0.0,False,0.0,+1.0 QW +0.0 proof -0.5 blowout -0.5 weak,1,1,False,1-2,L2,295,0.176,20.0,22.0
+Heavyweight,21,Mick Parkin,score order #21,fight record,-0.036,0.075,-0.011,0.1,1558.15,1558.15,0.0,False,-1.25,+0.0 QW +0.0 proof -0.8 blowout -0.5 weak,0,0,False,3-2,L2,71,0.069,20.0,22.0
+Heavyweight,22,Steven Asplund,score order #22,fight record,-0.067,0.033,0.0,0.1,1543.204,1543.204,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W1,127,0.0,21.0,23.0
+Heavyweight,23,Tyrell Fortune,score order #23,fight record,-0.073,-0.141,0.068,0.0,1481.592,1481.592,0.0,False,0.5,+1.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,1,False,1-1,L1,141,0.338,21.0,23.0
+Heavyweight,24,Serghei Spivac,score order #24,fight record,-0.118,0.093,0.088,0.3,1564.612,1564.612,0.0,False,0.95,+3.2 QW +0.0 proof -1.5 blowout -0.8 weak,3,6,True,2-3,L1,113,0.085,24.0,24.0
+Heavyweight,25,Allen Frye Jr.,score order #25,fight record,-0.169,-0.069,0.0,0.1,1507.167,1507.167,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,W1,64,0.0,25.0,26.0
+Heavyweight,26,RJ Harris,score order #26,fight record,-0.173,-0.073,0.0,0.1,1505.403,1505.403,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,64,0.296,26.0,27.0
+Heavyweight,27,Ryan Spann,score order #27,fight record,-0.177,0.053,-0.03,0.2,1550.364,1550.364,0.0,False,-1.675,+1.1 QW +0.0 proof -0.0 blowout -2.8 weak,1,2,False,3-2,L1,99,0.107,25.0,28.0
+Heavyweight,28,Gable Steveson,score order #28,fight record,-0.198,-0.098,0.0,0.1,1496.67,1496.67,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,85,0.338,27.0,28.0
+Heavyweight,29,Tanner Boser,score order #29,fight record,-0.25,0.147,0.003,0.4,1583.636,1583.636,0.0,False,-0.925,+0.1 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-3,W1,57,0.092,29.0,34.0
+Heavyweight,30,Marcin Tybura,score order #30,fight record,-0.25,0.12,0.03,0.4,1573.857,1573.857,0.0,False,-0.325,+2.9 QW +0.0 proof -2.2 blowout -1.0 weak,3,7,True,2-3,L3,134,0.079,30.0,31.0
+Light Heavyweight,0,Carlos Ulberg,title holder,title holder or reserved,0.805,0.472,0.333,0.0,1711.097,1711.097,0.0,False,5.5,+5.5 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,5-0,W10,246,0.061,0.0,0.0
+Light Heavyweight,1,Magomed Ankalaev,score order #1,fight record,0.993,0.55,0.444,0.0,1737.525,1737.525,0.0,False,7.65,+7.9 QW +0.0 proof -0.2 blowout -0.0 weak,8,8,True,4-1,W1,141,0.0,1.0,1.0
+Light Heavyweight,2,Paulo Costa,score order #2,override (config),0.691,0.508,0.183,0.0,1723.433,1723.433,0.0,False,2.575,+2.3 QW +0.5 proof -0.0 blowout -0.2 weak,3,4,False,3-2,W2,246,0.008,2.0,3.0
+Light Heavyweight,3,Navajo Stirling,score order #3,fight record,0.666,0.461,0.205,0.0,1707.543,1707.543,0.0,False,3.0,+3.0 QW +0.0 proof -0.0 blowout -0.0 weak,2,2,False,5-0,W7,22,0.0,2.0,3.0
+Light Heavyweight,4,Jiri Prochazka,score order #4,fight record,0.652,0.408,0.344,0.1,1689.6,1689.6,0.0,False,5.7,+6.5 QW +0.0 proof -0.8 blowout -0.0 weak,6,6,True,2-3,L2,22,0.06,4.0,5.0
+Light Heavyweight,5,Dominick Reyes,score order #5,fight record,0.622,0.384,0.238,0.0,1681.376,1681.376,0.0,False,3.65,+3.9 QW +0.0 proof -0.2 blowout -0.0 weak,5,7,True,4-1,W2,50,0.112,4.0,5.0
+Light Heavyweight,6,Volkan Oezdemir,score order #6,fight record,0.448,0.23,0.218,0.0,1629.398,1635.398,6.0,False,3.25,+3.8 QW +0.0 proof -0.5 blowout -0.0 weak,7,8,True,3-2,W1,386,0.047,6.0,7.0
+Light Heavyweight,7,Bogdan Guskov,score order #7,fight record,0.415,0.262,0.154,0.0,1640.047,1640.047,0.0,False,2.0,+1.5 QW +0.5 proof -0.0 blowout -0.0 weak,1,2,False,4-1,L1,141,0.037,6.0,7.0
+Light Heavyweight,8,Reinier de Ridder,score order #8,override (config),0.365,0.237,0.128,0.0,1631.703,1631.703,0.0,False,1.5,+2.5 QW +0.0 proof -0.5 blowout -0.5 weak,1,2,False,3-2,W1,113,0.078,8.0,9.0
+Light Heavyweight,9,Abdul Rakhman Yakhyaev,score order #9,fight record,0.355,0.279,0.077,0.0,1645.808,1645.808,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,4-0,W4,50,0.0,8.0,9.0
+Light Heavyweight,10,Khalil Rountree Jr.,score order #10,fight record,0.287,0.123,0.164,0.0,1593.102,1613.102,20.0,False,2.2,+2.7 QW +0.0 proof -0.0 blowout -0.5 weak,2,4,False,3-2,L1,435,0.061,10.0,11.0
+Light Heavyweight,11,Azamat Murzakanov,score order #11,fight record,0.259,0.28,0.079,0.1,1646.223,1646.223,0.0,False,0.55,+1.8 QW +0.0 proof -0.5 blowout -0.8 weak,1,3,False,3-2,L2,50,0.082,10.0,11.0
+Light Heavyweight,12,Jan Blachowicz,score order #12,fight record,0.163,0.384,0.179,0.4,1681.398,1681.398,0.0,False,2.5,+3.8 QW +0.0 proof -0.8 blowout -0.5 weak,7,8,True,1-4,L3,134,0.029,12.0,12.0
+Light Heavyweight,13,Muhammad Saidov,score order #13,fight record,0.093,0.029,0.064,0.0,1561.442,1561.442,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,141,0.0,13.0,15.0
+Light Heavyweight,14,Lucas Fernando,score order #14,fight record,0.077,0.026,0.051,0.0,1560.382,1560.382,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,36,0.0,14.0,16.0
+Light Heavyweight,15,Aleksandar Rakic,score order #15,fight record,0.068,0.289,0.079,0.3,1649.34,1649.34,0.0,False,0.55,+1.5 QW +0.0 proof -0.5 blowout -0.5 weak,2,4,False,1-4,W1,134,0.045,13.0,16.0
+Light Heavyweight,16,Alonzo Menifield,score order #16,fight record,0.064,0.083,-0.019,0.0,1579.615,1579.615,0.0,False,-1.375,+0.9 QW +0.0 proof -1.5 blowout -0.8 weak,0,2,False,4-1,W2,85,0.1,14.0,17.0
+Light Heavyweight,17,Jamahal Hill,score order #17,fight record,0.055,0.032,0.123,0.1,1562.483,1612.483,50.0,False,1.4,+2.4 QW +0.0 proof -0.8 blowout -0.2 weak,3,5,True,2-3,L3,540,0.097,14.0,18.0
+Light Heavyweight,18,Iwo Baraniewski,score order #18,fight record,0.028,0.115,0.013,0.1,1590.447,1590.447,0.0,False,-0.75,+0.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,3-1,L1,85,0.0,17.0,20.0
+Light Heavyweight,19,Liu Ce,score order #19,fight record,0.015,-0.037,0.051,0.0,1539.164,1539.164,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,106,0.0,18.0,19.0
+Light Heavyweight,20,Luis Hernandez,score order #20,fight record,0.004,-0.048,0.051,0.0,1535.429,1535.429,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,78,0.0,19.0,20.0
+Light Heavyweight,21,Uran Satybaldiev,score order #21,fight record,-0.048,0.052,0.0,0.1,1569.288,1569.288,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-1,W2,8,0.0,21.0,22.0
+Light Heavyweight,22,Magomed Tuchalov,score order #22,fight record,-0.084,-0.136,0.051,0.0,1505.601,1505.601,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,8,0.0,21.0,25.0
+Light Heavyweight,23,Modestas Bukauskas,score order #23,fight record,-0.087,0.0,0.013,0.1,1551.537,1551.537,0.0,False,-0.75,+0.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W2,99,0.174,22.0,23.0
+Light Heavyweight,24,Christian Edwards,score order #24,fight record,-0.094,0.006,0.0,0.1,1553.609,1553.609,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,W1,78,0.0,23.0,24.0
+Light Heavyweight,25,Dustin Jacoby,score order #25,fight record,-0.157,0.12,-0.077,0.2,1592.133,1592.133,0.0,False,-2.5,+0.0 QW +0.0 proof -0.8 blowout -1.8 weak,0,0,False,3-2,L1,141,0.056,24.0,26.0
+Light Heavyweight,26,Jimmy Crute,score order #26,fight record,-0.189,0.056,0.055,0.3,1570.377,1592.377,22.0,False,0.075,+0.1 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-3,W2,442,0.087,25.0,26.0
+Light Heavyweight,27,Zhang Mingyang,score order #27,fight record,-0.216,-0.016,0.0,0.2,1545.978,1545.978,0.0,False,-1.0,+0.5 QW +0.0 proof -1.5 blowout -0.0 weak,0,1,False,3-2,L2,197,0.242,27.0,27.0
+Light Heavyweight,28,Billy Elekana,score order #28,fight record,-0.267,-0.029,-0.038,0.2,1541.856,1541.856,0.0,False,-1.75,+0.0 QW +0.0 proof -0.0 blowout -1.8 weak,0,0,False,3-2,L1,36,0.0,28.0,29.0
+Light Heavyweight,29,Diyar Nurgozhay,score order #29,fight record,-0.293,-0.042,-0.051,0.2,1537.314,1537.314,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,3-2,W3,22,0.0,29.0,30.0
+Light Heavyweight,30,Chris Ewert,score order #30,fight record,-0.298,-0.198,0.0,0.1,1484.411,1484.411,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,0-1,L1,1,0.425,28.0,30.0
+Lightweight,0,Justin Gaethje,title holder,title holder or reserved,1.137,0.554,0.583,0.0,1735.537,1735.537,0.0,False,7.65,+7.9 QW +0.0 proof -0.0 blowout -0.2 weak,10,11,True,4-1,W3,182,0.07,0.0,0.0
+Lightweight,1,Ilia Topuria,score order #3; placement rules -> #1,fight record,1.189,0.7,0.489,0.0,1785.344,1785.344,0.0,False,6.25,+6.5 QW +0.0 proof -0.0 blowout -0.2 weak,5,5,True,4-1,L1,182,0.039,1.0,1.0
+Lightweight,2,Arman Tsarukyan,score order #4; placement rules -> #2,fight record,1.069,0.685,0.384,0.0,1780.035,1780.035,0.0,False,4.7,+4.7 QW +0.0 proof -0.0 blowout -0.0 weak,4,5,True,5-0,W6,85,0.0,2.0,2.0
+Lightweight,3,Paddy Pimblett,score order #5; placement rules -> #3,fight record,0.774,0.504,0.27,0.0,1718.659,1718.659,0.0,False,3.0,+3.2 QW +0.0 proof -0.2 blowout -0.0 weak,2,3,False,4-1,W1,155,0.0,3.0,3.0
+Lightweight,4,Charles Oliveira,score order #2; placement rules -> #4,fight record,1.373,0.849,0.524,0.0,1835.892,1835.892,0.0,False,6.775,+7.5 QW +0.1 proof -0.5 blowout -0.2 weak,12,12,True,3-2,L1,1,0.038,4.0,4.0
+Lightweight,5,Max Holloway,score order #1; placement rules -> #5,fight record,1.477,0.929,0.548,0.0,1863.14,1863.14,0.0,False,7.125,+7.6 QW +0.0 proof -0.2 blowout -0.2 weak,15,15,True,3-2,W1,155,0.0,5.0,5.0
+Lightweight,6,Benoit Saint Denis,score order #6,fight record,0.66,0.455,0.206,0.0,1701.828,1701.828,0.0,False,2.05,+2.8 QW +0.5 proof -1.2 blowout -0.0 weak,2,4,False,4-1,L1,155,0.064,6.0,6.0
+Lightweight,7,Quillan Salkilld,score order #7,fight record,0.614,0.429,0.185,0.0,1692.993,1692.993,0.0,False,1.75,+1.8 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W6,127,0.0,7.0,7.0
+Lightweight,8,Grant Dawson,score order #8,fight record,0.496,0.559,0.037,0.1,1737.327,1737.327,0.0,False,-0.45,+0.6 QW +0.0 proof -1.0 blowout -0.0 weak,0,1,False,4-1,W2,50,0.069,8.0,8.0
+Lightweight,9,Mateusz Gamrot,score order #9,fight record,0.328,0.473,0.155,0.3,1707.925,1707.925,0.0,False,1.3,+2.3 QW +0.5 proof -0.8 blowout -0.8 weak,2,5,True,2-3,L1,127,0.0,9.0,10.0
+Lightweight,10,Chris Padilla,score order #10,fight record,0.319,0.234,0.084,0.0,1626.923,1626.923,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,1,0.0,9.0,10.0
+Lightweight,11,Tom Nolan,score order #12; placement rules -> #11,fight record,0.266,0.199,0.067,0.0,1614.832,1614.832,0.0,False,0.0,+1.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,2,False,5-0,W6,43,0.085,11.0,11.0
+Lightweight,12,Renato Moicano,score order #11; placement rules -> #12,fight record,0.283,0.311,0.172,0.2,1653.044,1653.044,0.0,False,1.55,+3.0 QW +0.0 proof -0.2 blowout -1.2 weak,3,6,True,2-3,L1,43,0.107,12.0,12.0
+Lightweight,13,Tommy Gantt,score order #13,fight record,0.22,0.136,0.084,0.0,1593.4,1593.4,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,92,0.0,13.0,15.0
+Lightweight,14,Mauricio Ruffy,score order #15; placement rules -> #14,fight record,0.206,0.188,0.118,0.1,1611.252,1611.252,0.0,False,0.75,+1.8 QW +0.0 proof -0.2 blowout -0.8 weak,1,2,False,3-2,L1,85,0.042,13.0,15.0
+Lightweight,15,Rafael Fiziev,score order #14; placement rules -> #15,fight record,0.214,0.253,0.16,0.2,1633.361,1633.361,0.0,False,1.375,+1.3 QW +0.8 proof -0.0 blowout -0.8 weak,1,3,False,2-3,W1,169,0.101,14.0,16.0
+Lightweight,16,MarQuel Mederos,score order #16,fight record,0.204,0.136,0.067,0.0,1593.528,1593.528,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,113,0.0,14.0,16.0
+Lightweight,17,Salahdine Parnasse,score order #18; placement rules -> #17,fight record,0.116,-0.019,0.135,0.0,1540.879,1540.879,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,1,1,False,1-0,W1,99,0.0,17.0,23.0
+Lightweight,18,Dan Hooker,score order #17; placement rules -> #18,fight record,0.167,0.202,0.165,0.2,1615.755,1615.755,0.0,False,1.45,+3.2 QW +0.0 proof -1.2 blowout -0.5 weak,3,6,True,2-3,W1,22,0.12,18.0,21.0
+Lightweight,19,Alexander Hernandez,score order #19,fight record,0.112,0.203,0.008,0.1,1616.364,1616.364,0.0,False,-0.875,+1.1 QW +0.0 proof -0.0 blowout -2.0 weak,0,1,False,4-1,W1,71,0.071,17.0,21.0
+Lightweight,20,Chris Duncan,score order #20,fight record,0.106,0.122,-0.017,0.0,1588.81,1588.81,0.0,False,-1.25,+0.2 QW +0.0 proof -1.0 blowout -0.5 weak,0,0,False,4-1,W1,29,0.0,20.0,22.0
+Lightweight,21,Esteban Ribovics,score order #21,fight record,0.104,0.204,0.0,0.1,1616.431,1616.431,0.0,False,-1.0,+0.5 QW +0.0 proof -0.0 blowout -1.5 weak,0,0,False,3-2,W2,71,0.0,18.0,25.0
+Lightweight,22,John Mitchell,score order #22,fight record,0.087,0.02,0.067,0.0,1554.0,1554.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,22,0.0,19.0,26.0
+Lightweight,23,Jalin Turner,score order #23,fight record,0.077,0.271,0.007,0.2,1639.247,1639.247,0.0,False,-0.9,+0.8 QW +0.0 proof -1.0 blowout -0.8 weak,0,2,False,3-2,W2,120,0.084,22.0,29.0
+Lightweight,24,Manoel Sousa,score order #24,fight record,0.067,0.0,0.067,0.0,1547.204,1547.204,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,127,0.0,20.0,27.0
+Lightweight,25,Axel Sola,score order #25,fight record,0.053,0.136,0.017,0.1,1593.579,1593.579,0.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W2,99,0.0,24.0,28.0
+Lightweight,26,Cristian Perez,score order #26,fight record,0.05,-0.018,0.067,0.0,1541.166,1541.166,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,57,0.0,23.0,31.0
+Lightweight,27,Magomed Zaynukov,score order #27,fight record,0.043,-0.024,0.067,0.0,1538.95,1538.95,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,141,0.0,24.0,32.0
+Lightweight,28,Ignacio Bahamondes,score order #28,fight record,0.03,0.23,0.0,0.2,1625.555,1625.555,0.0,False,-1.0,+0.8 QW +0.0 proof -0.8 blowout -1.0 weak,0,1,False,3-2,W1,92,0.0,21.0,28.0
+Lightweight,29,King Green,score order #29,fight record,0.022,0.319,-0.098,0.2,1655.821,1655.821,0.0,False,-2.45,+1.5 QW +0.0 proof -3.0 blowout -1.0 weak,2,2,False,3-2,L2,1,0.094,22.9,35.0
+Lightweight,30,Nurullo Aliev,score order #30,fight record,0.003,0.103,0.0,0.1,1582.36,1582.36,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,L1,50,0.0,29.0,31.0
+Middleweight,0,Sean Strickland,title holder,title holder or reserved,1.094,0.599,0.494,0.0,1752.419,1752.419,0.0,False,6.775,+7.0 QW +0.3 proof -0.2 blowout -0.2 weak,6,7,True,3-2,W2,218,0.056,0.0,0.0
+Middleweight,1,Khamzat Chimaev,score order #2; placement rules -> #1,fight record,1.018,0.614,0.404,0.0,1757.609,1757.609,0.0,False,5.35,+5.6 QW +0.0 proof -0.0 blowout -0.2 weak,4,5,True,4-1,L1,218,0.0,1.0,1.0
+Middleweight,2,Dricus Du Plessis,score order #1; placement rules -> #2,fight record,1.282,0.681,0.601,0.0,1781.294,1781.294,0.0,False,8.45,+8.7 QW +0.0 proof -0.2 blowout -0.0 weak,7,8,True,4-1,W1,148,0.0,2.0,2.0
+Middleweight,3,Nassourdine Imavov,score order #3,fight record,0.912,0.457,0.455,0.0,1702.484,1730.484,28.0,False,6.15,+6.2 QW +0.0 proof -0.0 blowout -0.0 weak,5,6,True,5-0,W5,463,0.0,3.0,4.0
+Middleweight,4,Brendan Allen,score order #4,fight record,0.866,0.6,0.366,0.1,1752.674,1752.674,0.0,False,4.75,+5.0 QW +0.5 proof -0.0 blowout -0.8 weak,3,6,True,4-1,W4,64,0.035,3.0,4.0
+Middleweight,5,Gregory Rodrigues,score order #5,fight record,0.633,0.474,0.159,0.0,1708.271,1708.271,0.0,False,1.5,+2.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,2,False,4-1,W4,113,0.071,5.0,7.0
+Middleweight,6,Caio Borralho,score order #6,fight record,0.631,0.393,0.238,0.0,1679.86,1679.86,0.0,False,2.75,+3.0 QW +0.0 proof -0.2 blowout -0.0 weak,2,3,False,4-1,W2,29,0.0,5.0,6.0
+Middleweight,7,Robert Whittaker,score order #7,fight record,0.616,0.514,0.302,0.2,1722.587,1722.587,0.0,False,3.75,+5.2 QW +0.0 proof -0.8 blowout -0.8 weak,10,13,True,3-2,W1,155,0.028,6.0,7.0
+Middleweight,8,Joe Pyfer,score order #8,fight record,0.532,0.495,0.137,0.1,1715.818,1715.818,0.0,False,1.15,+1.9 QW +0.0 proof -0.0 blowout -0.8 weak,1,1,False,4-1,W4,260,0.0,8.0,9.0
+Middleweight,9,Christian Leroy Duncan,score order #9,fight record,0.527,0.384,0.143,0.0,1676.715,1676.715,0.0,False,1.25,+1.8 QW +0.5 proof -1.0 blowout -0.0 weak,1,2,False,4-1,L1,64,0.0,8.0,9.0
+Middleweight,10,Anthony Hernandez,score order #10,fight record,0.479,0.42,0.159,0.1,1689.453,1689.453,0.0,False,1.5,+2.5 QW +0.0 proof -0.0 blowout -1.0 weak,2,3,False,3-2,L2,113,0.095,10.0,10.0
+Middleweight,11,Ikram Aliskerov,score order #11,fight record,0.441,0.336,0.105,0.0,1659.874,1659.874,0.0,False,0.65,+0.9 QW +0.0 proof -0.2 blowout -0.0 weak,0,1,False,4-1,W4,22,0.056,11.0,11.0
+Middleweight,12,Damian Pinas,score order #12,fight record,0.347,0.284,0.064,0.0,1641.456,1641.456,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,1,0.0,12.0,13.0
+Middleweight,13,Michael Page,score order #13,fight record,0.33,0.171,0.159,0.0,1601.647,1601.647,0.0,False,1.5,+2.0 QW +0.0 proof -0.0 blowout -0.5 weak,1,3,False,4-1,W4,99,0.0,12.0,13.0
+Middleweight,14,Baisangur Susurkaev,score order #14,fight record,0.272,0.208,0.064,0.0,1614.837,1614.837,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,218,0.0,14.0,14.0
+Middleweight,15,Edmen Shahbazyan,score order #15,fight record,0.257,0.199,0.057,0.0,1611.736,1611.736,0.0,False,-0.1,+0.4 QW +0.5 proof -0.0 blowout -1.0 weak,0,1,False,4-1,W1,85,0.099,15.0,15.0
+Middleweight,16,Yousri Belgaroui,score order #16,fight record,0.243,0.195,0.048,0.0,1610.242,1610.242,0.0,False,-0.25,+0.0 QW +0.0 proof -0.2 blowout -0.0 weak,0,0,False,3-1,L1,29,0.0,16.0,16.0
+Middleweight,17,Abus Magomedov,score order #17,fight record,0.218,0.254,0.064,0.1,1631.014,1631.014,0.0,False,0.0,+1.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,4-1,W2,50,0.05,17.0,18.0
+Middleweight,18,Ryan Gandra,score order #18,fight record,0.207,0.143,0.064,0.0,1591.912,1591.912,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,85,0.0,17.0,19.0
+Middleweight,19,Bo Nickal,score order #19,fight record,0.2,0.268,0.032,0.1,1636.056,1636.056,0.0,False,-0.5,+0.2 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W2,182,0.096,18.0,19.0
+Middleweight,20,Shara Magomedov,score order #20,fight record,0.147,0.215,0.032,0.1,1617.153,1617.153,0.0,False,-0.5,+0.2 QW +0.0 proof -0.8 blowout -0.0 weak,0,0,False,4-1,W2,169,0.0,20.0,21.0
+Middleweight,21,Roman Dolidze,score order #21,fight record,0.136,0.25,0.086,0.2,1629.598,1629.598,0.0,False,0.35,+3.1 QW +0.0 proof -0.5 blowout -2.2 weak,3,4,False,2-3,L3,113,0.045,21.0,21.0
+Middleweight,22,Ateba Gautier,score order #22,fight record,0.089,0.189,0.0,0.1,1607.994,1607.994,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,L1,71,0.083,22.0,29.0
+Middleweight,23,Nick Galanti,score order #23,fight record,0.082,0.018,0.064,0.0,1548.099,1548.099,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,57,0.0,22.0,24.0
+Middleweight,24,Cezary Oleksiejczuk,score order #24,fight record,0.069,0.006,0.064,0.0,1543.564,1543.564,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,365,0.0,24.0,26.0
+Middleweight,25,Israel Adesanya,score order #25,fight record,0.055,0.343,0.312,0.6,1662.343,1662.343,0.0,False,3.9,+6.1 QW +0.0 proof -0.0 blowout -2.2 weak,10,11,True,0-5,L5,8,0.056,22.0,33.0
+Middleweight,26,Anvarbek Daniyalbekov,score order #26,fight record,0.054,-0.009,0.064,0.0,1538.393,1538.393,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,8,0.0,25.0,27.0
+Middleweight,27,Matthieu Duclos,score order #27,fight record,0.046,-0.017,0.064,0.0,1535.557,1535.557,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,26.0,29.0
+Middleweight,28,Cam Rowston,score order #28,fight record,0.043,0.112,0.032,0.1,1580.845,1580.845,0.0,False,-0.5,+0.2 QW +0.0 proof -0.8 blowout -0.0 weak,0,0,False,3-1,L1,50,0.0,25.0,30.0
+Middleweight,29,Joe Kropschot,score order #29,fight record,0.043,-0.021,0.064,0.0,1534.357,1534.357,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,43,0.0,27.0,30.0
+Middleweight,30,Abubakar Vagaev,score order #30,fight record,-0.005,-0.068,0.064,0.0,1517.529,1517.529,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,50,0.0,30.0,32.0
+Welterweight,0,Islam Makhachev,title holder,title holder or reserved,1.47,0.95,0.52,0.0,1882.284,1882.284,0.0,False,10.125,+10.1 QW +0.0 proof -0.0 blowout -0.0 weak,8,9,True,5-0,W17,120,0.0,0.0,0.0
+Welterweight,1,Carlos Prates,score order #2; placement rules -> #1,fight record,0.739,0.517,0.222,0.0,1738.494,1738.494,0.0,False,3.75,+4.2 QW +0.0 proof -0.0 blowout -0.5 weak,2,4,False,4-1,W3,225,0.0,1.0,1.0
+Welterweight,2,Michael Morales,score order #5; placement rules -> #2,fight record,0.594,0.4,0.194,0.0,1699.611,1707.611,8.0,False,3.15,+3.1 QW +0.0 proof -0.0 blowout -0.0 weak,2,3,False,5-0,W7,393,0.0,2.0,2.0
+Welterweight,3,Sean Brady,score order #3,fight record,0.729,0.507,0.222,0.0,1734.952,1734.952,0.0,False,3.75,+4.2 QW +0.0 proof -0.5 blowout -0.0 weak,4,5,True,4-1,W1,218,0.09,3.0,3.0
+Welterweight,4,Ian Machado Garry,score order #1; placement rules -> #4,fight record,0.82,0.547,0.273,0.0,1748.34,1748.34,0.0,False,4.85,+4.6 QW +0.5 proof -0.2 blowout -0.0 weak,2,7,True,3-2,W1,8,0.0,4.0,4.0
+Welterweight,5,Kamaru Usman,score order #4; placement rules -> #5,override (config),0.68,0.723,0.257,0.3,1806.8,1806.8,0.0,False,4.5,+4.8 QW +0.0 proof -0.2 blowout -0.0 weak,9,9,True,1-4,L1,148,0.038,5.0,5.0
+Welterweight,6,Jack Della Maddalena,score order #6,fight record,0.504,0.296,0.208,0.0,1664.955,1664.955,0.0,False,3.45,+4.0 QW +0.0 proof -0.2 blowout -0.2 weak,2,3,False,3-2,L2,225,0.03,6.0,8.0
+Welterweight,7,Gabriel Bonfim,score order #7,fight record,0.498,0.346,0.152,0.0,1681.418,1681.418,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W5,190,0.106,6.0,8.0
+Welterweight,8,Leon Edwards,score order #8,fight record,0.491,0.382,0.209,0.1,1693.497,1701.497,8.0,False,3.475,+4.5 QW +0.0 proof -0.0 blowout -1.0 weak,4,7,True,2-3,L3,393,0.021,7.0,8.0
+Welterweight,9,Belal Muhammad,score order #9,fight record,0.465,0.423,0.242,0.2,1707.095,1707.095,0.0,False,4.175,+5.7 QW +0.0 proof -1.2 blowout -0.2 weak,6,6,True,2-3,L3,190,0.0,9.0,9.0
+Welterweight,10,Mike Malott,score order #10,fight record,0.422,0.317,0.105,0.0,1671.81,1671.81,0.0,False,1.25,+2.0 QW +0.0 proof -0.0 blowout -0.8 weak,1,3,False,5-0,W5,57,0.083,10.0,10.0
+Welterweight,11,Jacobe Smith,score order #11,fight record,0.397,0.339,0.058,0.0,1679.064,1679.064,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,5-0,W5,43,0.0,10.9,11.0
+Welterweight,12,Daniil Donchenko,score order #12,fight record,0.306,0.247,0.058,0.0,1648.753,1648.753,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,4-0,W4,99,0.0,12.0,12.0
+Welterweight,13,Yaroslav Amosov,score order #13,fight record,0.249,0.155,0.093,0.0,1618.204,1618.204,0.0,False,1.0,+0.5 QW +0.5 proof -0.0 blowout -0.0 weak,0,0,False,2-1,L1,8,0.121,13.0,13.0
+Welterweight,14,Joaquin Buckley,score order #14,fight record,0.181,0.281,0.1,0.2,1659.855,1659.855,0.0,False,1.15,+2.6 QW +0.0 proof -1.5 blowout -0.0 weak,2,3,False,2-3,L3,57,0.131,14.0,14.0
+Welterweight,15,Uros Medic,score order #15,fight record,0.173,0.203,0.07,0.1,1633.837,1633.837,0.0,False,0.5,+1.5 QW +0.0 proof -1.0 blowout -0.0 weak,0,2,False,4-1,W4,29,0.044,15.0,15.0
+Welterweight,16,Conor McGregor,score order #16,fight record,0.154,0.354,0.1,0.3,1684.079,1684.079,0.0,False,1.15,+1.4 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,1-4,L3,155,0.116,16.0,16.0
+Welterweight,17,Tahir Abdullayev,score order #17,fight record,0.109,0.051,0.058,0.0,1583.391,1583.391,0.0,False,0.25,+0.2 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,22,0.0,17.0,19.0
+Welterweight,18,Sam Patterson,score order #18,fight record,0.109,0.186,0.023,0.1,1628.194,1628.194,0.0,False,-0.5,+0.2 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,4-1,W1,141,0.061,17.0,20.0
+Welterweight,19,Jean-Paul Lebosnoyani,score order #19,fight record,0.085,0.038,0.047,0.0,1579.27,1579.27,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,43,0.0,18.0,21.0
+Welterweight,20,Ty Miller,score order #20,fight record,0.075,0.028,0.047,0.0,1575.966,1575.966,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,127,0.0,19.0,24.0
+Welterweight,21,Jonathan Micallef,score order #21,fight record,0.065,0.018,0.047,0.0,1572.566,1572.566,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-0,W3,225,0.0,21.0,25.0
+Welterweight,22,Neil Magny,score order #22,fight record,0.058,0.253,0.005,0.2,1650.634,1650.634,0.0,False,-0.9,+2.1 QW +0.0 proof -3.0 blowout -0.0 weak,3,7,True,3-2,W1,120,0.059,18.0,24.0
+Welterweight,23,Daniel Rodriguez,score order #23,fight record,0.042,0.206,0.036,0.2,1635.059,1635.059,0.0,False,-0.225,+1.5 QW +0.0 proof -0.8 blowout -1.0 weak,0,3,False,3-2,L1,134,0.057,22.0,24.0
+Welterweight,24,Levan Chokheli,score order #24,fight record,0.039,-0.007,0.047,0.0,1564.127,1564.127,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,8,0.0,22.0,28.0
+Welterweight,25,Jeremiah Wells,score order #25,fight record,0.026,0.216,0.011,0.2,1638.172,1638.172,0.0,False,-0.775,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-2,W2,120,0.0,23.0,28.0
+Welterweight,26,Seokhyeon Ko,score order #26,fight record,0.011,0.111,0.0,0.1,1603.3,1603.3,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W1,36,0.0,26.0,29.0
+Welterweight,27,Kevin Holland,score order #27,fight record,-0.007,0.272,-0.078,0.2,1656.801,1656.801,0.0,False,-2.675,+1.8 QW +0.0 proof -1.5 blowout -3.0 weak,0,2,False,3-2,W1,29,0.029,20.0,33.1
+Welterweight,28,Jose Souza,score order #28,fight record,-0.018,-0.064,0.047,0.0,1545.167,1545.167,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,36,0.0,25.0,30.0
+Welterweight,29,Michael Oliveira,score order #29,fight record,-0.02,-0.066,0.047,0.0,1544.506,1544.506,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,134,0.0,26.0,31.0
+Welterweight,30,Myktybek Orolbai,score order #30,fight record,-0.022,0.213,-0.035,0.2,1637.258,1637.258,0.0,False,-1.75,+0.2 QW +0.0 proof -0.0 blowout -2.0 weak,0,0,False,3-2,L1,120,0.0,26.0,32.0
+Women's Bantamweight,0,Kayla Harrison,title holder,title holder or reserved,0.66,0.408,0.252,0.0,1704.114,1704.114,0.0,False,5.25,+5.2 QW +0.0 proof -0.0 blowout -0.0 weak,3,3,False,4-0,W4,29,0.0,0.0,0.0
+Women's Bantamweight,1,Bia Mesquita,score order #2; placement rules -> #1,fight record,0.285,0.237,0.048,0.0,1647.62,1647.62,0.0,False,1.0,+1.0 QW +0.0 proof -0.0 blowout -0.0 weak,1,1,False,4-0,W4,29,0.0,1.0,2.0
+Women's Bantamweight,2,Ailin Perez,score order #3; placement rules -> #2,fight record,0.28,0.112,0.168,0.0,1606.028,1606.028,0.0,False,3.5,+3.5 QW +0.0 proof -0.0 blowout -0.0 weak,3,3,False,5-0,W7,78,0.0,1.0,2.0
+Women's Bantamweight,3,Joselyne Edwards,score order #4; placement rules -> #3,fight record,0.224,0.152,0.072,0.0,1619.371,1619.371,0.0,False,1.5,+2.5 QW +0.0 proof -0.0 blowout -1.0 weak,1,3,False,5-0,W5,232,0.0,3.0,3.0
+Women's Bantamweight,4,Amanda Nunes,score order #1; placement rules -> #4,fight record,0.957,0.664,0.293,0.0,1788.927,1788.927,0.0,False,6.1,+5.6 QW +0.5 proof -0.0 blowout -0.0 weak,13,13,True,3-2,L1,29,0.0,4.0,4.0
+Women's Bantamweight,5,Michelle Montague,score order #5,fight record,0.183,0.087,0.096,0.0,1597.927,1597.927,0.0,False,2.0,+2.0 QW +0.0 proof -0.0 blowout -0.0 weak,1,3,False,3-0,W3,1,0.0,5.0,7.0
+Women's Bantamweight,6,Luana Santos,score order #7; placement rules -> #6,fight record,0.122,0.162,0.06,0.1,1622.731,1622.731,0.0,False,1.25,+2.0 QW +0.0 proof -0.8 blowout -0.0 weak,2,2,False,4-1,W4,43,0.0,5.0,6.0
+Women's Bantamweight,7,Yana Santos,score order #6; placement rules -> #7,fight record,0.178,0.039,0.139,0.0,1581.891,1581.891,0.0,False,2.9,+3.2 QW +0.1 proof -0.0 blowout -0.5 weak,3,6,True,3-2,L1,43,0.059,6.0,7.0
+Women's Bantamweight,8,Nina Milosevic,score order #8,fight record,-0.013,-0.013,0.0,0.0,1564.754,1564.754,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,2-0,W2,36,0.0,8.0,8.0
+Women's Bantamweight,9,Jacqueline Cavalcanti,score order #9,fight record,-0.039,0.001,0.06,0.1,1569.412,1569.412,0.0,False,1.25,+1.5 QW +0.5 proof -0.0 blowout -0.8 weak,1,2,False,3-2,L2,1,0.0,9.0,9.0
+Women's Bantamweight,10,Alice Pereira,score order #10,fight record,-0.124,0.0,-0.024,0.1,1569.029,1569.029,0.0,False,-0.5,+0.5 QW +0.0 proof -0.0 blowout -1.0 weak,0,1,False,2-1,W2,64,0.0,10.0,10.0
+Women's Bantamweight,11,Karol Rosa,score order #11,fight record,-0.209,0.048,0.043,0.3,1584.891,1584.891,0.0,False,0.9,+1.9 QW +0.5 proof -0.8 blowout -0.8 weak,1,4,False,2-3,L1,176,0.0,11.0,11.0
+Women's Bantamweight,12,Chelsea Chandler,score order #12,fight record,-0.397,-0.161,-0.036,0.2,1515.813,1515.813,0.0,False,-0.75,+1.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,2,False,3-2,W2,57,0.119,12.0,13.0
+Women's Bantamweight,13,Nora Cornolle,score order #13,fight record,-0.405,-0.021,-0.084,0.3,1562.045,1562.045,0.0,False,-1.75,+0.5 QW +0.0 proof -0.0 blowout -2.2 weak,0,1,False,2-3,W1,99,0.0,12.0,13.0
+Women's Bantamweight,14,Melissa Croden,score order #14,fight record,-0.446,-0.162,-0.084,0.2,1515.383,1515.383,0.0,False,-1.75,+0.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,0,False,2-2,L1,57,0.0,14.0,14.0
+Women's Bantamweight,15,Klaudia Sygula,score order #15,fight record,-0.51,-0.226,-0.084,0.2,1494.161,1494.161,0.0,False,-1.75,+0.0 QW +0.0 proof -0.8 blowout -1.0 weak,0,0,False,2-2,L1,99,0.169,15.0,15.0
+Women's Bantamweight,16,Irina Alekseeva,score order #16,fight record,-0.859,-0.463,-0.096,0.3,1415.637,1433.637,18.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,1-3,L3,428,0.0,16.0,18.0
+Women's Bantamweight,17,Melissa Mullins,score order #17,fight record,-0.874,-0.342,-0.132,0.4,1455.712,1455.712,0.0,False,-2.75,+0.0 QW +0.0 proof -1.8 blowout -1.0 weak,0,0,False,2-3,L2,176,0.118,16.0,17.0
+Women's Bantamweight,18,Daria Zhelezniakova,score order #18,fight record,-0.893,-0.361,-0.132,0.4,1449.534,1449.534,0.0,False,-2.75,+0.0 QW +0.0 proof -1.8 blowout -1.0 weak,0,0,False,2-3,L2,64,0.085,17.0,18.0
+Women's Bantamweight,19,Tainara Lisboa,score order #19,fight record,-1.007,-0.463,-0.144,0.4,1415.802,1415.802,0.0,False,-3.0,+0.0 QW +0.0 proof -0.0 blowout -3.0 weak,0,0,False,2-3,L3,43,0.17,19.0,19.0
+Women's Bantamweight,20,Priscila Cachoeira,score order #20,fight record,-1.347,-0.519,-0.228,0.6,1397.006,1397.006,0.0,False,-4.75,+0.0 QW +0.0 proof -2.8 blowout -2.0 weak,0,0,False,1-4,L4,36,0.079,20.0,20.0
+Women's Flyweight,0,Natalia Silva,title holder,title holder or reserved,0.64,0.391,0.249,0.0,1695.756,1695.756,0.0,False,5.8,+5.8 QW +0.0 proof -0.0 blowout -0.0 weak,5,6,True,5-0,W9,71,0.0,0.0,0.0
+Women's Flyweight,0,Valentina Shevchenko,"reserved: vacated with injury, owed a title shot",title holder or reserved,1.013,0.598,0.416,0.0,1763.82,1763.82,0.0,True,9.85,+9.8 QW +0.1 proof -0.0 blowout -0.0 weak,14,14,True,4-1,W3,393,0.0,0.0,0.0
+Women's Flyweight,1,Alexa Grasso,score order #4; placement rules -> #1,fight record,0.51,0.255,0.255,0.0,1650.91,1650.91,0.0,False,5.95,+6.4 QW +0.0 proof -0.5 blowout -0.0 weak,8,9,True,3-2,W2,92,0.0,1.0,1.0
+Women's Flyweight,2,Manon Fiorot,score order #1; placement rules -> #2,fight record,0.652,0.427,0.224,0.0,1707.753,1707.753,0.0,False,5.2,+5.7 QW +0.0 proof -0.0 blowout -0.5 weak,5,5,True,3-2,L1,92,0.0,2.0,2.0
+Women's Flyweight,3,Rose Namajunas,score order #2; placement rules -> #3,fight record,0.606,0.375,0.23,0.0,1690.528,1690.528,0.0,False,5.35,+5.1 QW +0.5 proof -0.0 blowout -0.2 weak,9,11,True,3-2,L1,323,0.022,3.0,5.0
+Women's Flyweight,4,Jasmine Jasudavicius,score order #6; placement rules -> #4,fight record,0.389,0.171,0.218,0.0,1623.202,1623.202,0.0,False,5.05,+5.3 QW +0.0 proof -0.2 blowout -0.0 weak,4,6,True,4-1,W2,57,0.015,3.0,4.0
+Women's Flyweight,5,Erin Blanchfield,score order #3; placement rules -> #5,fight record,0.594,0.426,0.169,0.0,1707.168,1707.168,0.0,False,3.85,+4.6 QW +0.0 proof -0.2 blowout -0.5 weak,4,5,True,3-2,L1,57,0.0,4.0,5.0
+Women's Flyweight,6,Maycee Barber,score order #5; placement rules -> #6,fight record,0.41,0.233,0.177,0.0,1643.875,1643.875,0.0,False,4.05,+4.3 QW +0.0 proof -0.2 blowout -0.0 weak,4,7,True,4-1,L1,260,0.057,6.0,6.0
+Women's Flyweight,7,Katlyn Cerminara,score order #7,fight record,0.266,0.114,0.152,0.0,1604.512,1604.512,0.0,False,3.45,+3.9 QW +0.0 proof -0.5 blowout -0.0 weak,8,10,True,3-2,W1,57,0.038,7.0,7.0
+Women's Flyweight,8,Wang Cong,score order #8,fight record,0.191,0.119,0.072,0.0,1606.121,1606.121,0.0,False,1.5,+2.0 QW +0.5 proof -0.0 blowout -1.0 weak,1,3,False,4-1,L1,71,0.0,8.0,9.0
+Women's Flyweight,9,Miranda Maverick,score order #9,fight record,0.163,0.147,0.016,0.0,1615.454,1615.454,0.0,True,0.15,+0.7 QW +0.0 proof -0.5 blowout -0.0 weak,0,2,False,4-1,L1,547,0.0,8.0,9.0
+Women's Flyweight,10,Casey O'Neill,score order #10,fight record,0.125,0.203,0.023,0.1,1633.83,1633.83,0.0,False,0.3,+1.3 QW +0.0 proof -0.0 blowout -1.0 weak,0,3,False,3-2,W3,85,0.0,10.0,10.0
+Women's Flyweight,11,Carli Judice,score order #11,fight record,-0.002,0.129,-0.031,0.1,1609.365,1609.365,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W4,113,0.0,11.0,11.0
+Women's Flyweight,12,Karine Silva,score order #12,fight record,-0.068,0.032,0.0,0.1,1577.597,1577.597,0.0,False,-0.25,+1.0 QW +0.0 proof -0.0 blowout -1.2 weak,0,2,False,2-3,W1,36,0.0,12.0,14.0
+Women's Flyweight,13,Regina Tarin,score order #13,fight record,-0.074,-0.105,0.031,0.0,1532.461,1532.461,0.0,False,0.5,+0.5 QW +0.0 proof -0.0 blowout -0.0 weak,0,1,False,2-0,W2,92,0.0,12.0,14.0
+Women's Flyweight,14,Lucia Szabova,score order #14,fight record,-0.074,-0.085,0.01,0.0,1539.205,1539.205,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,43,0.0,13.0,14.0
+Women's Flyweight,15,Tracy Cortez,score order #15,fight record,-0.117,0.063,0.021,0.2,1587.769,1587.769,0.0,False,0.25,+1.0 QW +0.5 proof -0.5 blowout -0.8 weak,1,1,False,2-3,L2,155,0.0,15.0,15.0
+Women's Flyweight,16,Dione Barbosa,score order #16,fight record,-0.213,0.048,-0.062,0.2,1582.989,1582.989,0.0,False,-1.75,+0.0 QW +0.0 proof -1.0 blowout -0.8 weak,0,0,False,3-2,W2,148,0.0,16.0,17.0
+Women's Flyweight,17,Viviane Araujo,score order #17,fight record,-0.252,-0.228,0.076,0.1,1491.905,1539.905,48.0,False,1.6,+2.6 QW +0.0 proof -0.5 blowout -0.5 weak,4,7,True,2-3,L1,533,0.0,16.0,19.0
+Women's Flyweight,18,JJ Aldrich,score order #21; placement rules -> #18,fight record,-0.384,-0.112,-0.072,0.2,1530.086,1530.086,0.0,False,-2.0,+0.0 QW +0.0 proof -0.0 blowout -2.0 weak,0,0,False,3-2,L1,92,0.018,17.0,19.0
+Women's Flyweight,19,Jamey-Lyn Horth,score order #18; placement rules -> #19,fight record,-0.262,0.0,-0.062,0.2,1567.062,1567.062,0.0,False,-1.75,+0.0 QW +0.0 proof -0.0 blowout -1.8 weak,0,0,False,3-2,L1,239,0.0,18.0,20.0
+Women's Flyweight,20,Lauren Murphy,score order #19; placement rules -> #20,fight record,-0.299,-0.144,0.045,0.2,1519.58,1563.58,44.0,False,0.85,+1.8 QW +0.1 proof -0.0 blowout -1.0 weak,5,5,True,2-3,L2,519,0.019,18.0,20.0
+Women's Flyweight,21,Melissa Gatto,score order #20; placement rules -> #21,fight record,-0.375,0.056,-0.031,0.4,1585.415,1585.415,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,2-3,L1,64,0.0,21.0,23.0
+Women's Flyweight,22,Mackenzie Stiller,score order #22,fight record,-0.387,-0.256,-0.031,0.1,1482.678,1482.678,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,0-1,L1,57,0.872,21.0,22.0
+Women's Flyweight,23,Veronica Hardy,score order #23,fight record,-0.415,-0.294,-0.021,0.1,1470.285,1490.285,20.0,False,-0.75,+0.2 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W1,435,0.0,22.0,23.0
+Women's Flyweight,24,Jeisla Chaves,score order #24,fight record,-0.443,-0.312,-0.031,0.1,1464.421,1464.421,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-1,L1,113,0.213,24.0,25.0
+Women's Flyweight,25,Anna Melisano,score order #25,fight record,-0.449,-0.318,-0.031,0.1,1462.436,1462.436,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,0-1,L1,148,0.0,25.0,26.0
+Women's Flyweight,26,Ernesta Kareckaite,score order #26,fight record,-0.474,-0.202,-0.072,0.2,1500.594,1500.594,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,1-2,L1,64,0.0,24.0,26.0
+Women's Flyweight,27,Gabriella Fernandes,score order #27,fight record,-0.52,-0.269,-0.051,0.2,1478.525,1478.525,0.0,False,-1.5,+0.0 QW +0.0 proof -0.8 blowout -0.8 weak,0,0,False,3-2,L2,36,0.067,27.0,27.0
+Women's Flyweight,28,Tereza Bleda,score order #28,fight record,-0.555,-0.324,-0.031,0.2,1460.253,1460.253,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,1-2,L1,365,0.458,28.0,29.0
+Women's Flyweight,29,Yuneisy Duben,score order #29,fight record,-0.574,-0.302,-0.072,0.2,1467.673,1467.673,0.0,False,-2.0,+0.0 QW +0.0 proof -1.0 blowout -1.0 weak,0,0,False,0-2,L2,190,0.296,28.0,29.0
+Women's Flyweight,30,Eduarda Moura,score order #30,fight record,-0.685,-0.203,-0.082,0.4,1500.232,1500.232,0.0,False,-2.25,+0.2 QW +0.0 proof -1.8 blowout -0.8 weak,0,0,False,2-3,L2,85,0.0,30.0,31.0
+Women's Strawweight,0,Mackenzie Dern,title holder,title holder or reserved,0.803,0.365,0.438,0.0,1651.438,1651.438,0.0,False,7.0,+6.5 QW +0.5 proof -0.0 blowout -0.0 weak,6,8,True,4-1,W4,120,0.025,0.0,0.0
+Women's Strawweight,1,Zhang Weili,score order #1,fight record,1.018,0.615,0.402,0.0,1724.28,1732.28,8.0,False,6.35,+6.6 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,4-1,L1,393,0.026,1.0,1.0
+Women's Strawweight,2,Tatiana Suarez,score order #2,fight record,1.002,0.636,0.367,0.0,1730.139,1730.139,0.0,False,5.7,+5.9 QW +0.0 proof -0.2 blowout -0.0 weak,7,7,True,4-1,W3,36,0.0,2.0,2.0
+Women's Strawweight,3,Iasmin Lucindo,score order #4; placement rules -> #3,fight record,0.489,0.298,0.192,0.0,1631.684,1631.684,0.0,False,2.5,+2.0 QW +0.5 proof -0.0 blowout -0.0 weak,1,3,False,4-1,W2,50,0.0,3.0,3.0
+Women's Strawweight,4,Gillian Robertson,score order #3; placement rules -> #4,fight record,0.592,0.359,0.233,0.0,1649.608,1649.608,0.0,False,3.25,+3.5 QW +0.0 proof -0.2 blowout -0.0 weak,2,4,False,4-1,L1,120,0.007,4.0,4.0
+Women's Strawweight,5,Denise Gomes,score order #5,fight record,0.466,0.288,0.178,0.0,1628.928,1628.928,0.0,False,2.25,+2.2 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,5-0,W5,106,0.0,5.0,6.0
+Women's Strawweight,6,Loopy Godinez,score order #6,fight record,0.449,0.236,0.214,0.0,1613.718,1613.718,0.0,False,2.9,+2.4 QW +1.0 proof -0.0 blowout -0.5 weak,2,3,False,3-2,W1,64,0.0,5.0,6.0
+Women's Strawweight,7,Alexia Thainara,score order #7,fight record,0.401,0.264,0.137,0.0,1621.936,1621.936,0.0,False,1.5,+1.5 QW +0.0 proof -0.0 blowout -0.0 weak,1,2,False,4-0,W4,127,0.0,7.0,7.0
+Women's Strawweight,8,Fatima Kline,score order #8,fight record,0.34,0.344,0.096,0.1,1645.249,1645.249,0.0,False,0.75,+1.5 QW +0.0 proof -0.8 blowout -0.0 weak,1,2,False,4-1,W4,148,0.0,8.0,8.0
+Women's Strawweight,9,Jessica Andrade,score order #9,fight record,0.17,0.072,0.298,0.2,1565.889,1599.889,34.0,False,4.45,+6.2 QW +0.0 proof -1.0 blowout -0.8 weak,12,13,True,2-3,L3,484,0.068,9.0,13.0
+Women's Strawweight,10,Jaqueline Amorim,score order #10,fight record,0.15,0.25,0.0,0.1,1617.832,1617.832,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,4-1,W1,197,0.0,9.0,12.0
+Women's Strawweight,11,Yan Xiaonan,score order #11,fight record,0.123,0.151,0.172,0.2,1588.84,1588.84,0.0,False,2.15,+3.4 QW +0.0 proof -1.2 blowout -0.0 weak,4,5,True,2-3,L2,106,0.081,10.0,12.0
+Women's Strawweight,12,Stephanie Luciano,score order #12,fight record,0.095,0.195,0.0,0.1,1601.809,1601.809,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,3-1,W2,134,0.0,10.0,15.0
+Women's Strawweight,13,Tabatha Ricci,score order #13,fight record,0.081,0.122,0.159,0.2,1580.605,1580.605,0.0,False,1.9,+2.4 QW +0.5 proof -1.0 blowout -0.0 weak,2,2,False,2-3,L2,148,0.035,11.0,14.0
+Women's Strawweight,14,Tina Black,score order #14,fight record,0.055,0.0,0.055,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,78,0.0,14.0,15.0
+Women's Strawweight,15,Delphine Benouaich,score order #15,fight record,0.055,0.0,0.055,0.0,1545.0,1545.0,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,99,0.0,13.0,16.0
+Women's Strawweight,16,Piera Rodriguez,score order #16,fight record,0.04,0.14,0.0,0.1,1585.741,1585.741,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,4-1,W4,43,0.0,12.0,16.0
+Women's Strawweight,17,Angela Hill,score order #17,fight record,0.008,0.097,0.011,0.1,1573.37,1573.37,0.0,False,-0.8,+1.4 QW +0.0 proof -1.5 blowout -0.8 weak,1,3,False,3-2,W2,1,0.0,17.0,17.0
+Women's Strawweight,18,Shanelle Dyer,score order #18,fight record,-0.007,0.079,0.014,0.1,1567.979,1567.979,0.0,False,-0.75,+0.0 QW +0.0 proof -0.0 blowout -0.8 weak,0,0,False,2-1,L1,1,0.0,18.0,20.0
+Women's Strawweight,19,Tecia Pennington,score order #19,fight record,-0.04,0.203,0.057,0.3,1604.029,1614.029,10.0,False,0.05,+1.2 QW +0.3 proof -0.8 blowout -0.8 weak,1,4,False,2-3,L1,400,0.0,19.0,21.0
+Women's Strawweight,20,Amanda Lemos,score order #20,fight record,-0.043,0.182,0.175,0.4,1598.084,1598.084,0.0,False,2.2,+4.0 QW +0.0 proof -0.0 blowout -1.8 weak,4,6,True,1-4,L3,127,0.042,18.0,20.0
+Women's Strawweight,21,Carol Foro,score order #21,fight record,-0.044,-0.099,0.055,0.0,1516.224,1516.224,0.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,1-0,W1,127,0.0,19.0,21.0
+Women's Strawweight,22,Alice Ardelean,score order #22,fight record,-0.179,0.075,-0.055,0.2,1566.932,1566.932,0.0,False,-2.0,+0.0 QW +0.0 proof -0.0 blowout -2.0 weak,0,0,False,3-2,W3,211,0.0,22.0,24.0
+Women's Strawweight,23,Mizuki,score order #23,fight record,-0.18,-0.134,0.055,0.1,1505.827,1519.827,14.0,False,0.0,+0.0 QW +0.0 proof -0.0 blowout -0.0 weak,0,0,False,3-1,W2,414,0.0,22.0,25.0
+Women's Strawweight,24,Talita Alencar,score order #27; placement rules -> #24,fight record,-0.315,-0.06,-0.055,0.2,1527.511,1527.511,0.0,False,-2.0,+0.0 QW +0.0 proof -2.0 blowout -0.0 weak,0,0,False,3-2,L1,43,0.0,22.0,24.0
+Women's Strawweight,25,Julia Polastri,score order #24; placement rules -> #25,fight record,-0.189,0.107,-0.096,0.2,1576.156,1576.156,0.0,False,-2.75,+0.0 QW +0.0 proof -0.0 blowout -2.8 weak,0,0,False,3-2,W1,106,0.0,23.0,25.0
+Women's Strawweight,26,Yazmin Jauregui,score order #25; placement rules -> #26,fight record,-0.256,-0.056,0.0,0.2,1528.633,1528.633,0.0,False,-1.0,+0.0 QW +0.0 proof -1.0 blowout -0.0 weak,0,0,False,3-2,W1,78,0.071,26.0,26.0
+Women's Strawweight,27,Gigi Canuto,score order #26; placement rules -> #27,fight record,-0.31,-0.21,0.0,0.1,1483.776,1483.776,0.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,0-1,L1,127,0.0,27.0,28.0
+Women's Strawweight,28,Shi Ming,score order #28,fight record,-0.321,-0.221,0.0,0.1,1480.733,1512.733,32.0,False,-1.0,+0.0 QW +0.0 proof -0.0 blowout -1.0 weak,0,0,False,1-1,L1,477,0.0,28.0,29.1
+Women's Strawweight,29,Ketlen Souza,score order #29,fight record,-0.362,0.006,-0.068,0.3,1546.743,1546.743,0.0,False,-2.25,+0.0 QW +0.0 proof -0.0 blowout -2.2 weak,0,0,False,2-3,L1,64,0.0,27.0,33.0
+Women's Strawweight,30,Sam Hughes,score order #30,fight record,-0.366,-0.111,-0.055,0.2,1512.585,1512.585,0.0,False,-2.0,+0.0 QW +0.0 proof -2.0 blowout -0.0 weak,0,0,False,3-2,L1,274,0.048,29.0,32.0

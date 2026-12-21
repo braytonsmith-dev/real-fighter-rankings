@@ -1027,3 +1027,9 @@ snapshot,date,prospective,division,title_fight,fighter_a,pos_a,score_a,fighter_b
 2026-11-21,2026-12-05,True,Middleweight,False,Israel Adesanya,13,0.3007,Roman Kopylov,33,-0.0959,0.0,Roman Kopylov,0.0,0.6317,False,False,9.0,99.0,,0.6213039240642417,0.5836283717664302,U-DEC
 2026-11-21,2026-12-05,True,Welterweight,False,Levan Chokheli,28,0.0211,Islam Dulatov,38,-0.095,1.0,Levan Chokheli,1.0,0.5394,False,False,99.0,99.0,,0.553502522781969,0.50458715403616,S-DEC
 2026-11-21,2026-12-05,True,Flyweight,False,Bruno Silva,41,-0.6124,Jafel Filho,30,-0.2094,0.0,Jafel Filho,1.0,0.3663,False,False,99.0,99.0,,0.410469542420314,0.4832921972138674,SUB
+2026-12-05,2026-12-12,True,Flyweight,False,Brandon Moreno,6,0.6076,Charles Johnson,21,-0.0951,1.0,Brandon Moreno,1.0,0.7223,True,False,8.0,14.0,1.0,0.592719908060844,0.6256102901898781,U-DEC
+2026-12-05,2026-12-12,True,Women's Bantamweight,False,Jacqueline Cavalcanti,5,0.1985,Michelle Montague,10,-0.0442,0.0,Michelle Montague,0.0,0.5818,True,True,9.0,11.0,0.0,0.5731300029812179,0.562581968310048,SUB
+2026-12-05,2026-12-12,True,Bantamweight,False,Chris Gutierrez,30,0.0504,Cody Haddon,20,0.1964,0.0,Cody Haddon,1.0,0.4505,True,False,99.0,99.0,,0.511703514491956,0.5897661365503978,SUB
+2026-12-05,2026-12-12,True,Bantamweight,False,Kyler Phillips,38,-0.0667,Ethyn Ewing,22,0.1588,0.0,Ethyn Ewing,1.0,0.4239,False,False,99.0,99.0,,0.4816879301636818,0.4464179567223794,U-DEC
+2026-12-05,2026-12-12,True,Heavyweight,False,Alex Pereira,4,1.2008,Sergei Pavlovich,2,0.7644,1.0,Alex Pereira,0.0,0.6442,True,True,4.0,3.0,0.0,0.523792194497603,0.5547223768892715,KO/TKO
+2026-12-05,2026-12-12,True,Women's Strawweight,False,Angela Hill,26,-0.1938,Shanelle Dyer,12,0.1214,1.0,Angela Hill,0.0,0.3945,True,False,14.0,99.0,,0.4649844739607234,0.4622097528347405,U-DEC

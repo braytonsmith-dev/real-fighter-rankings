@@ -1,26 +1,32 @@
 {
   "version": "v1.1",
-  "as_of": "2026-12-05",
-  "previous_snapshot": "2026-11-21",
+  "as_of": "2026-12-12",
+  "previous_snapshot": "2026-12-05",
   "turnover": {
     "top15_slots": 165,
-    "new_holders": 6,
-    "share": 0.036
+    "new_holders": 10,
+    "share": 0.061
   },
   "moves_without_bout": {
-    "count": 1,
+    "count": 2,
     "fighters": [
       {
         "division": "Lightweight",
-        "fighter": "Esteban Ribovics",
-        "from": 17,
-        "to": 22
+        "fighter": "Tofiq Musayev",
+        "from": 29,
+        "to": 35
+      },
+      {
+        "division": "Middleweight",
+        "fighter": "Roman Kopylov",
+        "from": 26,
+        "to": 32
       }
     ]
   },
   "h2h_conflicts": {
-    "count": 134,
-    "within_top15": 37,
+    "count": 124,
+    "within_top15": 35,
     "pairs": [
       {
         "division": "Bantamweight",
@@ -43,7 +49,7 @@
       {
         "division": "Bantamweight",
         "winner": "Deiveson Figueiredo",
-        "winner_rank": 16,
+        "winner_rank": 19,
         "loser": "Montel Jackson",
         "loser_rank": 10,
         "won_on": "2025-10-11",
@@ -52,90 +58,81 @@
       {
         "division": "Bantamweight",
         "winner": "Raoni Barcelos",
-        "winner_rank": 18,
+        "winner_rank": 21,
         "loser": "Montel Jackson",
         "loser_rank": 10,
         "won_on": "2026-04-25",
-        "left_as_is_because": "gap 8 exceeds the rule's allowance"
+        "left_as_is_because": "gap 11 exceeds the rule's allowance"
       },
       {
         "division": "Bantamweight",
         "winner": "Raoni Barcelos",
-        "winner_rank": 18,
+        "winner_rank": 21,
         "loser": "Payton Talbott",
-        "loser_rank": 11,
+        "loser_rank": 12,
         "won_on": "2025-01-18",
-        "left_as_is_because": "gap 7 exceeds the rule's allowance"
+        "left_as_is_because": "gap 9 exceeds the rule's allowance"
       },
       {
         "division": "Bantamweight",
         "winner": "Deiveson Figueiredo",
-        "winner_rank": 16,
+        "winner_rank": 19,
         "loser": "Marlon Vera",
-        "loser_rank": 14,
+        "loser_rank": 15,
         "won_on": "2024-08-03",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Bantamweight",
         "winner": "Aiemann Zahabi",
-        "winner_rank": 15,
+        "winner_rank": 16,
         "loser": "Marlon Vera",
-        "loser_rank": 14,
+        "loser_rank": 15,
         "won_on": "2025-10-18",
         "left_as_is_because": "gap 1 exceeds the rule's allowance"
       },
       {
         "division": "Bantamweight",
         "winner": "Timmy Cuamba",
-        "winner_rank": 61,
+        "winner_rank": 59,
         "loser": "ChangHo Lee",
-        "loser_rank": 41,
+        "loser_rank": 38,
         "won_on": "2025-11-01",
-        "left_as_is_because": "gap 20 exceeds the rule's allowance"
+        "left_as_is_because": "gap 21 exceeds the rule's allowance"
       },
       {
         "division": "Bantamweight",
         "winner": "Muin Gafurov",
-        "winner_rank": 67,
+        "winner_rank": 65,
         "loser": "Rinya Nakamura",
-        "loser_rank": 45,
+        "loser_rank": 42,
         "won_on": "2025-01-18",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Bantamweight",
-        "winner": "John Yannis",
-        "winner_rank": 64,
-        "loser": "Jamie Siraj",
-        "loser_rank": 58,
-        "won_on": "2026-04-18",
-        "left_as_is_because": "winner's last five is negative"
-      },
-      {
-        "division": "Bantamweight",
         "winner": "Quang Le",
-        "winner_rank": 75,
+        "winner_rank": 72,
         "loser": "Gaston Bolanos",
-        "loser_rank": 66,
+        "loser_rank": 63,
         "won_on": "2025-05-03",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Bantamweight",
         "winner": "Alatengheili",
-        "winner_rank": 72,
+        "winner_rank": 70,
         "loser": "John Castaneda",
-        "loser_rank": 70,
+        "loser_rank": 67,
         "won_on": "2026-09-26",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Bantamweight",
         "winner": "Xiao Long",
-        "winner_rank": 79,
+        "winner_rank": 74,
         "loser": "Quang Le",
-        "loser_rank": 75,
+        "loser_rank": 72,
         "won_on": "2024-11-23",
         "left_as_is_because": "winner's last five is negative"
       },
@@ -150,19 +147,10 @@
       },
       {
         "division": "Featherweight",
-        "winner": "William Gomis",
-        "winner_rank": 42,
-        "loser": "Joanderson Brito",
-        "loser_rank": 15,
-        "won_on": "2024-09-28",
-        "left_as_is_because": "gap 27 exceeds the rule's allowance"
-      },
-      {
-        "division": "Featherweight",
         "winner": "Nate Landwehr",
-        "winner_rank": 89,
+        "winner_rank": 87,
         "loser": "Jamall Emmers",
-        "loser_rank": 20,
+        "loser_rank": 21,
         "won_on": "2024-03-30",
         "left_as_is_because": "winner's last five is negative"
       },
@@ -171,9 +159,9 @@
         "winner": "Jordan Leavitt",
         "winner_rank": 41,
         "loser": "Yadier del Valle",
-        "loser_rank": 23,
+        "loser_rank": 24,
         "won_on": "2026-02-21",
-        "left_as_is_because": "gap 18 exceeds the rule's allowance"
+        "left_as_is_because": "gap 17 exceeds the rule's allowance"
       },
       {
         "division": "Featherweight",
@@ -187,7 +175,7 @@
       {
         "division": "Featherweight",
         "winner": "Dan Ige",
-        "winner_rank": 79,
+        "winner_rank": 78,
         "loser": "Sean Woodson",
         "loser_rank": 31,
         "won_on": "2025-04-12",
@@ -198,23 +186,23 @@
         "winner": "Ollie Schmid",
         "winner_rank": 56,
         "loser": "Keiichiro Nakamura",
-        "loser_rank": 34,
+        "loser_rank": 35,
         "won_on": "2026-11-07",
-        "left_as_is_because": "gap 22 exceeds the rule's allowance"
+        "left_as_is_because": "gap 21 exceeds the rule's allowance"
       },
       {
         "division": "Featherweight",
         "winner": "Kai Kamaka III",
-        "winner_rank": 77,
+        "winner_rank": 76,
         "loser": "Dakota Hope",
-        "loser_rank": 38,
+        "loser_rank": 39,
         "won_on": "2026-04-04",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Featherweight",
         "winner": "Christian Rodriguez",
-        "winner_rank": 65,
+        "winner_rank": 66,
         "loser": "Austin Bashi",
         "loser_rank": 40,
         "won_on": "2025-01-11",
@@ -222,75 +210,93 @@
       },
       {
         "division": "Featherweight",
-        "winner": "Hyder Amil",
-        "winner_rank": 81,
-        "loser": "William Gomis",
-        "loser_rank": 42,
-        "won_on": "2025-03-01",
-        "left_as_is_because": "winner's last five is negative"
-      },
-      {
-        "division": "Featherweight",
         "winner": "Kaan Ofli",
-        "winner_rank": 55,
+        "winner_rank": 54,
         "loser": "Javier Reyes",
         "loser_rank": 46,
         "won_on": "2026-06-27",
-        "left_as_is_because": "gap 9 exceeds the rule's allowance"
+        "left_as_is_because": "gap 8 exceeds the rule's allowance"
       },
       {
         "division": "Featherweight",
         "winner": "Muhammad Naimov",
-        "winner_rank": 80,
+        "winner_rank": 79,
         "loser": "Bogdan Grad",
-        "loser_rank": 53,
+        "loser_rank": 52,
         "won_on": "2025-06-21",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Featherweight",
-        "winner": "Christian Rodriguez",
-        "winner_rank": 65,
-        "loser": "Isaac Dulgarian",
-        "loser_rank": 54,
-        "won_on": "2024-03-16",
-        "left_as_is_because": "winner's last five is negative"
-      },
-      {
-        "division": "Featherweight",
         "winner": "Muhammad Naimov",
-        "winner_rank": 80,
+        "winner_rank": 79,
         "loser": "Kaan Ofli",
-        "loser_rank": 55,
+        "loser_rank": 54,
         "won_on": "2025-02-01",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Featherweight",
+        "winner": "Christian Rodriguez",
+        "winner_rank": 66,
+        "loser": "Isaac Dulgarian",
+        "loser_rank": 55,
+        "won_on": "2024-03-16",
+        "left_as_is_because": "winner's last five is negative"
+      },
+      {
+        "division": "Featherweight",
         "winner": "Michael Aswell Jr.",
-        "winner_rank": 78,
+        "winner_rank": 77,
         "loser": "JooSang Yoo",
-        "loser_rank": 64,
+        "loser_rank": 65,
         "won_on": "2026-09-19",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Featherweight",
         "winner": "Andre Fili",
-        "winner_rank": 75,
+        "winner_rank": 74,
         "loser": "Christian Rodriguez",
-        "loser_rank": 65,
+        "loser_rank": 66,
         "won_on": "2025-08-09",
         "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Featherweight",
         "winner": "Dan Ige",
-        "winner_rank": 79,
+        "winner_rank": 78,
         "loser": "Andre Fili",
-        "loser_rank": 75,
+        "loser_rank": 74,
         "won_on": "2024-02-10",
         "left_as_is_because": "winner's last five is negative"
+      },
+      {
+        "division": "Flyweight",
+        "winner": "Brandon Royval",
+        "winner_rank": 7,
+        "loser": "Brandon Moreno",
+        "loser_rank": 3,
+        "won_on": "2024-02-24",
+        "left_as_is_because": "gap 4 exceeds the rule's allowance"
+      },
+      {
+        "division": "Flyweight",
+        "winner": "Tatsuro Taira",
+        "winner_rank": 5,
+        "loser": "Brandon Moreno",
+        "loser_rank": 3,
+        "won_on": "2025-12-06",
+        "left_as_is_because": "gap 2 exceeds the rule's allowance"
+      },
+      {
+        "division": "Flyweight",
+        "winner": "Lone'er Kavanagh",
+        "winner_rank": 23,
+        "loser": "Brandon Moreno",
+        "loser_rank": 3,
+        "won_on": "2026-02-28",
+        "left_as_is_because": "gap 20 exceeds the rule's allowance"
       },
       {
         "division": "Flyweight",
@@ -303,24 +309,6 @@
       },
       {
         "division": "Flyweight",
-        "winner": "Brandon Royval",
-        "winner_rank": 7,
-        "loser": "Brandon Moreno",
-        "loser_rank": 6,
-        "won_on": "2024-02-24",
-        "left_as_is_because": "gap 1 exceeds the rule's allowance"
-      },
-      {
-        "division": "Flyweight",
-        "winner": "Lone'er Kavanagh",
-        "winner_rank": 23,
-        "loser": "Brandon Moreno",
-        "loser_rank": 6,
-        "won_on": "2026-02-28",
-        "left_as_is_because": "gap 17 exceeds the rule's allowance"
-      },
-      {
-        "division": "Flyweight",
         "winner": "Lone'er Kavanagh",
         "winner_rank": 23,
         "loser": "Ramazan Temirov",
@@ -330,17 +318,8 @@
       },
       {
         "division": "Flyweight",
-        "winner": "Steve Erceg",
-        "winner_rank": 26,
-        "loser": "Tim Elliott",
-        "loser_rank": 14,
-        "won_on": "2026-05-02",
-        "left_as_is_because": "winner's last five is negative"
-      },
-      {
-        "division": "Flyweight",
         "winner": "Kevin Borjas",
-        "winner_rank": 47,
+        "winner_rank": 45,
         "loser": "Andre Lima",
         "loser_rank": 15,
         "won_on": "2026-06-20",
@@ -348,26 +327,44 @@
       },
       {
         "division": "Flyweight",
+        "winner": "Steve Erceg",
+        "winner_rank": 26,
+        "loser": "Tim Elliott",
+        "loser_rank": 16,
+        "won_on": "2026-05-02",
+        "left_as_is_because": "winner's last five is negative"
+      },
+      {
+        "division": "Flyweight",
         "winner": "Lone'er Kavanagh",
         "winner_rank": 23,
         "loser": "Jose Ochoa",
-        "loser_rank": 17,
+        "loser_rank": 18,
         "won_on": "2024-11-23",
-        "left_as_is_because": "gap 6 exceeds the rule's allowance"
+        "left_as_is_because": "gap 5 exceeds the rule's allowance"
       },
       {
         "division": "Flyweight",
         "winner": "Charles Johnson",
-        "winner_rank": 21,
+        "winner_rank": 31,
         "loser": "Sumudaerji",
-        "loser_rank": 18,
+        "loser_rank": 19,
         "won_on": "2024-10-19",
-        "left_as_is_because": "gap 3 exceeds the rule's allowance"
+        "left_as_is_because": "winner's last five is negative"
+      },
+      {
+        "division": "Flyweight",
+        "winner": "Charles Johnson",
+        "winner_rank": 31,
+        "loser": "Lone'er Kavanagh",
+        "loser_rank": 23,
+        "won_on": "2025-08-23",
+        "left_as_is_because": "winner's last five is negative"
       },
       {
         "division": "Flyweight",
         "winner": "Luis Gurule",
-        "winner_rank": 45,
+        "winner_rank": 43,
         "loser": "Bilal Hasan",
         "loser_rank": 24,
         "won_on": "2026-11-14",
@@ -376,10 +373,19 @@
       {
         "division": "Flyweight",
         "winner": "Cody Durden",
-        "winner_rank": 46,
+        "winner_rank": 44,
         "loser": "Jafel Filho",
         "loser_rank": 27,
         "won_on": "2026-04-25",
+        "left_as_is_because": "winner's last five is negative"
+      },
+      {
+        "division": "Flyweight",
+        "winner": "Bruno Silva",
+        "winner_rank": 42,
+        "loser": "HyunSung Park",
+        "loser_rank": 30,
+        "won_on": "2025-10-18",
         "left_as_is_because": "winner's last five is negative"
       }
     ]
@@ -389,42 +395,49 @@
     "fighters": []
   },
   "overrides_recent": {
-    "count": 2,
+    "count": 9,
     "entries": [
+      "roster_exclusions.yaml: Macy Chiasson since 2026-12-09",
       "short_notice.yaml: Chris Gutierrez since 2026-12-12",
-      "short_notice.yaml: Cody Haddon since 2026-12-12"
+      "short_notice.yaml: Cody Haddon since 2026-12-12",
+      "short_notice.yaml: Roman Kopylov since 2026-12-05",
+      "short_notice.yaml: Chris Ewert since 2026-12-12",
+      "short_notice.yaml: King Green since 2026-12-12",
+      "short_notice.yaml: Jared Gordon since 2026-12-12",
+      "short_notice.yaml: Malcolm Wellmaker since 2026-12-12",
+      "short_notice.yaml: John Yannis since 2026-12-12"
     ]
   },
   "external_agreement": [
     {
       "board": "UFC media",
-      "shared": 121,
-      "mean_abs_gap": 1.83,
-      "top10_overlap": 0.782
+      "shared": 124,
+      "mean_abs_gap": 1.74,
+      "top10_overlap": 0.8
     },
     {
       "board": "Meta",
       "shared": 131,
-      "mean_abs_gap": 2.02,
-      "top10_overlap": 0.782
+      "mean_abs_gap": 1.98,
+      "top10_overlap": 0.773
     },
     {
       "board": "Sherdog",
-      "shared": 75,
+      "shared": 73,
       "mean_abs_gap": 1.93,
-      "top10_overlap": 0.826
+      "top10_overlap": 0.802
     },
     {
       "board": "Fight Matrix",
-      "shared": 101,
-      "mean_abs_gap": 2.04,
-      "top10_overlap": 0.716
+      "shared": 99,
+      "mean_abs_gap": 2.11,
+      "top10_overlap": 0.706
     },
     {
       "board": "ESPN (Jun)",
-      "shared": 78,
-      "mean_abs_gap": 2.05,
-      "top10_overlap": 0.75
+      "shared": 77,
+      "mean_abs_gap": 2.12,
+      "top10_overlap": 0.729
     }
   ]
 }

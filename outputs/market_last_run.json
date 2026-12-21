@@ -1,21 +1,20 @@
 {
-  "fetched_at_utc": "2026-12-12T06:26:48Z",
-  "bouts_from_api": 51,
-  "bouts_with_consensus": 23,
-  "matched_to_pending_picks": 11,
-  "credits_remaining": "488",
-  "credits_used_this_month": "12",
+  "fetched_at_utc": "2026-12-21T21:25:04Z",
+  "bouts_from_api": 36,
+  "bouts_with_consensus": 15,
+  "matched_to_pending_picks": 0,
+  "credits_remaining": "485",
+  "credits_used_this_month": "15",
   "window_days": 2,
   "horizon_days": 14,
-  "unmatched_pending_picks": [
-    "Damian Pinas vs Baisangur Susurkaev (2026-12-12)",
-    "Alex Pereira vs Sergei Pavlovich (2026-12-12)",
-    "Damian Pinas vs Chris Ewert (2026-12-12)"
-  ],
+  "unmatched_pending_picks": [],
   "unmatched_market_bouts": [
-    "Juliet Ukah vs Benita van Rooij (2026-12-12, 2 books)",
-    "Dwight Joseph vs Raphael Uchegbu (2026-12-12, 3 books)",
-    "Damian Pinas vs Christopher Ewert (2026-12-13, 26 books)",
-    "Sergey Pavlovich vs Alex Pereira (2026-12-13, 26 books)"
+    "Justin Gaethje vs Ilia Topuria (2026-12-31, 2 books)",
+    "Conor McGregor vs Jorge Masvidal (2026-12-31, 2 books)",
+    "Natalia Silva vs Alexa Grasso (2027-01-01, 2 books)",
+    "Khamzat Chimaev vs Paulo Henrique Costa (2027-01-01, 2 books)",
+    "Sean Strickland vs Khamzat Chimaev (2027-01-01, 2 books)",
+    "Max Holloway vs Paddy Pimblett (2027-01-01, 2 books)",
+    "Valentina Shevchenko vs Natalia Silva (2027-01-01, 2 books)"
   ]
 }

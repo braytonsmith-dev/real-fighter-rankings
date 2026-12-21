@@ -1,0 +1,664 @@
+division,fighter,position,rank,score
+Bantamweight,Petr Yan,0,0,1.1568997487643913
+Bantamweight,Sean O'Malley,1,1,0.934794058872817
+Bantamweight,Song Yadong,2,2,1.0751908146895295
+Bantamweight,Umar Nurmagomedov,3,3,0.7565610176778901
+Bantamweight,Merab Dvalishvili,4,4,1.3639055397011846
+Bantamweight,Mario Bautista,5,5,0.6632799897188242
+Bantamweight,Cory Sandhagen,6,6,0.7562630568047232
+Bantamweight,Marcus McGhee,7,7,0.46526231003816787
+Bantamweight,Raul Rosas Jr.,8,8,0.4460314104931815
+Bantamweight,David Martinez,9,9,0.4113099957214127
+Bantamweight,Montel Jackson,10,10,0.3922478344097049
+Bantamweight,Cody Haddon,11,11,0.3506273259785875
+Bantamweight,Payton Talbott,12,12,0.34681736117212814
+Bantamweight,Elijah Smith,13,13,0.293493541315124
+Bantamweight,Vinicius Oliveira,14,14,0.28604361343001244
+Bantamweight,Marlon Vera,15,15,0.24073956957123294
+Bantamweight,Aiemann Zahabi,16,16,0.23948421244905205
+Bantamweight,Brady Hiestand,17,17,0.22327674669944272
+Bantamweight,Ethyn Ewing,18,18,0.22217458967252643
+Bantamweight,Deiveson Figueiredo,19,19,0.21675237694688132
+Bantamweight,Juan Diaz,20,20,0.17276666286017456
+Bantamweight,Raoni Barcelos,21,21,0.17061319302403824
+Bantamweight,Bryce Mitchell,22,22,0.15242823000321157
+Bantamweight,Abdul Hussein,23,23,0.08419212093239786
+Bantamweight,Jakub Wiklacz,24,24,0.07421020647726453
+Bantamweight,Pavel Andrusca,25,25,0.06532786515368075
+Bantamweight,Hector Santiago,26,26,0.05964214711729621
+Bantamweight,Rob Font,27,27,0.03421026754717682
+Bantamweight,Francesco Nuzzi,28,28,0.030027990657760104
+Bantamweight,Charles Jourdain,29,29,-0.018699078458207452
+Bantamweight,Borislav Nikolic,30,30,-0.021408138544804917
+Bantamweight,Ilimbek Akylbek,31,31,-0.036337751864653864
+Bantamweight,Adrian Yanez,32,32,-0.060392020406594804
+Bantamweight,Jean Matsumoto,33,33,-0.07539880963788159
+Bantamweight,Santiago Luna,34,34,-0.07651499885713672
+Bantamweight,SuYoung You,35,35,-0.09365644771342882
+Bantamweight,Kai Asakura,36,36,-0.15295911074800175
+Bantamweight,Benardo Sopaj,37,37,-0.15499321219351297
+Bantamweight,ChangHo Lee,38,38,-0.16628516033772217
+Bantamweight,Davey Grant,39,39,-0.17325210579920147
+Bantamweight,Otari Tanzilovi,40,40,-0.17641733074235233
+Bantamweight,Steven Koslow,41,41,-0.17855958941556105
+Bantamweight,Rinya Nakamura,42,42,-0.18098291798016497
+Bantamweight,Aleksandre Topuria,43,43,-0.18745898938629252
+Bantamweight,Cody Garbrandt,44,44,-0.18794631274692025
+Bantamweight,Da'Mon Blackshear,45,45,-0.19678554480711064
+Bantamweight,Chris Gutierrez,46,46,-0.20625185613106028
+Bantamweight,Hecher Sosa,47,47,-0.21107338933731037
+Bantamweight,Colby Thicknesse,48,48,-0.2514824029713705
+Bantamweight,John Garza,49,49,-0.2525413854231151
+Bantamweight,Asaf Chopurov,50,50,-0.25341709964721537
+Bantamweight,Lawrence Lui,51,51,-0.3531130387357434
+Bantamweight,Sulangrangbo,52,52,-0.2575242270643968
+Bantamweight,Said Nurmagomedov,53,53,-0.2587827083358732
+Bantamweight,Adrian Luna Martinetti,54,54,-0.26897783255045205
+Bantamweight,Mark Vologdin,55,55,-0.28222011882857545
+Bantamweight,Jamie Siraj,56,56,-0.3394726557444549
+Bantamweight,Cody Chovancek,57,57,-0.3697429333061536
+Bantamweight,Cristian Quinonez,58,58,-0.3708429850741671
+Bantamweight,Timmy Cuamba,59,59,-0.4254159594941773
+Bantamweight,Louis Jourdain,60,60,-0.37939751948346556
+Bantamweight,Ricky Simon,61,61,-0.4037920636336112
+Bantamweight,Mahammadali Osmanli,62,62,-0.43248052963819805
+Bantamweight,Gaston Bolanos,63,63,-0.4968884382058611
+Bantamweight,Kyler Phillips,64,64,-0.5245025297710955
+Bantamweight,Muin Gafurov,65,65,-0.5257668740983722
+Bantamweight,Miles Johns,66,66,-0.5740410251636416
+Bantamweight,John Castaneda,67,67,-0.5796361142981961
+Bantamweight,Josias Musasa,68,68,-0.6048942341625627
+Bantamweight,Angel Pacheco,69,69,-0.6163097556552865
+Bantamweight,Alatengheili,70,70,-0.6163526703507114
+Bantamweight,Ramon Taveras,71,71,-0.6199695169501254
+Bantamweight,Quang Le,72,72,-0.7110708462063493
+Bantamweight,Toshiomi Kazama,73,73,-0.7222415949630305
+Bantamweight,Xiao Long,74,74,-0.8751459148643386
+Bantamweight,Saimon Oliveira,75,75,-0.9976913902090974
+Bantamweight,Chad Anheliger,76,76,-1.0295274816387998
+Bantamweight,Malcolm Wellmaker,77,77,-1.0898888958732031
+Bantamweight,Ricky Turcios,78,78,-1.1250277357069245
+Featherweight,Alexander Volkanovski,0,0,1.715110967696166
+Featherweight,Kevin Vallejos,1,1,0.7430557256933715
+Featherweight,Aljamain Sterling,2,2,1.4127745333789934
+Featherweight,Diego Lopes,3,3,1.0766755563846238
+Featherweight,Movsar Evloev,4,4,0.8143047164853464
+Featherweight,Jean Silva,5,5,0.753618311171586
+Featherweight,Yair Rodriguez,6,6,0.7333792534649225
+Featherweight,Steve Garcia,7,7,0.6797203894290641
+Featherweight,Lerone Murphy,8,8,0.6310109780441411
+Featherweight,Arnold Allen,9,9,0.6303496104254965
+Featherweight,Youssef Zalal,10,10,0.5578020247142635
+Featherweight,Mairon Santos,11,11,0.41115172289770785
+Featherweight,Pat Sabatini,12,12,0.36124877091425156
+Featherweight,Luke Riley,13,13,0.3536398929594488
+Featherweight,Melquizael Costa,14,14,0.31804697683885713
+Featherweight,Tommy McMillen,15,15,0.28954498873888224
+Featherweight,Joanderson Brito,16,16,0.24565558716812957
+Featherweight,Marcio Barbosa,17,17,0.22842265807225606
+Featherweight,Chepe Mariscal,18,18,0.16708106952549098
+Featherweight,Felipe Lima,19,19,0.15079829860460045
+Featherweight,Nathaniel Wood,20,20,0.14923339853053055
+Featherweight,Jamall Emmers,21,21,0.14151407087240225
+Featherweight,Sean King III,22,22,0.11212990898158645
+Featherweight,Rodrigo Vera,23,23,0.11212990898158645
+Featherweight,Yadier del Valle,24,24,0.10850557994320217
+Featherweight,Murtazali Magomedov,25,25,0.09723102236619914
+Featherweight,David Onama,26,26,0.09331494631614959
+Featherweight,Aaron Pico,27,27,0.08337329293179069
+Featherweight,Dooho Choi,28,28,-0.02878542500935999
+Featherweight,Daniel Santos,29,29,0.05579733900037692
+Featherweight,Shane Collins,30,30,0.05520515275149462
+Featherweight,Sean Woodson,31,31,0.046134300009460005
+Featherweight,Ezra Elliott,32,32,0.042030342664509654
+Featherweight,Marwan Rahiki,33,33,0.003550185702851011
+Featherweight,Jose Delgado,34,34,-0.0003861532346717822
+Featherweight,Keiichiro Nakamura,35,35,-0.08798128602931425
+Featherweight,Danny Silva,36,36,-0.09864728378148269
+Featherweight,Jose Delano,37,37,-0.1
+Featherweight,Patricio Freire,38,38,-0.10445263840528346
+Featherweight,Dakota Hope,39,39,-0.1478243299404835
+Featherweight,Austin Bashi,40,40,-0.15757453311154968
+Featherweight,Jordan Leavitt,41,41,-0.16482751071717267
+Featherweight,Josh Emmett,42,42,-0.1659716723015898
+Featherweight,Patricio Pitbull,43,43,-0.17594688731529912
+Featherweight,Isaac Thomson,44,44,-0.18999949623421397
+Featherweight,Kurtis Campbell,45,45,-0.1903552703191225
+Featherweight,Javier Reyes,46,46,-0.19564597656255434
+Featherweight,Lerryan Douglas,47,47,-0.19734250450365737
+Featherweight,Alberto Montes,48,48,-0.22223263631371235
+Featherweight,Anthony Romero,49,49,-0.2235687621836495
+Featherweight,Francis Marshall,50,50,-0.2322370867973003
+Featherweight,Carlos Calderon,51,51,-0.2633798651328781
+Featherweight,Bogdan Grad,52,52,-0.268618248932732
+Featherweight,Damien Anderson,53,53,-0.269295290865158
+Featherweight,Kaan Ofli,54,54,-0.2812779169430327
+Featherweight,Isaac Dulgarian,55,55,-0.2833577662036194
+Featherweight,Ollie Schmid,56,56,-0.28872080258897
+Featherweight,Losene Keita,57,57,-0.31904790134844874
+Featherweight,Ryan Kuse,58,58,-0.3221879426379025
+Featherweight,Steven Nguyen,59,59,-0.3226069224328105
+Featherweight,Gabriel Santos,60,60,-0.33657686996257513
+Featherweight,Zhu Kangjie,61,61,-0.3393948571822348
+Featherweight,Sebastian Szalay,62,62,-0.3393948571822348
+Featherweight,Jessie Rosas,63,63,-0.3393948571822348
+Featherweight,John Yannis,64,64,-0.35851826217783334
+Featherweight,JooSang Yoo,65,65,-0.38717793912135806
+Featherweight,Christian Rodriguez,66,66,-0.4053575309416557
+Featherweight,Robert Ruchala,67,67,-0.4725100215080857
+Featherweight,Yizha,68,68,-0.49809013257585555
+Featherweight,Calvin Kattar,69,69,-0.5277705576582101
+Featherweight,Morgan Charriere,70,70,-0.5290932962052174
+Featherweight,Gianni Vazquez,71,71,-0.5529274124851777
+Featherweight,Manolo Zecchini,72,72,-0.5637980261942114
+Featherweight,Jack Jenkins,73,73,-0.5675862463488055
+Featherweight,Andre Fili,74,74,-0.5798365070506747
+Featherweight,Harry Hardwick,75,75,-0.6055813555535983
+Featherweight,Kai Kamaka III,76,76,-0.6064174948272103
+Featherweight,Michael Aswell Jr.,77,77,-0.6185379530211229
+Featherweight,Dan Ige,78,78,-0.6230145360439644
+Featherweight,Muhammad Naimov,79,79,-0.6350882605271765
+Featherweight,Hyder Amil,80,80,-0.641168073233057
+Featherweight,Melsik Baghdasaryan,81,81,-0.7243694235747193
+Featherweight,Billy Quarantillo,82,82,-0.7817201662465065
+Featherweight,Westin Wilson,83,83,-0.7832302677223203
+Featherweight,JeongYeong Lee,84,84,-0.8783893661258382
+Featherweight,Mohammad Yahya,85,85,-0.9386390965174058
+Featherweight,Ricardo Ramos,86,86,-0.9490523468522669
+Featherweight,Nate Landwehr,87,87,-1.0202215341335625
+Featherweight,Dennis Buzukja,88,88,-1.1136685740599024
+Flyweight,Joshua Van,0,0,0.8648187528199336
+Flyweight,Manel Kape,1,1,0.8652160776589066
+Flyweight,Kyoji Horiguchi,2,2,0.6252994649392691
+Flyweight,Brandon Moreno,3,3,0.619388352488315
+Flyweight,Alexandre Pantoja,4,4,0.899597872179452
+Flyweight,Tatsuro Taira,5,5,0.7633873577853846
+Flyweight,Asu Almabayev,6,6,0.49841369725028684
+Flyweight,Brandon Royval,7,7,0.4064828195375405
+Flyweight,Amir Albazi,8,8,0.3208881910367125
+Flyweight,Kai Kara-France,9,9,0.18914539850411258
+Flyweight,Imanol Rodriguez,10,10,0.1630160029337796
+Flyweight,Ramazan Temirov,11,11,0.0908340254926608
+Flyweight,Tagir Ulanbekov,12,12,0.04606924984252392
+Flyweight,Roque Conceicao,13,13,0.01658847784239423
+Flyweight,Fabia Sintes,14,14,-0.007827878181833052
+Flyweight,Andre Lima,15,15,-0.015267520524392925
+Flyweight,Tim Elliott,16,16,-0.028545629540480788
+Flyweight,Rei Tsuruya,17,17,-0.03771624864774562
+Flyweight,Jose Ochoa,18,18,-0.04059031950543293
+Flyweight,Sumudaerji,19,19,-0.05006852651756273
+Flyweight,Alex Perez,20,20,-0.0950880703952088
+Flyweight,Alden Coria,21,21,-0.09741928988317129
+Flyweight,Nyamjargal Tumendemberel,22,22,-0.10610311027351517
+Flyweight,Lone'er Kavanagh,23,23,-0.11019458914522674
+Flyweight,Bilal Hasan,24,24,-0.12209370229474345
+Flyweight,Alessandro Costa,25,25,-0.12380952380952383
+Flyweight,Steve Erceg,26,26,-0.12908962719799674
+Flyweight,Jafel Filho,27,27,-0.13961924454453958
+Flyweight,Joseph Morales,28,28,-0.14884249721279189
+Flyweight,Edgar Chairez,29,29,-0.17170644164964582
+Flyweight,HyunSung Park,30,30,-0.19695423017593097
+Flyweight,Charles Johnson,31,31,-0.23493194905323977
+Flyweight,Mitch Raposo,32,32,-0.31849393470058396
+Flyweight,Marcos Degli,33,33,-0.2554929015392891
+Flyweight,Lucas Rocha,34,34,-0.26317368765031485
+Flyweight,Michael Aljarouj,35,35,-0.2702493204345445
+Flyweight,Alibi Idiris,36,36,-0.2852205833446898
+Flyweight,Rafael Estevam,37,37,-0.3063923528892146
+Flyweight,Namsrai Batbayar,38,38,-0.34307101595205924
+Flyweight,Nilson Rojas,39,39,-0.5868070511796294
+Flyweight,Clayton Carpenter,40,40,-0.6462956394324059
+Flyweight,Azat Maksum,41,41,-0.6566495131929033
+Flyweight,Bruno Silva,42,42,-0.725604869672701
+Flyweight,Luis Gurule,43,43,-0.8972257520456621
+Flyweight,Cody Durden,44,44,-0.9249294508246183
+Flyweight,Kevin Borjas,45,45,-0.9898906043529847
+Flyweight,Ode Osbourne,46,46,-1.080545560357632
+Heavyweight,Ciryl Gane,0,0,1.07987822031662
+Heavyweight,Tom Aspinall,0,0,0.8429790799560513
+Heavyweight,Alex Pereira,1,1,1.3067210182823987
+Heavyweight,Alexander Volkov,2,2,1.1431634221124096
+Heavyweight,Sergei Pavlovich,3,3,0.6739647482785569
+Heavyweight,Josh Hokit,4,4,0.5072257797076072
+Heavyweight,Curtis Blaydes,5,5,0.7469916488707905
+Heavyweight,Johnny Walker,6,6,0.6201069867283595
+Heavyweight,Waldo Cortes Acosta,7,7,0.41710377020514505
+Heavyweight,Derrick Lewis,8,8,0.39241799237871555
+Heavyweight,Valter Walker,9,9,0.35532457516871546
+Heavyweight,Mario Pinto,10,10,0.33007933180462296
+Heavyweight,Rizvan Kuniev,11,11,0.3286763837061496
+Heavyweight,Brando Pericic,12,12,0.3216623508947579
+Heavyweight,Anthony Wint,13,13,0.19386734980435394
+Heavyweight,Vitor Petrino,14,14,0.17953484829831365
+Heavyweight,Gokhan Saricam,15,15,0.11811275451322567
+Heavyweight,Joel Faglier,16,16,0.1087131848967838
+Heavyweight,Jovan Leka,17,17,0.08333943957499423
+Heavyweight,Jose Montanha,18,18,0.07582652684768375
+Heavyweight,Tallison Teixeira,19,19,0.03103925754708703
+Heavyweight,Ante Delija,20,20,-0.027823237506399492
+Heavyweight,Mick Parkin,21,21,-0.0360620031470701
+Heavyweight,Steven Asplund,22,22,-0.06690449494164576
+Heavyweight,Tyrell Fortune,23,23,-0.07283726562370264
+Heavyweight,Serghei Spivac,24,24,-0.11844567987772736
+Heavyweight,Allen Frye Jr.,25,25,-0.16850348054333655
+Heavyweight,RJ Harris,26,26,-0.17347784688784712
+Heavyweight,Ryan Spann,27,27,-0.1772162584086954
+Heavyweight,Gable Steveson,28,28,-0.19809724360497183
+Heavyweight,Tanner Boser,29,29,-0.24952630145453136
+Heavyweight,Marcin Tybura,30,30,-0.24998793520037596
+Heavyweight,Marek Bujlo,31,31,-0.25325524812583367
+Heavyweight,Denzel Freeman,32,32,-0.25770854849029223
+Heavyweight,Hamdy Abdelwahab,33,33,-0.27102721154368414
+Heavyweight,Lucas Armand,34,34,-0.2992379201548796
+Heavyweight,Alexander Poppeck,35,35,-0.3155787365344678
+Heavyweight,Terrance Chatman,36,36,-0.3155787365344678
+Heavyweight,Javad Mahjoub,37,37,-0.3155787365344678
+Heavyweight,Thomas Petersen,38,38,-0.3816765347884379
+Heavyweight,Gabriel Lorenco,39,39,-0.3247182721496277
+Heavyweight,Max Gimenis,40,40,-0.3437717868920117
+Heavyweight,Guilherme Pat,41,41,-0.3486034245066262
+Heavyweight,Robelis Despaigne,42,42,-0.35804813287787485
+Heavyweight,Shamil Gaziev,43,43,-0.3903614457831326
+Heavyweight,Marcus Buchecha,44,44,-0.41795193139871234
+Heavyweight,Kennedy Nzechukwu,45,45,-0.42937966574016656
+Heavyweight,Sean Sharaf,46,46,-0.46171384451342873
+Heavyweight,Alvin Hines,47,47,-0.48805582840861844
+Heavyweight,Jhonata Diniz,48,48,-0.5508520587089565
+Heavyweight,Elisha Ellison,49,49,-0.5712873696553937
+Heavyweight,Louie Sutherland,50,50,-0.6452056634458587
+Heavyweight,Chris Barnett,51,51,-0.698036607172702
+Heavyweight,Tai Tuivasa,52,52,-0.8121894228917912
+Heavyweight,Lukasz Brzeski,53,53,-1.2314651204405114
+Light Heavyweight,Carlos Ulberg,0,0,0.8048364345428145
+Light Heavyweight,Magomed Ankalaev,1,1,0.9931887162945146
+Light Heavyweight,Paulo Costa,2,2,0.6912901587247459
+Light Heavyweight,Navajo Stirling,3,3,0.6661297378662822
+Light Heavyweight,Jiri Prochazka,4,4,0.6515678509557311
+Light Heavyweight,Dominick Reyes,5,5,0.6221394100455386
+Light Heavyweight,Volkan Oezdemir,6,6,0.4480290889687867
+Light Heavyweight,Bogdan Guskov,7,7,0.41539505403838894
+Light Heavyweight,Reinier de Ridder,8,8,0.36509597430105867
+Light Heavyweight,Abdul Rakhman Yakhyaev,9,9,0.35549552101359244
+Light Heavyweight,Khalil Rountree Jr.,10,10,0.28692914896475447
+Light Heavyweight,Azamat Murzakanov,11,11,0.2592851547976821
+Light Heavyweight,Jan Blachowicz,12,12,0.16322978657405518
+Light Heavyweight,Muhammad Saidov,13,13,0.09337190139736888
+Light Heavyweight,Lucas Fernando,14,14,0.07742048421962487
+Light Heavyweight,Aleksandar Rakic,15,15,0.06849653839653691
+Light Heavyweight,Alonzo Menifield,16,16,0.06374124507159397
+Light Heavyweight,Jamahal Hill,17,17,0.05542257898847763
+Light Heavyweight,Iwo Baraniewski,18,18,0.02780186389365638
+Light Heavyweight,Liu Ce,19,19,0.014719425931226778
+Light Heavyweight,Luis Hernandez,20,20,0.0036829407739721876
+Light Heavyweight,Uran Satybaldiev,21,21,-0.04754477553784518
+Light Heavyweight,Magomed Tuchalov,22,22,-0.08445874036251724
+Light Heavyweight,Modestas Bukauskas,23,23,-0.08717948717948719
+Light Heavyweight,Christian Edwards,24,24,-0.09387856320123338
+Light Heavyweight,Dustin Jacoby,25,25,-0.15696089502417176
+Light Heavyweight,Jimmy Crute,26,26,-0.18919928366839275
+Light Heavyweight,Zhang Mingyang,27,27,-0.2164271602616164
+Light Heavyweight,Billy Elekana,28,28,-0.26706895119268276
+Light Heavyweight,Diyar Nurgozhay,29,29,-0.2933120122780388
+Light Heavyweight,Chris Ewert,30,30,-0.29835818766751276
+Light Heavyweight,Ivan Gnizditskiy,31,31,-0.37461577944341695
+Light Heavyweight,Rodolfo Bellato,32,32,-0.3901015530543467
+Light Heavyweight,Luke Fernandez,33,33,-0.38015459500300497
+Light Heavyweight,Alik Lorenz,34,34,-0.3886473036649698
+Light Heavyweight,Felipe Franco,35,35,-0.3982549914556619
+Light Heavyweight,Rafael Cerqueira,36,36,-0.40299872786011315
+Light Heavyweight,Nikita Krylov,37,37,-0.46033180789340666
+Light Heavyweight,Oumar Sy,38,38,-0.5158574884940647
+Light Heavyweight,Julius Walker,39,39,-0.5829217425049631
+Light Heavyweight,Kevin Christian,40,40,-0.5963386041281082
+Light Heavyweight,Rafael Tobias,41,41,-0.6315181574447761
+Light Heavyweight,Ion Cutelaba,42,42,-0.6330946788568108
+Light Heavyweight,Levi Rodrigues Jr.,43,43,-0.6532099961943141
+Light Heavyweight,Ibo Aslan,44,44,-0.7341519404159604
+Light Heavyweight,Junior Tafa,45,45,-0.8167356665960022
+Light Heavyweight,Marcin Prachnio,46,46,-0.9059508184437853
+Light Heavyweight,Rafael Cerquiera,47,47,-0.9838417408822728
+Light Heavyweight,Brendson Ribeiro,48,48,-1.0946895424899792
+Lightweight,Justin Gaethje,0,0,1.1370800150593432
+Lightweight,Ilia Topuria,1,1,1.1891947503887192
+Lightweight,Arman Tsarukyan,2,2,1.0690854763539923
+Lightweight,Paddy Pimblett,3,3,0.7739552790406075
+Lightweight,Charles Oliveira,4,4,1.37326096584781
+Lightweight,Max Holloway,5,5,1.4770025327168765
+Lightweight,Benoit Saint Denis,6,6,0.6604059823083517
+Lightweight,Quillan Salkilld,7,7,0.6141960543544707
+Lightweight,Grant Dawson,8,8,0.49627765723594264
+Lightweight,Mateusz Gamrot,9,9,0.3277774817961663
+Lightweight,Chris Padilla,10,10,0.31874167531278486
+Lightweight,Tom Nolan,11,11,0.26632634852174897
+Lightweight,Renato Moicano,12,12,0.2832105639972741
+Lightweight,Tommy Gantt,13,13,0.22014240795266557
+Lightweight,Mauricio Ruffy,14,14,0.2063567609157673
+Lightweight,Rafael Fiziev,15,15,0.2135201848505231
+Lightweight,MarQuel Mederos,16,16,0.20366653393235654
+Lightweight,Salahdine Parnasse,17,17,0.11622611498591037
+Lightweight,Dan Hooker,18,18,0.1667931375632743
+Lightweight,Alexander Hernandez,19,19,0.1118430752770325
+Lightweight,Chris Duncan,20,20,0.10552006474266301
+Lightweight,Esteban Ribovics,21,21,0.10361352042127836
+Lightweight,John Mitchell,22,22,0.08740322410170974
+Lightweight,Jalin Turner,23,23,0.07746204656228095
+Lightweight,Manoel Sousa,24,24,0.06741573033707865
+Lightweight,Axel Sola,25,25,0.05325269469959373
+Lightweight,Cristian Perez,26,26,0.04965483614965979
+Lightweight,Magomed Zaynukov,27,27,0.0431372940331486
+Lightweight,Ignacio Bahamondes,28,28,0.030449155876965728
+Lightweight,King Green,29,29,0.021717036325907324
+Lightweight,Nurullo Aliev,30,30,0.0034004994653684395
+Lightweight,Manuel Torres,31,31,-0.007739254367000459
+Lightweight,Beneil Dariush,32,32,-0.025750165099825195
+Lightweight,Evan Elder,33,33,-0.0364331349618785
+Lightweight,Diego Ferreira,34,34,-0.040338233756733566
+Lightweight,Tofiq Musayev,35,35,-0.059955884526245055
+Lightweight,Stan Dorsainvil,36,36,-0.06722585617177468
+Lightweight,Rafael Dos Anjos,37,37,-0.07304396896829501
+Lightweight,Lance Gibson Jr.,38,38,-0.09278880038188202
+Lightweight,Chase Hooper,39,39,-0.0974427129902866
+Lightweight,Rafa Garcia,40,40,-0.09817300904052913
+Lightweight,Kody Steele,41,41,-0.16009724813991208
+Lightweight,Dom Mar Fan,42,42,-0.14580556801452613
+Lightweight,Nazim Sadykhov,43,43,-0.15498045314861458
+Lightweight,Ludovit Klein,44,44,-0.15914040105262509
+Lightweight,Kaue Fernandes,45,45,-0.161840543160076
+Lightweight,Terrance McKinney,46,46,-0.1955031264006748
+Lightweight,Jim Miller,47,47,-0.16922863514303566
+Lightweight,Joaquim Silva,48,48,-0.1804267273271155
+Lightweight,Mason Jones,49,49,-0.18955939764846158
+Lightweight,Mandel Nallo,50,50,-0.1959947967222901
+Lightweight,Fares Ziam,51,51,-0.2008892884226079
+Lightweight,Michael Johnson,52,52,-0.20180669311645708
+Lightweight,Charlie Campbell,53,53,-0.21115406587352387
+Lightweight,Noah Gugnon,54,54,-0.2135856948409123
+Lightweight,Mike Davis,55,55,-0.23237611216186443
+Lightweight,Nasrat Haqparast,56,56,-0.24346885668305385
+Lightweight,Richie Miranda,57,57,-0.26338499299392815
+Lightweight,Drakkar Klose,58,58,-0.27459543480027016
+Lightweight,Abdul-Kareem Al-Selwady,59,59,-0.27666849591475273
+Lightweight,Rongzhu,60,60,-0.2797091100955025
+Lightweight,Shoaib Yousaf,61,61,-0.3050188636549667
+Lightweight,Jai Herbert,62,62,-0.3243422759825319
+Lightweight,Lucas Brennan,63,63,-0.32508946014820517
+Lightweight,Akbar Abdullaev,64,64,-0.3314137778887684
+Lightweight,Sangwook Kim,65,65,-0.33438836007079265
+Lightweight,Samuel Sanches,66,66,-0.3414602777771767
+Lightweight,Damian Rzepecki,67,67,-0.3534026101709459
+Lightweight,Gauge Young,68,68,-0.3611712631876647
+Lightweight,Michael Chandler,69,69,-0.3690430075646587
+Lightweight,Artur Minev,70,70,-0.37119720407249546
+Lightweight,Milos Janicic,71,71,-0.37119720407249546
+Lightweight,Matheus Camilo,72,72,-0.4018670533181966
+Lightweight,Drew Dober,73,73,-0.40274175877363905
+Lightweight,Elves Brener,74,74,-0.4418151476003779
+Lightweight,Jared Gordon,75,75,-0.4641883590409588
+Lightweight,Claudio Puelles,76,76,-0.5056726709729119
+Lightweight,Josiah Harrell,77,77,-0.6214407819143863
+Lightweight,Daniel Zellhuber,78,78,-0.6227820561067713
+Lightweight,Rolando Bedoya,79,79,-0.6449326550189762
+Lightweight,Nikolas Motta,80,80,-0.6477644883623568
+Lightweight,Darrius Flowers,81,81,-0.660752303513883
+Lightweight,Matt Frevola,82,82,-0.7323201684251094
+Lightweight,Jeremy Stephens,83,83,-0.7563465389214828
+Lightweight,Kyle Nelson,84,84,-0.8416711025424841
+Lightweight,Mitch Ramirez,85,85,-0.8660839697158023
+Lightweight,Mateusz Rebecki,86,86,-0.8767356065586682
+Lightweight,Trevor Peek,87,87,-1.0157750934957732
+Lightweight,Viacheslav Borshchev,88,88,-1.070232728384222
+Lightweight,Bolaji Oki,89,89,-1.1692879592118397
+Lightweight,Kyle Prepolec,90,90,-1.3022014981092342
+Middleweight,Sean Strickland,0,0,1.0936409846804849
+Middleweight,Khamzat Chimaev,1,1,1.0177732332439342
+Middleweight,Dricus Du Plessis,2,2,1.2822330772512807
+Middleweight,Nassourdine Imavov,3,3,0.911961328416182
+Middleweight,Brendan Allen,4,4,0.8655909402923704
+Middleweight,Gregory Rodrigues,5,5,0.6327047098379566
+Middleweight,Caio Borralho,6,6,0.63144023980291
+Middleweight,Robert Whittaker,7,7,0.6164802294524447
+Middleweight,Joe Pyfer,8,8,0.5318988735822828
+Middleweight,Christian Leroy Duncan,9,9,0.5271109225928395
+Middleweight,Anthony Hernandez,10,10,0.4792148875831854
+Middleweight,Ikram Aliskerov,11,11,0.4410854038097537
+Middleweight,Damian Pinas,12,12,0.34740115759596957
+Middleweight,Michael Page,13,13,0.3296368535328957
+Middleweight,Baisangur Susurkaev,14,14,0.2717383474401823
+Middleweight,Edmen Shahbazyan,15,15,0.2565659037689947
+Middleweight,Yousri Belgaroui,16,16,0.24277823567916157
+Middleweight,Abus Magomedov,17,17,0.21771972105690338
+Middleweight,Ryan Gandra,18,18,0.20657794845399818
+Middleweight,Bo Nickal,19,19,0.20025410030710325
+Middleweight,Shara Magomedov,20,20,0.14652437323186238
+Middleweight,Roman Dolidze,21,21,0.13595316911610245
+Middleweight,Ateba Gautier,22,22,0.08869583828367289
+Middleweight,Nick Galanti,23,23,0.08204331435395
+Middleweight,Cezary Oleksiejczuk,24,24,0.06915401848949766
+Middleweight,Israel Adesanya,25,25,0.05478202688945977
+Middleweight,Anvarbek Daniyalbekov,26,26,0.05445414662806729
+Middleweight,Matthieu Duclos,27,27,0.046394988933890435
+Middleweight,Cam Rowston,28,28,0.04332339814741837
+Middleweight,Joe Kropschot,29,29,0.042983757546512846
+Middleweight,Abubakar Vagaev,30,30,-0.00484851270520513
+Middleweight,Ismail Naurdiev,31,31,-0.005871083700364765
+Middleweight,Roman Kopylov,32,32,-0.0072945556361604935
+Middleweight,Matthieu Letho-Duclos,33,33,-0.027966790448951298
+Middleweight,Jacob Malkoun,34,34,-0.029888909561938015
+Middleweight,Nursulton Ruziboev,35,35,-0.06543430073956033
+Middleweight,JunYong Park,36,36,-0.08623925433599114
+Middleweight,Cesar Almeida,37,37,-0.28826437264459237
+Middleweight,Donte Johnson,38,38,-0.12252108807437248
+Middleweight,Kelvin Gastelum,39,39,-0.12573509811227443
+Middleweight,Luis Felipe Dias,40,40,-0.19142537747172356
+Middleweight,Tresean Gore,41,41,-0.24777242343896658
+Middleweight,Vicente Luque,42,42,-0.19506709022120333
+Middleweight,Modestino Rodrigues,43,43,-0.24497093552541233
+Middleweight,Mantas Kondratavicius,44,44,-0.28942207769636463
+Middleweight,Torrez Finney,45,45,-0.324857855211073
+Middleweight,Vlasto Cepo,46,46,-0.32781046014135373
+Middleweight,YiSak Lee,47,47,-0.3461727028084499
+Middleweight,Zach Reese,48,48,-0.35697190508471444
+Middleweight,Mansur Abdul-Malik,49,49,-0.35897625023625473
+Middleweight,Ben Johnston,50,50,-0.3626472932809687
+Middleweight,Jared Cannonier,51,51,-0.3648825281029444
+Middleweight,Jack Hermansson,52,52,-0.3701390812826416
+Middleweight,Tre'ston Vines,53,53,-0.3758552024370233
+Middleweight,Jackson McVey,54,54,-0.3821160305241547
+Middleweight,Michal Oleksiejczuk,55,55,-0.3822422706833575
+Middleweight,Rodolfo Vieira,56,56,-0.41872156470017946
+Middleweight,Wes Schultz,57,57,-0.46546017498912934
+Middleweight,Azamat Bekoev,58,58,-0.48242217569011836
+Middleweight,Ryan Loder,59,59,-0.46946069822137304
+Middleweight,Marvin Vettori,60,60,-0.5530229407882785
+Middleweight,Marco Tulio,61,61,-0.5650030502091375
+Middleweight,Andre Petroski,62,62,-0.5811623937311449
+Middleweight,Brunno Ferreira,63,63,-0.5838793638791234
+Middleweight,Julien Leblanc,64,64,-0.6041389773940022
+Middleweight,Kyle Daukaus,65,65,-0.6177292450517549
+Middleweight,Andre Muniz,66,66,-0.6341024122366002
+Middleweight,Cody Brundage,67,67,-0.6444634942527393
+Middleweight,Robert Valentin,68,68,-0.65801072602417
+Middleweight,Dustin Stoltzfus,69,69,-0.6855915751894389
+Middleweight,Marc-Andre Barriault,70,70,-0.7094844649491236
+Middleweight,Djorden Santos,71,71,-0.7247724398360684
+Middleweight,Ozzy Diaz,72,72,-0.7951071370301457
+Middleweight,Brad Tavares,73,73,-0.829152799435179
+Middleweight,Eric McConico,74,74,-0.8741312047944549
+Middleweight,Nick Klein,75,75,-0.8811779936490101
+Middleweight,Dusko Todorovic,76,76,-1.0051264623558276
+Middleweight,Andrey Pulyaev,77,77,-1.0531269755850197
+Middleweight,Robert Bryczek,78,78,-1.0861559662706697
+Middleweight,Sedriques Dumas,79,79,-1.3826341667101163
+Welterweight,Islam Makhachev,0,0,1.4700036406367745
+Welterweight,Carlos Prates,1,1,0.7394057486114277
+Welterweight,Michael Morales,2,2,0.5943602202611054
+Welterweight,Sean Brady,3,3,0.7287465426767419
+Welterweight,Ian Machado Garry,4,4,0.8204354208573345
+Welterweight,Kamaru Usman,5,5,0.6800019016003513
+Welterweight,Jack Della Maddalena,6,6,0.5040902118714912
+Welterweight,Gabriel Bonfim,7,7,0.49755510648888374
+Welterweight,Leon Edwards,8,8,0.4911464348787179
+Welterweight,Belal Muhammad,9,9,0.4647773097463422
+Welterweight,Mike Malott,10,10,0.4219140985655951
+Welterweight,Jacobe Smith,11,11,0.39701575792584143
+Welterweight,Daniil Donchenko,12,12,0.30580106635668775
+Welterweight,Yaroslav Amosov,13,13,0.24891788422902117
+Welterweight,Joaquin Buckley,14,14,0.1812650060794948
+Welterweight,Uros Medic,15,15,0.17259793229298084
+Welterweight,Conor McGregor,16,16,0.15416192991972705
+Welterweight,Tahir Abdullayev,17,17,0.10910979625234693
+Welterweight,Sam Patterson,18,18,0.108888198652903
+Welterweight,Jean-Paul Lebosnoyani,19,19,0.08502758866978272
+Welterweight,Ty Miller,20,20,0.0750833795088495
+Welterweight,Jonathan Micallef,21,21,0.06485304008152491
+Welterweight,Neil Magny,22,22,0.05772255095984624
+Welterweight,Daniel Rodriguez,23,23,0.042396639866577435
+Welterweight,Levan Chokheli,24,24,0.039458471001257635
+Welterweight,Jeremiah Wells,25,25,0.02606304928591588
+Welterweight,Seokhyeon Ko,26,26,0.010610558294300299
+Welterweight,Kevin Holland,27,27,-0.0066633547760036604
+Welterweight,Jose Souza,28,28,-0.017599372334776354
+Welterweight,Michael Oliveira,29,29,-0.019588310321700754
+Welterweight,Myktybek Orolbai,30,30,-0.022248502403719034
+Welterweight,Joel Alvarez,31,31,-0.02576561717884171
+Welterweight,Roberto Soldic,32,32,-0.026332317052548522
+Welterweight,Jake Matthews,33,33,-0.10084063196181882
+Welterweight,Victor Valenzuela,34,34,-0.10225441037778729
+Welterweight,Cam Nelson,35,35,-0.12719657799909936
+Welterweight,Punahele Soriano,36,36,-0.14265124714442903
+Welterweight,Taiyilake Nueraji,37,37,-0.14677950221299113
+Welterweight,Islam Dulatov,38,38,-0.23432951100117297
+Welterweight,Muslim Salikhov,39,39,-0.25711953830887985
+Welterweight,Chidi Njokuani,40,40,-0.25827316378271936
+Welterweight,Jonny Parsons,41,41,-0.2771230732386364
+Welterweight,Nicolas Dalby,42,42,-0.29136064592127764
+Welterweight,Rodrigo Sezinando,43,43,-0.2959063121487393
+Welterweight,Geoff Neal,44,44,-0.3295825016918448
+Welterweight,Farman Hasanov,45,45,-0.3376268638674732
+Welterweight,Bruce Whitehead,46,46,-0.3470813222497977
+Welterweight,Chris Curtis,47,47,-0.3628229569825654
+Welterweight,Ramiz Brahimaj,48,48,-0.4164069959467736
+Welterweight,Austin Vanderford,49,49,-0.36856619736573293
+Welterweight,Carlos Leal,50,50,-0.39060854869196504
+Welterweight,Charles Radtke,51,51,-0.4190541688967181
+Welterweight,Jefferson Nascimento,52,52,-0.4356628863361973
+Welterweight,Saygid Izagakhmaev,53,53,-0.44062538453962485
+Welterweight,Khaos Williams,54,54,-0.4820953553156872
+Welterweight,Eric Nolan,55,55,-0.4996992581737555
+Welterweight,Danny Barlow,56,56,-0.5036494862556543
+Welterweight,Ding Meng,57,57,-0.50594628751397
+Welterweight,Elizeu Zaleski dos Santos,58,58,-0.6254581259452181
+Welterweight,Randy Brown,59,59,-0.630728804834131
+Welterweight,Santiago Ponzinibbio,60,60,-0.6346345302621563
+Welterweight,Leon Shahbazyan,61,61,-0.6808530995891391
+Welterweight,Theodor Berggren,62,62,-0.6886284500621047
+Welterweight,Daniel Frunza,63,63,-0.7196709899202778
+Welterweight,Billy Ray Goff,64,64,-0.7202428797102085
+Welterweight,Gilbert Urbina,65,65,-0.7686711051779543
+Welterweight,Oban Elliott,66,66,-0.7944752741231951
+Welterweight,Nikolay Veretennikov,67,67,-0.8854086714244708
+Welterweight,Francisco Prado,68,68,-0.9572475080594527
+Welterweight,Kiefer Crosbie,69,69,-1.0012600101754605
+Welterweight,Niko Price,70,70,-1.0285082469533986
+Welterweight,Mickey Gall,71,71,-1.0324797055210728
+Women's Bantamweight,Kayla Harrison,0,0,0.6599057539820334
+Women's Bantamweight,Bia Mesquita,1,1,0.28531507295637076
+Women's Bantamweight,Ailin Perez,2,2,0.27972305940839864
+Women's Bantamweight,Joselyne Edwards,3,3,0.22401390648118463
+Women's Bantamweight,Amanda Nunes,4,4,0.9568054460851165
+Women's Bantamweight,Michelle Montague,5,5,0.18326273812887067
+Women's Bantamweight,Luana Santos,6,6,0.12215835001866199
+Women's Bantamweight,Yana Santos,7,7,0.1780383862164681
+Women's Bantamweight,Nina Milosevic,8,8,-0.01290740491380477
+Women's Bantamweight,Jacqueline Cavalcanti,9,9,-0.03884237112718336
+Women's Bantamweight,Alice Pereira,10,10,-0.124
+Women's Bantamweight,Karol Rosa,11,11,-0.20890202731046392
+Women's Bantamweight,Chelsea Chandler,12,12,-0.3966895588157695
+Women's Bantamweight,Nora Cornolle,13,13,-0.4050869840706584
+Women's Bantamweight,Melissa Croden,14,14,-0.44599023985861896
+Women's Bantamweight,Klaudia Sygula,15,15,-0.5100706020952444
+Women's Bantamweight,Irina Alekseeva,16,16,-0.8591847892700133
+Women's Bantamweight,Melissa Mullins,17,17,-0.8741730543384849
+Women's Bantamweight,Daria Zhelezniakova,18,18,-0.8928274166699066
+Women's Bantamweight,Tainara Lisboa,19,19,-1.0066849270436293
+Women's Bantamweight,Priscila Cachoeira,20,20,-1.347442876633545
+Women's Flyweight,Natalia Silva,0,0,0.6399092182101993
+Women's Flyweight,Valentina Shevchenko,0,0,1.0133366116201292
+Women's Flyweight,Alexa Grasso,1,1,0.5098500560946648
+Women's Flyweight,Manon Fiorot,2,2,0.6516610011392168
+Women's Flyweight,Rose Namajunas,3,3,0.6055078092556488
+Women's Flyweight,Jasmine Jasudavicius,4,4,0.38864539258093955
+Women's Flyweight,Erin Blanchfield,5,5,0.5943279309300432
+Women's Flyweight,Maycee Barber,6,6,0.41029093049717336
+Women's Flyweight,Katlyn Cerminara,7,7,0.26602539156792104
+Women's Flyweight,Wang Cong,8,8,0.19066578403828988
+Women's Flyweight,Miranda Maverick,9,9,0.16346162305687992
+Women's Flyweight,Casey O'Neill,10,10,0.12545673071805755
+Women's Flyweight,Carli Judice,11,11,-0.0023615212404409225
+Women's Flyweight,Karine Silva,12,12,-0.06800004026866181
+Women's Flyweight,Regina Tarin,13,13,-0.07424677273301265
+Women's Flyweight,Lucia Szabova,14,14,-0.07433608589130983
+Women's Flyweight,Tracy Cortez,15,15,-0.11652143492647744
+Women's Flyweight,Dione Barbosa,16,16,-0.21334833446299734
+Women's Flyweight,Viviane Araujo,17,17,-0.25217726616814995
+Women's Flyweight,JJ Aldrich,18,18,-0.38434213463043904
+Women's Flyweight,Jamey-Lyn Horth,19,19,-0.2617283950617284
+Women's Flyweight,Lauren Murphy,20,20,-0.29897231555469617
+Women's Flyweight,Melissa Gatto,21,21,-0.37511525456121086
+Women's Flyweight,Mackenzie Stiller,22,22,-0.38720164727310047
+Women's Flyweight,Veronica Hardy,23,23,-0.4145593644388804
+Women's Flyweight,Jeisla Chaves,24,24,-0.44266257841483203
+Women's Flyweight,Anna Melisano,25,25,-0.4486904959079715
+Women's Flyweight,Ernesta Kareckaite,26,26,-0.47393075184590483
+Women's Flyweight,Gabriella Fernandes,27,27,-0.5203931981619768
+Women's Flyweight,Tereza Bleda,28,28,-0.5553232142298463
+Women's Flyweight,Yuneisy Duben,29,29,-0.5739349358184997
+Women's Flyweight,Eduarda Moura,30,30,-0.6853172013329312
+Women's Flyweight,Juliana Miller,31,31,-0.6894660406950825
+Women's Flyweight,Brogan Walker,32,32,-0.8910577728993185
+Women's Flyweight,Julija Stoliarenko,33,33,-1.0176265787535859
+Women's Strawweight,Mackenzie Dern,0,0,0.8033785674867335
+Women's Strawweight,Zhang Weili,1,1,1.0178717290683064
+Women's Strawweight,Tatiana Suarez,2,2,1.0024026793355119
+Women's Strawweight,Iasmin Lucindo,3,3,0.4892059422588656
+Women's Strawweight,Gillian Robertson,4,4,0.5918037864462683
+Women's Strawweight,Denise Gomes,5,5,0.4660592624505779
+Women's Strawweight,Loopy Godinez,6,6,0.44942632023288703
+Women's Strawweight,Alexia Thainara,7,7,0.40099632058422785
+Women's Strawweight,Fatima Kline,8,8,0.33997694968569947
+Women's Strawweight,Jessica Andrade,9,9,0.17007355715089406
+Women's Strawweight,Jaqueline Amorim,10,10,0.15004681390797112
+Women's Strawweight,Yan Xiaonan,11,11,0.12295698392812254
+Women's Strawweight,Stephanie Luciano,12,12,0.09503412185302748
+Women's Strawweight,Tabatha Ricci,13,13,0.08099762272147099
+Women's Strawweight,Tina Black,14,14,0.05474452554744525
+Women's Strawweight,Delphine Benouaich,15,15,0.05474452554744525
+Women's Strawweight,Piera Rodriguez,16,16,0.039869825127257286
+Women's Strawweight,Angela Hill,17,17,0.008348113568984877
+Women's Strawweight,Shanelle Dyer,18,18,-0.007421817908114331
+Women's Strawweight,Tecia Pennington,19,19,-0.03986182396853816
+Women's Strawweight,Amanda Lemos,20,20,-0.04256952587656837
+Women's Strawweight,Carol Foro,21,21,-0.044050033537192966
+Women's Strawweight,Alice Ardelean,22,22,-0.17944860695339726
+Women's Strawweight,Mizuki,23,23,-0.17974218639655695
+Women's Strawweight,Talita Alencar,24,24,-0.3147867911438272
+Women's Strawweight,Julia Polastri,25,25,-0.18883869072193335
+Women's Strawweight,Yazmin Jauregui,26,26,-0.25618965945105565
+Women's Strawweight,Gigi Canuto,27,27,-0.31019151617925556
+Women's Strawweight,Shi Ming,28,28,-0.3206397848998641
+Women's Strawweight,Ketlen Souza,29,29,-0.36244530664806035
+Women's Strawweight,Sam Hughes,30,30,-0.3660295060293688
+Women's Strawweight,Marina Spasic,31,31,-0.38035120885250917
+Women's Strawweight,Loma Lookboonmee,32,32,-0.40605864432163674
+Women's Strawweight,Melissa Amaya,33,33,-0.40898607526389374
+Women's Strawweight,Sofia Montenegro,34,34,-0.40898607526389374
+Women's Strawweight,Amanda Ribas,35,35,-0.5614433463762789
+Women's Strawweight,Nicolle Caliari,36,36,-0.6037238836452566
+Women's Strawweight,Xiong Jingnan,37,37,-0.6255088022568834
+Women's Strawweight,Melissa Martinez,38,38,-0.6486122452765732
+Women's Strawweight,Karolina Kowalkiewicz,39,39,-0.8092814582226291
+Women's Strawweight,Shauna Bannon,40,40,-0.814207765593683
+Women's Strawweight,Elise Reed,41,41,-1.0217598598115427
+Women's Strawweight,Polyana Viana,42,42,-1.0222983295511594
+Women's Strawweight,Montserrat Conejo Ruiz,43,43,-1.249572344633398
+Women's Strawweight,Vanessa Demopoulos,44,44,-1.341965586598473
