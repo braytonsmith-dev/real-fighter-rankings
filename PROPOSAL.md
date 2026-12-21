@@ -1,148 +1,156 @@
-# Weekly review proposal, 2026-12-14
+# Weekly review proposal, 2026-12-21
 
 Prepared by the scheduled weekly review for Brayton's approval. Nothing here is merged. Weights, rules, thresholds and `config/weights.yaml` are unchanged (frozen v1.0). Merging this branch approves every change below. To reject one, revert that line before merging.
 
-This branch supersedes `weekly-review/2026-12-07`, which was never merged. It carries that branch's input edits unchanged (section 1A) plus this week's (section 1B), so merging this branch alone is enough; the 2026-12-07 branch can then be deleted.
+## 0. Read first: the weekly rebuild has been failing since Dec 15
 
-Events covered: UFC Fight Night, Dec 5, Riyadh (Adesanya vs. Kopylov), which reached main through the Dec 12 rebuild, and UFC 335, Dec 12, Las Vegas (Oliveira vs. Lopes), which is not on main yet. The upstream Greco1899 scraper already holds UFC 335 (checked 14:00 UTC today), so the next `weekly-boards` run will ingest it. No UFC event is scheduled until Jan 16, 2027 (Dallas).
+The `weekly-boards` workflow failed on Dec 15 (run 49518480168) and Dec 18 (run 50355503188) at the step "Run the fast test suite before the rebuild". The cause is the stale test flagged last week (section 2, item 7 of the 2026-12-14 proposal): `tests/test_disambiguation.py` line 217 expects the flyweight Bruno Silva to have exactly 12 bouts, and his Dec 5 bout made it 13. Today's Monday run has not started yet and will fail the same way unless this branch is merged first.
 
-Build. `PYTHONPATH=src python3 -m mmalab.run_all --quick` ran clean on this branch (data through Dec 5). `mmalab.checks --ref origin/main` passes. `pytest tests`: 244 passed, 1 failed, 1 xfailed. The failure is not caused by this branch: `test_disambiguation.py` expects the flyweight Bruno Silva to have 12 bouts, and his Dec 5 loss to Jafel Filho makes it 13. It fails the same way on main (section 2, item 7).
+Consequences while it stays broken:
 
-As last week, this branch carries only the edited input files and this proposal, not regenerated outputs. The rebuild rewrites `outputs/history/board_2026-12-05.csv` and `outputs/history_v1.1/board_2026-12-05.csv`, which are the pre-event snapshots for UFC 335 and must not change after that event (PREREGISTRATION section 3). Merging is safe now: the next workflow run will have data through Dec 12, so it writes `board_2026-12-12.csv` and leaves the Dec 5 snapshots alone. I also ran a preview build with the UFC 335 data in a scratch copy, with the committed Dec 5 snapshots restored first. Section 3B shows what to expect from it.
+1. UFC 335 (Dec 12) is not on the published boards. Main still shows data through Dec 5.
+2. The UFC 335 picks are not graded on main (`outputs/picks_summary.json` there still reads 91 graded).
+3. The UFC Dallas card (Jan 16, 2027) enters the 21-day lock window on Dec 26, so the first run that can lock its picks is Monday Dec 28. The pre-event snapshot for Jan 16 also depends on a successful run before that date.
+
+Item 1 below fixes the test. After merging, either run the workflow by hand (Actions, weekly-boards, Run workflow) or let the Friday Dec 25 run pick it up. Merge before Dec 28 to keep the Jan 16 picks on schedule.
+
+Events covered: none new since the last review. UFC 335 (Dec 12, Las Vegas) is still the latest event; the upstream Greco1899 scraper holds it (checked 13:50 UTC today) and martj42's rankings history holds the Dec 15 media release. No UFC event is scheduled until UFC Dallas, Jan 16, 2027.
+
+Build. I ran `PYTHONPATH=src python3 -m mmalab.run_all --quick` twice with the refreshed upstream data (through Dec 12): once on this branch and once on an unmodified copy of main. Both ran clean (`unmatched event dates: 0`). On this branch `mmalab.checks --ref origin/main` passes and `pytest -m "not slow"` gives 249 passed, 1 xfailed, both on the committed Dec 5 data (what the workflow tests first) and on the refreshed Dec 12 data (what the next run will test). As in earlier weeks, this branch carries only the edited inputs, the test fix and this proposal; the bot regenerates outputs and writes the new `board_2026-12-12.csv` snapshot, and the committed Dec 5 snapshots are untouched.
 
 ## 1. Proposed changes
 
-### 1A. Carried from the unmerged 2026-12-07 review (unchanged)
+### 1A. Test fix (unblocks the workflow)
 
-Full reasons and sources are in each entry's comment and in that branch's PROPOSAL.md.
-
-| # | File | Entry | Source (first listed) |
+| # | File | Change | Why |
 |---|---|---|---|
-| 1 | `config/roster_exclusions.yaml` | Virna Jandiroba, released, since 2026-11-18 | https://cagesidepress.com/2026/11/18/third-ranked-ufc-strawweight-virna-jandiroba-announces-her-release/ |
-| 2 | same | Norma Dumont, release granted, since 2026-11-10 | https://cagesidepress.com/2026/11/10/norma-dumont-granted-release-from-ufc/ |
-| 3 | same | Wellington Turman, released, since 2026-11-18 | https://agentmma.com/news/93035-ryan-hall-and-wellington-turman-released-from-ufc-roster |
-| 4 to 6 | same | Giga Chikadze, William Gomis, Douglas Silva de Andrade, released, since 2026-11-21 | https://cagesidepress.com/2026/11/22/chikadze-gomis-among-latest-fighters-gone-from-ufc/ |
-| 7 | same | Rinat Fakhretdinov, not re-signed, since 2025-12-23 | https://www.lowkickmma.com/ufc-decides-not-to-re-sign-rinat-fakhretdinov/ |
-| 8 | same | Martin Buday, not re-signed, since 2025-07-31 | https://www.si.com/fannation/mma/news/ufc-shockingly-re-sign-ranked-heavyweight-martin-buday |
-| 9, 10 | same | Montse Rendon and Luan Lacerda, released, since 2026-03-27 | https://www.sportbible.com/mma/ufc/ufc-roster-cuts-dana-white-mma-477417-20260327 |
-| 11 | same | Rhys McKee, removed, since 2026-01-06 | https://www.si.com/fannation/mma/news/ufc-cut-rhys-mckee-22-fight-mma-veteran-debuted-khamzat-chimaev |
-| 12 | `config/short_notice.yaml` | Roman Kopylov, 2026-12-05 (about 3 days' notice; won the main event) | https://cagesidepress.com/2026/12/03/ufc-saudi-arab-new-headliner-roman-kopylov-israel-adesanya/ |
-| 13 | same | Chris Ewert, 2026-12-12 (about 12 days' notice). The bout took place: Pinas won by TKO in round 1, at light heavyweight. | https://heavy.com/sports/ufc/damian-pinas-new-opponent-ufc-335/ |
-| 14 | `data/external/ufc_meta.csv` | Meta release of 2026-11-21 (176 rows) | https://www.ufc.com/rankings |
+| 1 | `tests/test_disambiguation.py` | The two exact bout counts for the Bruno Silvas (`== 11`, `== 12`) become lower bounds (`>= 11`, `>= 12`); the division checks are unchanged. | An active fighter's bout count grows each event, so an exact count fails the rebuild every time he fights. The division sets are what show the two careers are kept apart. This is a test change only: no method, weight or output changes. |
 
-The Gutierrez and Haddon short-notice entries already on main (Nov 30 review) are now confirmed: the bout took place, and Haddon won by rear-naked choke in round 2.
+### 1B. Roster exclusions (`config/roster_exclusions.yaml`)
 
-### 1B. New this week
+One new departure this week, and 22 older ones that earlier reviews missed. I found the older ones by checking the roster.watch removal log and the ufc.com "Not Fighting" list against the exclusions file, then confirming each with a news report. roster.watch alone was not treated as enough: several fighters it lists as removed (Jessie Rosas, Sedriques Dumas, Gianni Vazquez, Darrius Flowers) have fought since, so they are left alone.
 
-| # | File | Change | Why | Source |
+| # | Fighter | Board on main | Since | Why | Source (first listed) |
+|---|---|---|---|---|---|
+| 2 | Macy Chiasson | Women's Bantamweight #18 | 2026-12-09 | Announced her retirement, reported Dec 9, after the UFC 334 loss to Bia Mesquita | https://www.postwrestling.com/2026/12/09/macy-chiasson-announces-retirement-following-ufc-334-loss/ |
+| 3 | Henry Cejudo | Bantamweight #44 | 2025-12-07 | Retired after the UFC 323 loss to Payton Talbott, Dec 6, 2025 (announced as his final fight); later appearances are RAF wrestling, not MMA | https://africa.espn.com/mma/story/_/id/47230304/henry-cejudo-retires-loss-payton-talbott-ufc-323 |
+| 4 | Paul Craig | Light Heavyweight #50 | 2025-09-07 | Retired after the UFC Paris loss, Sept 6, 2025 | https://www.si.com/fannation/mma/news/fan-favorite-four-fighters-removed-ufc-roster |
+| 5, 6 | Austin Hubbard, Maheshate | Lightweight #92, #93 | 2025-09-12 | Removed from the roster that week (UFC Roster Watch) | same |
+| 7 | Mohammed Usman | Heavyweight #46 | 2026-02-12 | Removed after a 30-month anti-doping suspension | https://www.bjpenn.com/mma-news/mohammed-usman/mohammed-usman-brother-kamaru-usman-released/ |
+| 8 | Adam Fugitt | Welterweight #69 | 2026-02-12 | Released after the UFC 324 loss | https://www.mmahive.com/?p=1019511 |
+| 9, 10 | Erik Silva, Kris Moutinho | Featherweight #81, Bantamweight #79 | 2026-03-11 | Released after UFC 326 and UFC Mexico | https://www.sportbible.com/mma/ufc/dana-white-cuts-release-roster-518135-20260312 |
+| 11 | Terrance Saeteurn | Flyweight #40 | 2026-03-26 | Released, same Guilherme Cruz report as Rendon and Lacerda (already excluded) | https://www.essentiallysports.com/ufc-mma-news-dana-white-cuts-three-more-fighters-as-ufc-roster-purge-continues |
+| 12 to 14 | Antonio Trocoli, Luana Carolina, Bruna Brasil | Middleweight #74, Women's Flyweight #24, Women's Strawweight #41 | 2026-03-31 | Released, reported by Guilherme Cruz | https://www.essentiallysports.com/ufc-mma-news-ufc-cuts-three-brazilian-fighters-signs-two-new-prospects-after-seattle-card/ |
+| 15 | Shem Rock | Lightweight #78 | 2026-04-21 | Released after two UFC losses | https://cagesidepress.com/2026/04/21/pedro-munhoz-shem-rock-ufc-release/ |
+| 16 to 18 | Ivan Erslan, Tuco Tokkos, Daniel Barez | Light Heavyweight #41, #37, Flyweight #43 | 2026-05-21 | Removed with Ketlen Vieira (already excluded), reported by Guilherme Cruz | https://heavy.com/sports/ufc/ufc-parts-ways-with-ketlen-vieira/ |
+| 19 | Jesus Aguilar | Flyweight #35 | 2026-05-26 | Removed days after withdrawing from UFC Macau | https://heavy.com/sports/ufc/ufc-removes-more-fighters-from-roster/ |
+| 20 to 22 | Vince Morales, Jamie Mullarkey, Lando Vannata | Bantamweight #84, Lightweight #82, #89 | 2026-05-29 | Removed in the same update as Daniel Marcos (already excluded) | https://www.si.com/fannation/mma/news/ufc-releases-four-veteran-fighters-combined-46-fights-ufc-experience |
+| 23, 24 | Aoriqileng, Bruno Lopes | Bantamweight #77, Light Heavyweight #46 | 2026-09-04, 2026-09-09 | Removed in Sept 2026 (UFC Roster Watch, reported Sept 18; ufc.com lists both as Not Fighting). Dates from roster.watch. | https://www.essentiallysports.com/ufc-mma-news-khabib-nurmagomedov-s-teammate-among-nine-fighters-cut-in-recent-ufc-roster-purge/ |
+
+Luana Carolina (Women's Flyweight #24) is the only one inside a displayed top 30. The backdated entries change only boards built from now on. Committed snapshots are never rewritten, and later roster information does not change earlier eligibility (PREREGISTRATION section 4).
+
+### 1C. Layoff (`config/layoffs.yaml`)
+
+| # | Fighter | Entry | Why | Source |
 |---|---|---|---|---|
-| 15 | `config/roster_exclusions.yaml` | Lucas Almeida, since 2026-02-10 | Removed from the roster in the same Feb 10, 2026 update as Alex Morono and Javid Basharat, who are already excluded. Missed at the time. He is Featherweight #90 on main, so no top-30 effect. | https://wp.mmanews.com/?p=144750 (headline "UFC Roster: Alex Morono, Javid Basharat, Lucas Almeida Removed") ; https://www.sherdog.com/news/news/Recently-Victorious-Fighter-24Time-Octagon-Vet-Removed-from-UFC-Roster-200103 |
-| 16 | `config/layoffs.yaml` | Miranda Maverick, since 2025-06-16, until null | Tore her ACL in the June 14, 2025 loss to Rose Namajunas, disclosed it June 16 and had surgery booked. She has not fought since and is booked against Eduarda Moura at UFC Cleveland, Feb 13, 2027 (609 days, inside the 730-day injury limit). Without the entry she reached 540 days on Dec 6 and drops off the Women's Flyweight board (#11 on main) at the next rebuild. Set `until` to Feb 13, 2027 once she fights. | https://bloodyelbow.com/2025/06/15/miranda-maverick-reveals-significant-leg-injury-suffered-in-ufc-atlanta-loss-to-former-champion-rose-namajunas ; https://www.bjpenn.com/mma-news/miranda-maverick/miranda-maverick-confirms-surgery-is-booked-after-ufc-atlanta-loss ; booking: https://www.rotowire.com/mma/player/miranda-maverick-2040 (citing Heavy, Dec 10, 2026) |
-| 17 | `config/short_notice.yaml` | King Green, 2026-12-12 | Rematch with Jared Gordon at 165 lb, added to UFC 335 and first reported Dec 4: 8 days' notice. Green lost by UD. | https://heavy.com/sports/ufc/ufc-335-gets-short-notice-rematch/ ; https://cagesidepress.com/2026/12/10/jared-gordon-eyes-redemption-against-king-green-in-short-notice-rematch/ |
-| 18 | same | Jared Gordon, 2026-12-12 | Same bout. Gordon won by UD. | same |
-| 19 | same | Malcolm Wellmaker, 2026-12-12 | Late-added bout against John Yannis at 145 lb, offered Wednesday Dec 2 and reported Dec 4 (MMA Junkie): about 10 days' notice. Wellmaker lost by split decision. | https://heavy.com/sports/ufc/malcolm-wellmaker-short-notice-ufc-335/ ; https://www.essentiallysports.com/ufc-mma-news-two-new-fights-added-to-ufc-335-while-prospects-debut-put-on-hold/ |
-| 20 | same | John Yannis, 2026-12-12 | Same bout. Yannis won by split decision. | same |
-| 21 | `data/external/ufc_media.csv` | Appended the UFC media panel release of 2026-12-08 (176 rows, champion = rank 0, no interim champions) | Weekly refresh; it reflects the Dec 5 results (Kopylov #10, Adesanya #13). I checked it row by row against the 2026-12-08 release in `data/raw/ufc_rankings_history.csv`: every row matches except the three known spelling variants (Patricio Pitbull/Freire, Błachowicz, Cortes Acosta). Ties are kept as shown (Pantoja/Kape 1, Evloev/Lopes 1, Peña/Edwards 2, Erceg/Sumudaerji 12, McGhee/Figueiredo 12). | https://www.ufc.com/rankings |
-| 22 | `data/external/ufc_meta.csv` | Appended the Meta release of 2026-12-05 ("Last updated: Saturday, Dec. 05"), 176 rows | 11 rows differ from Nov 21. Nine are middleweight, flyweight, bantamweight and welterweight changes around the Dec 5 card (Kopylov up, Adesanya down, Andrusca and Jafel Filho in, Amosov and Jacobe Smith swapped). The Mizuki/Yan Xiaonan swap at 10 and 11 has no bout behind it. Name spellings already in the file (for example Lone’er Kavanagh) are kept. I could not check the Meta section against a second source, so treat that swap as unverified. Meta is used for comparison only, never as a score input. | https://www.ufc.com/rankings |
+| 25 | Yair Rodriguez | since 2025-10-22, until null | Hand surgery reported Oct 22, 2025 (injury dated to right after the Apr 12, 2025 loss to Pitbull); injured again and withdrew from the Sept 12, 2026 Noche UFC main event; booked against Steve Garcia at featherweight, UFC Dallas, Jan 16, 2027. That is 644 days, inside the 730-day injury limit. Without the entry he aged off the board at 540 days (Oct 4, 2026). Set `until` to 2027-01-16 once he fights. | https://www.si.com/fannation/mma/news/ufc-champion-yair-rodriguez-significant-layoff-hand-surgery ; https://heavy.com/sports/ufc/yair-rodriguez-explains-noche-ufc-withdrawal/ ; https://sports.yahoo.com/mma/articles/yair-rodriguez-details-rough-21-212019205.html ; booking: https://mmasucka.com/news/ufc-dallas-main-event-set-between-yair-rodriguez-steve-garcia/ |
 
-Effect of items 21 and 22 on scores: none. `official_ranks` reads `ufc_media.csv` only for dates after the last release in `ufc_rankings_history.csv`, which already holds Dec 8.
+He enters at Featherweight #5 (section 2, item 1). I checked every other fighter booked from Jan 16 to Feb 13 against the 540-day limit. Only Yair was off the board for inactivity.
+
+### 1D. Official and Meta rankings
+
+| # | File | Change | Check |
+|---|---|---|---|
+| 26 | `data/external/ufc_media.csv` | Appended the media-panel release after UFC 335, `as_of` 2026-12-15 (176 rows, champion = rank 0, no interim champions) | Matches martj42's 2026-12-15 release row by row except the three known spelling variants (Patricio Pitbull/Freire, Błachowicz, Cortes Acosta). Ties kept as shown (Figueiredo/McGhee 12). Diego Lopes is listed at both Featherweight #2 and Lightweight #4, as on ufc.com. |
+| 27 | `data/external/ufc_meta.csv` | Appended the Meta release "Last updated: Saturday, Dec. 12", `as_of` 2026-12-12 (176 rows) | 24 rows differ from Dec 5, all in divisions with UFC 335 results (Moreno, Pereira, Lopes into Lightweight, Montague, Cavalcanti). No second source exists for Meta, and it is used for comparison only, never as a score input. Meta still lists Macy Chiasson (retired, item 2) at Women's Bantamweight #15. |
+
+Effect of items 26 and 27 on scores: none. No bouts have taken place after these releases.
 
 ### Checked, nothing to add
 
-- Retirements. Adesanya says he is not retiring and plans to return in 2027 (https://www.thescore.com/mma/news/3680399/adesanya-vows-to-fight-again-after-ufc-saudi-arabia-loss). I found no retirement announcement from Oliveira, King Green or any other UFC 335 fighter.
-- Releases. I found no new release reports for Dec 1 to 14. Rows 3 and 4 of section 2 from last week still apply.
-- Titles. Diego Lopes won the BMF belt, which is not a divisional title, so no entry. The interim welterweight title (Prates vs. Morales, UFC 336, Jan 30, 2027) has not been won yet, and Makhachev is sitting out until after Ramadan, not injured, so no layoff or reserved entry (https://cagesidepress.com/2026/10/24/prates-vs-morales-for-interim-gold-van-vs-kape-announced-for-ufc-336/). Aspinall's and Shevchenko's reserved spots and layoffs stay open.
-- Injuries. Veretennikov (out of UFC 335), Susurkaev (broken foot) and Tafa (ill during fight week) are short-term, so no entries.
-- Division moves. Pinas's bout at 205 lb was a one-off short-notice booking. Diego Lopes fought at lightweight, but he has said the move may not be permanent (section 2, item 3). Yair Rodriguez's reported move to lightweight has no booked bout, and he is not on the board.
-- Drug-test overturns. None new. One older case is not reflected in the data (section 2, item 1).
-- Unmatched names. The only new row in `predictions/unmatched_names.csv` is Chris Ewert, who is now in UFCStats under the same spelling (fighter-details/54c2576b7f2f1f57). No alias needed.
+- Titles. No title changed hands on Dec 12. Gaethje still holds the lightweight title; the talk of stripping him is opinion, with no UFC decision. Prates vs. Morales (interim welterweight, UFC 336, Jan 30) is unchanged. Aspinall's and Shevchenko's reserved spots and layoffs stay open.
+- Retirements. Kayla Harrison has hinted at retirement but has not announced it. Amanda Nunes has said she will fight again, so her absence from the Meta board is Meta's choice, not a retirement.
+- Injuries. Tsarukyan's surgery (reported Dec 11) has no layoff consequence: he fought 78 days before Dec 12. Aljamain Sterling's groin injury happened at a RAF wrestling event, and his timeline is unknown. I found no other long injury.
+- Short notice. No UFC bouts since Dec 12, so no new entries. Daniyalbekov (Dec 5) is still sourced only by AgentMMA (section 2, item 4).
+- Division moves. None announced. Prochazka has mentioned three possible weight classes, but nothing is booked.
+- Drug-test overturns. None new. The Idiris case is still open (section 2, item 3). Iasmin Lucindo's 2026 suspension came from an out-of-competition sample and overturned no result.
+- Unmatched names. No new rows in `predictions/unmatched_names.csv` since Dec 8.
 
 ## 2. Needs Brayton's judgment
 
-1. Alibi Idiris's overturned win. His Feb 21, 2026 UD over Ode Osbourne (UFC Houston) was overturned to a no contest after a positive test for hydrochlorothiazide, with a 12-month CSAD suspension (https://cagesidepress.com/2026/03/31/ufcs-alibi-idiris-hit-with-12-month-ban-following-drug-test-failure/). UFCStats still records it as a win for Idiris, and `resume.apply_overturned` acts only on UFCStats "Failed Drug Test by" text, so no config file can apply the rule. Effect is small: Idiris is Flyweight #36 and Osbourne #48. Options: (a) wait for UFCStats to amend the record; (b) add a small dated, sourced data-correction file read by `apply_overturned`. Option (b) is a code change, so it would be logged under "Data corrections" in the changelog, with published snapshots left as they stand. Earlier reviews missed this case.
-2. Andrusca vs. Osmanli pick (Dec 5). It was locked Nov 16 under ESPN's spelling "Mehemmedeli Osmanli", before the Nov 23 alias existed. `picks.grade` matches on the locked names without applying aliases, so the pick (Andrusca, 63.7%, who won by split decision) will void on Dec 16 under the 10-day rule. Appendix A says such picks are voided and listed for review, so this follows the protocol. Changing grading to apply aliases would alter how the ledger is scored; I propose no change and record it here.
-3. Diego Lopes. In the preview build he stays at Featherweight #3 under the three-year rule after his lightweight KO of Oliveira. He said in October "after this fight we'll see if I stay or go back to 145" (https://www.lowkickmma.com/diego-lopes-on-why-he-moved-up-to-lightweight-and-if-move-is-permanent/). Add a Lightweight override only if he commits to 155.
-4. Daniyalbekov short-notice entry (Dec 5). Still sourced only by AgentMMA (Nov 24, about 11 days' notice; https://agentmma.com/news/93285-anvarbek-daniyalbekov-to-make-ufc-debut-against-robert-brychek-on-dec-5). He won by UD. Not proposed.
-5. Item 16 backdates Maverick's exemption to June 16, 2025. Committed snapshots are untouched, and later information does not change earlier eligibility (PREREGISTRATION section 4). Revert it if you would rather let her age off and re-enter when she fights.
-6. Max Holloway (preview). He has the highest score in the lightweight division (+1.56) but lands at #5 after the head-to-head and title-cycle rules, because Oliveira (who beat him) fell to #4 after losing to Lopes. This is correct under v1.0 and is the kind of case shadow v1.1's solver was built for.
-7. Stale test. `tests/test_disambiguation.py` line 217 hard-codes 12 bouts for the flyweight Bruno Silva. It needs updating to 13, or better, a check that does not depend on the count. Not changed here.
-8. Still open from earlier weeks: the 17 "Not Fighting" names with no confirmed release; the Petersen and Petroski short-notice entries; Grant Dawson's "OUT" tag; and `picks_summary.json` reporting `feed_status.ok: true` when the ESPN feed was unreachable. It happened again in this run: the ESPN host is blocked from this environment, and the saved copy was used.
+1. Yair Rodriguez (item 25) is the most consequential change. He returns at Featherweight #5 (score order #4, then placed #5 by the head-to-head rule) with 610 days since his last bout, and he headlines the next card. The injury is documented by contemporary reports (Oct 2025 surgery, Aug 2026 withdrawal), so the entry fits the v1.0 injury rule. Two cautions. His own account of the full layoff came only on Dec 2, 2026. And the entry puts both fighters of the Jan 16 main event on the pre-event snapshot, so that bout will count in the forward test. Revert item 25 if you would rather he re-enter after he fights.
+2. The size of the missed-release backlog (items 3 to 24). Earlier reviews checked news for new departures but did not reconcile against the full roster log, so 22 departures stayed on the boards for 3 to 15 months. None was in a top 15, and only Luana Carolina was in a top 30; their removal moves top-15 fighters only through the score-scale and head-to-head effects in section 3A. I propose making the roster.watch log and ufc.com "Not Fighting" reconciliation a standing step of this review. Still unresolved: Muhammad Naimov (Featherweight #77; roster.watch and ufc.com show him off the roster, but I found no news report); Dennis Buzukja (Featherweight #91; he announced a voluntary "step back" on Oct 7, not a release); Saygid Izagakhmaev (Welterweight #49; named in one aggregated cut list but missing from roster.watch and the Not Fighting list); Tecia Pennington (Women's Strawweight #15 on main; roster.watch logs a Jan 21 removal, but I found no report and she does not appear on the Not Fighting list). None is proposed.
+3. Still open from earlier weeks: Alibi Idiris's overturned win over Ode Osbourne (needs a data-correction file or an upstream fix); the Andrusca vs. Osmanli pick, which voided on Dec 16 under the 10-day rule as predicted; the Petersen and Petroski short-notice entries; Grant Dawson's "OUT" tag. `picks_summary.json` again reports `feed_status.ok: true` although the ESPN host was unreachable (blocked from this environment; the saved copy was used).
+4. Daniyalbekov short-notice entry (Dec 5): one source only. Not proposed.
+5. The workflow runs the test suite against committed data before refreshing it. That ordering is sensible, but any test tied to a live count will break again. Worth a look for other hard-coded counts. I found none in the fast suite.
 
 ## 3. Board movements, top 15
 
-### 3A. This branch versus main (data through Dec 5 on both)
+### 3A. Effect of this branch (both builds on the Dec 12 data: unmodified main versus this branch)
 
 | Division | Fighter | Main -> branch | Why |
 |---|---|---|---|
-| Women's Strawweight | Virna Jandiroba | 3 -> removed | Item 1 |
-| | Iasmin Lucindo | 5 -> 3 | Moves ahead of Robertson through the title-cycle rule once Jandiroba's slot opens |
-| | Gomes, Kline, Godinez, Thainara, Amorim, Luciano, Andrade, Piera Rodriguez, Dyer, Pennington | each up one (6 through 15 -> 5 through 14) | |
-| | Tabatha Ricci | 16 -> 15 | |
-| Women's Bantamweight | Norma Dumont | 5 -> removed | Item 2 |
-| | Ailin Perez | 3 -> 2 | |
-| | Joselyne Edwards | 2 -> 3 | Her head-to-head lift on main came from a win over Dumont |
-| | Luana Santos, Cavalcanti, Yana Santos, Milošević, Alice Pereira, Montague, Rosa, Chandler, Croden, Cornolle | each up one (6 through 15 -> 5 through 14) | |
-| | Klaudia Sygula | 16 -> 15 | |
-| Women's Flyweight | Miranda Maverick | 11 -> 10 | Item 16: inactivity penalty lifted (50 points); stays eligible |
-| | Carli Judice | 10 -> 11 | |
+| Featherweight | Yair Rodriguez | off -> 5 | Item 25 |
+| | Jean Silva, Steve Garcia, Lerone Murphy, Arnold Allen, Youssef Zalal, Pat Sabatini, Joanderson Brito, Mairon Santos, Luke Riley, Tommy McMillen | each down one (5 through 14 -> 6 through 15) | |
+| | Melquizael Costa | 15 -> 16 | |
+| Bantamweight | Montel Jackson | 11 -> 9 | Score order #10 -> #9 once Cejudo, Moutinho, Morales and Aoriqileng leave the division's scale |
+| | Raoni Barcelos | 10 -> 16 | Head-to-head lift over Jackson lost: the gap becomes 7 places, above the recent-win allowance of 6 (`max_gap_recent`). Correct under v1.0, but it shows how sensitive the sequential rule is to small score shifts. |
+| | Rosas Jr. 9 -> 10, Martinez 12 -> 11, Haddon 13 -> 12, Hiestand 14 -> 13, Elijah Smith 15 -> 14, Zahabi 16 -> 15 | | |
+| Flyweight | Imanol Rodriguez 10 -> 9, Kai Kara-France 9 -> 10, Jafel Filho 16 -> 14, Ramazan Temirov 14 -> 16 | | Near-ties reordered once Aguilar, Barez and Saeteurn leave |
+| Women's Strawweight | Loopy Godinez 7 -> 6, Fatima Kline 6 -> 7 | | Near-tie (scores 0.431 vs 0.430) reordered once Bruna Brasil leaves |
+| | Tabatha Ricci 16 -> 14, Yan Xiaonan 17 -> 15, Angela Hill 14 -> 16, Shanelle Dyer 15 -> 17 | | Same scale shift; Hill keeps her head-to-head place above Dyer |
 
-No other division changes in its top 15.
+No other division changes in its top 15. Macy Chiasson (Women's Bantamweight #18) and Luana Carolina (Women's Flyweight #24) leave without moving anyone into or out of a top 15.
 
-### 3B. Expected once UFC 335 is ingested (preview build versus this branch)
+### 3B. What the next rebuild will show versus the board now published (committed main, Dec 5 data)
 
-| Division | Fighter | Move | Why |
-|---|---|---|---|
-| Heavyweight | Alex Pereira | 4 -> 1 | R2 KO of Pavlovich |
-| | Volkov 1 -> 2, Pavlovich 2 -> 3, Hokit 5 -> 4, Blaydes 6 -> 5, Johnny Walker 3 -> 6 | | |
-| Lightweight | Charles Oliveira | 1 -> 4 | R1 KO loss to Lopes |
-| | Max Holloway | 2 -> 5 | No bout; kept below Oliveira by the head-to-head and title-cycle rules (section 2, item 6) |
-| | Topuria 3 -> 1, Tsarukyan 4 -> 2, Pimblett 5 -> 3 | | |
-| | King Green | 11 -> 21 | UD loss to Gordon (short notice halves the loss cost) |
-| Flyweight | Brandon Moreno | 6 -> 2 | UD over Charles Johnson |
-| | Horiguchi 2 -> 3, Almabayev 3 -> 6 | | |
-| Middleweight | Damian Pinas | 16 -> 12 | R1 TKO of Ewert at 205 lb |
-| Bantamweight | Cody Haddon | 20 -> 13 | Submission of Gutierrez (short-notice win, 1.2x) |
-| Featherweight | Melquizael Costa | 20 -> 15 | |
-| Women's Bantamweight | Michelle Montague | 10 -> 6 | Beat Cavalcanti (6 -> 8) by stoppage when Cavalcanti was injured |
-| Women's Strawweight | Angela Hill | 25 -> 14 | UD over Shanelle Dyer (13 -> 15) |
-| Light Heavyweight | Yakhyaev 9 -> 8, Rountree 8 -> 9 | | |
+These come from UFC 335 and the 2026-12-14 changes you already merged, and they happen with or without this branch.
 
-Diego Lopes stays at Featherweight #3 (section 2, item 3). Hooper vs. Padilla was a no contest (accidental low blow) and is not scored.
+| Division | Moves |
+|---|---|
+| Heavyweight | Alex Pereira 4 -> 1; Volkov 1 -> 2; Pavlovich 2 -> 3; Hokit 5 -> 4; Blaydes 6 -> 5; Johnny Walker 3 -> 6 |
+| Lightweight | Topuria 3 -> 1; Tsarukyan 4 -> 2; Pimblett 5 -> 3; Oliveira 1 -> 4; Holloway 2 -> 5; King Green 11 -> 19 (21 without this branch) |
+| Flyweight | Brandon Moreno 6 -> 2; Horiguchi 2 -> 3; Almabayev 3 -> 6 |
+| Middleweight | Damian Pinas 16 -> 12 |
+| Bantamweight | Cody Haddon 20 -> 12 |
+| Women's Strawweight | Jandiroba removed (merged last week); Lucindo 5 -> 3; Angela Hill 26 -> 16 |
+| Women's Bantamweight | Dumont removed (merged last week); Michelle Montague 11 -> 6; Ailin Perez 3 -> 2; Edwards 2 -> 3 |
+| Women's Flyweight | Maverick 11 -> 10 (layoff merged last week) |
+| Light Heavyweight | Yakhyaev 9 -> 8, Rountree 8 -> 9 |
 
-## 4. Audit trail items that look wrong or need judgment (`outputs/audit_top30.csv`)
+## 4. Audit trail items that look wrong or need judgment (`outputs/audit_top30.csv`, this branch's build)
 
-- Title-cycle placements far from score order: Ian Machado Garry (Welterweight, score #1, placed #4, one day after stopping Amosov), Merab Dvalishvili (Bantamweight, score #1, placed #4), Amanda Nunes (Women's Bantamweight, score #1, placed #4), and in the preview Holloway. All are correct under v1.0's sequential rules. They are the board's most visible face-validity cost.
-- Moves without a bout on the Dec 5 board: King Green 17 -> 11 and Raoni Barcelos 15 -> 10 (Bantamweight, head-to-head lift; now also a band outlier, band 10 to 15), Esteban Ribovics 16 -> 22.
-- Still standing: Kevin Vallejos at Featherweight #1 on a thin resume (score order #4, lifted by head-to-head); Alexa Grasso at Women's Flyweight #1 from score order #4 by head-to-head.
-- Board quality, this branch versus main: top-15 turnover 5 new holders (main 3); head-to-head conflicts 138, 41 within the top 15 (main 144 and 42); band outliers 3 (main 1); recent overrides 8 (the short-notice entries); moves of more than three places without a bout, 3 on both.
+- Title-cycle placements far from score order are still the board's most visible face-validity cost: Max Holloway (Lightweight score #1, placed #5), Ian Machado Garry (Welterweight #1 -> #4), Merab Dvalishvili (Bantamweight #1 -> #4), Amanda Nunes (Women's Bantamweight #1 -> #4). All are correct under v1.0's sequential rules.
+- Kevin Vallejos is now Featherweight #1 from score order #5 (head-to-head), ahead of Sterling, Lopes, Evloev and Yair. Alexa Grasso is Women's Flyweight #1 from score order #4.
+- Moves of more than three places without a bout: 4 on the branch (Barcelos 10 -> 16, Melquizael Costa 20 -> 16, Ribovics 22 -> 18, JunYong Park 31 -> 26) against 2 on main with the same data. Barcelos's is caused by this branch (section 3A).
+- Board quality, branch versus main on the same data: top-15 turnover 8 new holders (main 6); head-to-head conflicts 128, 39 within the top 15 (main 135 and 38); band outliers 1 (main 5); recent overrides 9 (main 8, the extra being Chiasson).
 
 ## 5. Forward validation (`outputs/forward_validation.json`, prospective since the Oct 1 freeze)
 
-On main and on this branch (identical, since the committed snapshots are the same): the Dec 5 card added 8 primary bouts.
+Identical on this branch and on main with the Dec 12 data, since UFC 335 is graded against the committed Dec 5 snapshot. Main as published still shows 70 bouts because the rebuild has not run.
 
 | Primary population (both scored) | Value |
 |---|---|
-| Bouts | 70 |
-| REAL concordance | 58.6% (95% CI 46.9% to 69.4%) |
-| REAL log loss | 0.725 |
-| Results-only Elo log loss | 0.722 |
-| Performance-adjusted Elo log loss | 0.732 |
+| Bouts | 76 |
+| REAL concordance | 57.9% (95% CI 46.7% to 68.4%) |
+| REAL log loss | 0.716 |
+| Results-only Elo log loss | 0.719 |
+| Performance-adjusted Elo log loss | 0.729 |
 
 | Secondary population | Bouts | REAL concordance |
 |---|---|---|
-| Both in the top 30 | 34 | 70.6% |
-| Both in the top 15 | 18 | 77.8% |
+| Both in the top 30 | 39 | 66.7% |
+| Both in the top 15 | 20 | 70.0% |
 | Title fights | 4 | 4 of 4 |
 
-Where both fighters held an official rank (21 bouts), the official board was concordant in 52.4% and REAL in 71.4%. Preview with UFC 335, graded against the committed Dec 5 snapshot: 76 primary bouts, REAL concordance 57.9% (46.7% to 68.4%), REAL log loss 0.716 against 0.719 (results-only Elo) and 0.729 (performance-adjusted Elo). Interim and descriptive only (PREREGISTRATION section 2).
+Where both fighters held an official rank (24 bouts), the official board was concordant in 50.0% and REAL in 66.7%. Interim and descriptive only (PREREGISTRATION section 2).
 
-## 6. Picks record (`outputs/picks_summary.json`)
+## 6. Picks record (`outputs/picks_summary.json`, from the Dec 12 build; main will match once the workflow runs)
 
-- Graded 91: 53 correct, 38 incorrect (58.2%, Wilson 95% 48.0% to 67.8%). Log loss 0.690 against 0.693 for a coin flip. Dec 5: 7 of 10 on the original card plus the Adesanya vs. Kopylov lock (incorrect), 2 no-pick.
-- On the same bouts: results-only Elo 50.5% (log loss 0.694); REAL board 50.0% (58 bouts, 0.754); shadow v1.1 66.3% (89 bouts, 0.664). Market at lock (57 bouts) 73.7% (0.636) against the model's 63.2% (0.672).
-- Pending 17: 3 from Dec 5 and 14 from UFC 335.
-- Void 15 so far; no-pick 9.
-- Expected next. Once UFC 335 is graded (preview): 102 graded, 58 correct, 44 incorrect (56.9%, Wilson 47.2% to 66.1%), log loss 0.688. UFC 335 went 5 of 11, with 1 no-pick (Phillips vs. Ewing). Hooper vs. Padilla voids as a no contest.
-- Voids expected under the 10-day rule: on Dec 16, Adesanya vs. Magomedov (Magomedov withdrew), Spivac vs. Pinto (cancelled) and Andrusca vs. Osmanli (name mismatch, section 2, item 2); about Dec 23, Pinas vs. Susurkaev (replaced by Ewert, which was locked separately).
+- Graded 102: 58 correct, 44 incorrect (56.9%, Wilson 95% 47.2% to 66.1%). Log loss 0.688 against 0.693 for a coin flip. UFC 335: 5 of 11, plus 1 no-pick (Phillips vs. Ewing).
+- On the same bouts: results-only Elo 50.0% (log loss 0.699); REAL board 50.8% (65 bouts, 0.752); shadow v1.1 65.7% (99 bouts, 0.672); market at lock 69.7% (66 bouts, 0.656) against the model's 59.1% on those bouts.
+- Pending 1: Pinas vs. Susurkaev (Dec 12). Susurkaev withdrew with a broken foot and Pinas fought Ewert instead (that bout was locked separately and graded correct), so this pick voids on Dec 22 under the 10-day rule.
+- Void 19 (4 new): Adesanya vs. Shara Magomedov (Magomedov withdrew), Spivac vs. Pinto (cancelled), Andrusca vs. Osmanli (name mismatch, section 2, item 3), Hooper vs. Padilla (no contest, accidental low blow). No-pick 10.
+- Next locks: UFC Dallas (Jan 16) from the Dec 28 run, if the workflow is fixed by then (section 0).
 
-Sources: every URL in the tables above, plus https://www.ufc.com/rankings for the official and Meta boards, and https://www.thescore.com/mma/news/3672594/ufc-335-oliveira-vs-lopes-live-results-analysis and https://mymmanews.com/ufc-335-results-oliveira-vs-lopes/ for the UFC 335 results.
+Sources: every URL in the tables above; https://www.ufc.com/rankings for the official and Meta boards; https://roster.watch/log.html and https://www.ufcalendar.com/blog/who-left-the-ufc-roster-2026 for the roster reconciliation; https://heavy.com/sports/ufc/ufc-dallas-gets-6-new-fights/ and https://sports.yahoo.com/articles/ufc-confirms-six-event-schedule-181315013.html for the Jan and Feb 2027 bookings; https://boxingnews.com/news/nunes-confirms-return-ufc-334-loss for Nunes; https://bloodyelbow.com/2026/12/11/arman-tsarukyan-reveals-he-recently-underwent-career-changing-surgery-as-he-sets-long-term-ufc-goal/ for Tsarukyan; https://www.yardbarker.com/mma/articles/ex_ufc_champion_issues_statement_after_groin_injury_that_cost_him_a_bout/s1_17730_44741165 for Sterling; https://mmasucka.com/news/dennis-buzukja-announces-ufc-break-im-stepping-back-from-the-ufc-for-the-time-being/ for Buzukja.

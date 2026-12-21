@@ -211,10 +211,13 @@ def test_processed_bouts_carry_the_configured_names_in_the_configured_divisions(
             assert allowed.all(), f"{e['name']} has bouts outside its configured divisions"
             if not e["divisions"] and not e["bout_urls"]:
                 assert mine.empty, f"{e['name']} is configured with no bouts but has {len(mine)}"
+    # Lower bounds, not exact counts: an active fighter's bout count grows with every event, and an exact
+    # count here failed the weekly rebuild after the flyweight's Dec 5, 2026 bout (12 -> 13). The division
+    # sets are what show the two careers are kept apart.
     mw = bouts[(bouts["fighter_a"] == "Bruno Silva (Blindado)") | (bouts["fighter_b"] == "Bruno Silva (Blindado)")]
-    assert len(mw) == 11 and set(mw["division"]) == {"Middleweight"}
+    assert len(mw) >= 11 and set(mw["division"]) == {"Middleweight"}
     fly = bouts[(bouts["fighter_a"] == "Bruno Silva") | (bouts["fighter_b"] == "Bruno Silva")]
-    assert len(fly) == 12 and set(fly["division"]) == {"Flyweight", "Bantamweight"}
+    assert len(fly) >= 12 and set(fly["division"]) == {"Flyweight", "Bantamweight"}
 
 
 def test_processed_fighters_have_one_row_per_fighter_page():
