@@ -129,13 +129,14 @@ def board_tables(cfg: dict, board_path: Path | None = None, hist_root: Path | No
 
 
 def last_five(bouts: pd.DataFrame, name: str) -> tuple[str, str]:
-    """Last five decided UFC bouts as (W-L), plus the active streak, from the fight data."""
+    """Last five UFC bouts as W-L, or W-L-D when one was a draw, plus the active streak, from the fight data.
+    No contests are skipped."""
     m = bouts[(bouts["fighter_a"] == name) | (bouts["fighter_b"] == name)].sort_values("date")
     seq = []
     for x in m.itertuples():
         r = x.result_a if x.fighter_a == name else (1 - x.result_a if x.result_a == x.result_a else x.result_a)
-        if r in (0.0, 1.0):
-            seq.append("W" if r == 1.0 else "L")
+        if r in (0.0, 0.5, 1.0) and x.method != "NC":
+            seq.append({1.0: "W", 0.5: "D", 0.0: "L"}[r])
     if not seq:
         return "no UFC bouts", ""
     last = seq[-5:]
@@ -144,7 +145,8 @@ def last_five(bouts: pd.DataFrame, name: str) -> tuple[str, str]:
         if r != seq[-1]:
             break
         streak += 1
-    return f"{last.count('W')}-{last.count('L')}", f"{seq[-1]}{streak}"
+    draws = f"-{last.count('D')}" if "D" in last else ""
+    return f"{last.count('W')}-{last.count('L')}{draws}", f"{seq[-1]}{streak}"
 
 
 def favorites_section(bouts: pd.DataFrame, as_of) -> str:
@@ -155,19 +157,21 @@ def favorites_section(bouts: pd.DataFrame, as_of) -> str:
 
     def line(n: str, i: int | None = None) -> str:
         rec, streak = last_five(bouts, n)
-        w, l = (int(x) for x in rec.split("-")) if "-" in rec else (0, 0)
+        w, l = (int(x) for x in rec.split("-")[:2]) if "-" in rec else (0, 0)
         flag = " <span class='flag'>removal risk: negative last five</span>" if (l > w and n != "Conor McGregor") else ""
         num = f"{i}. " if i else ""
         return f"<li>{num}{html.escape(n)} ({rec}) <span class='band'>streak {streak}</span>{flag}</li>"
 
-    top = "".join(line(n) for n in fav["top_ten"])
+    top = "".join(line(n) for n in fav["top_five"])
     hm = "".join(line(n) for n in fav["honorable_mentions"])
+    hhm = "".join(line(n) for n in fav["honorable_honorable_mentions"])
     crit = "".join(f"<li>{html.escape(c)}</li>" for c in fav["criteria"])
     return (f"<h2 id='favorites'>{html.escape(fav['title'])}</h2>"
             f"<p class='meta'>Curated by {html.escape(fav.get('curator', ''))}. Favorite is not the same as best: "
             f"this list reflects personal criteria, not the divisional model. Order set {fav['list_set']}; "
             f"last-five UFC records verified from the fight data through {as_of}.</p>"
             f"<ol class='fav'>{top}</ol><h3>Honorable mentions</h3><ul class='fav'>{hm}</ul>"
+            f"<h3>Honorable, honorable mentions</h3><ul class='fav'>{hhm}</ul>"
             f"<details><summary>Criteria</summary><ol>{crit}</ol></details>")
 
 
@@ -301,7 +305,7 @@ on bouts it has not seen. {acc} Data through {as_of}. Win chance is against the 
 
 def favorites_page(bouts: pd.DataFrame, as_of, site: str) -> str:
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Personal Top Ten</title><style>{CSS}</style></head><body>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Personal Top Five</title><style>{CSS}</style></head><body>
 <p class="meta"><a href="index.html">Back to {html.escape(site)}</a></p>
 {favorites_section(bouts, as_of)}
 {footer(as_of)}
@@ -553,7 +557,7 @@ Full rules, weights and worked examples: <a href="methodology.html">methodology<
 <h2 id='backtest'>Does the rating predict?</h2>
 <img src="fig_backtest.png" alt="Backtest log loss by year and calibration">
 {md_table_to_html(table_md)}
-<p class='meta'>Separate from the method: <a href="favorites.html">the curator's personal top ten</a>, a fan list that plays no part in any board above.</p>
+<p class='meta'>Separate from the method: <a href="favorites.html">the curator's personal top five</a>, a fan list that plays no part in any board above.</p>
 {footer(as_of)}
 </body></html>"""
     (DOCS / "index.html").write_text(page)

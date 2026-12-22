@@ -5,6 +5,13 @@ logged here with its date, its reason and the evidence behind it. The rules for 
 Versions follow `major.minor`: a minor version changes a rule; a patch (`1.0.1`) changes display, documentation or data
 handling without changing any rule. The registered method under the pre-registered forward test is always `VERSION`.
 
+## 1.0.3 (2026-12-22, display only)
+
+No rule changes; no board, score or pick moves. The curator's personal favorites page goes from a top ten to a top five with five
+honorable mentions and a separate "honorable, honorable mentions" group (`config/favorites.yaml`). The last-five record on that page
+now counts draws (Kevin Holland reads 2-2-1 after the Nov 14, 2026 majority draw with Uros Medic, where the page had skipped the
+draw and shown 3-2); no contests are still skipped.
+
 ## 1.0.2 (2026-10-21, display and documentation only)
 
 No rule changes; applies to the site as a whole. Fighter profile pages: every name on the registered and shadow boards opens
