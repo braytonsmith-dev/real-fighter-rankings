@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-21T21:25:04Z",
+  "updated_utc": "2026-12-25T19:15:51Z",
   "graded": 102,
-  "pending": 1,
-  "void": 19,
+  "pending": 0,
+  "void": 20,
   "no_pick": 10,
   "protocol": "PREREGISTRATION.md, appendix A",
   "feed_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-21T21:25:04Z"
+    "checked_at_utc": "2026-12-25T19:15:51Z"
   },
   "record": {
     "correct": 58,
@@ -188,15 +188,7 @@
       "log_loss": 0.7601
     }
   ],
-  "upcoming": [
-    {
-      "event": "UFC 335: Oliveira vs. Lopes",
-      "date": "2026-12-12",
-      "picks": 1,
-      "no_pick": 0,
-      "locked_at_utc": "2026-11-27T21:53:29Z"
-    }
-  ],
+  "upcoming": [],
   "market": {
     "provider": "the-odds-api",
     "attribution": "Market probabilities are derived from bookmaker odds supplied by The Odds API (the-odds-api.com): the de-vigged consensus across books, not the price of any one bookmaker. Not betting advice.",

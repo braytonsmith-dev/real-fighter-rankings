@@ -1,10 +1,10 @@
 {
-  "fetched_at_utc": "2026-12-21T21:25:04Z",
+  "fetched_at_utc": "2026-12-25T19:15:51Z",
   "bouts_from_api": 36,
   "bouts_with_consensus": 15,
   "matched_to_pending_picks": 0,
-  "credits_remaining": "485",
-  "credits_used_this_month": "15",
+  "credits_remaining": "482",
+  "credits_used_this_month": "18",
   "window_days": 2,
   "horizon_days": 14,
   "unmatched_pending_picks": [],

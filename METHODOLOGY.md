@@ -179,14 +179,14 @@ Section 12 records why no board carries an age term: a resume rank is earned aga
 
 **Model.** Three parts, every one computed from information available before the bout. A population curve f(age), piecewise linear with knots at 27, 30, 33 and 36, one per sex, fitted on bouts from 2011: the average residual at each age, which is the rating's own age bias. An individual level: the fighter's recency-weighted mean residual around that curve over his earlier bouts, shrunk toward zero by a pseudo-count of bouts. An individual slope: the recency-weighted trend of those residuals against age, shrunk toward zero. The prediction for a fighter is f(age) + level + slope x (age - mean prior age). The three shrinkage settings (level 32, slope 200, half-life 4.0 years) were chosen walk-forward: for each test year from the held-out performance of the years already tested, never from the test year, and they settled on the same values from 2019 on.
 
-**The population curve now** (fitted on 14,743 fighter-bouts through 2026-12-06, in residual units with the rating-point equivalent):
+**The population curve now** (fitted on 14,766 fighter-bouts through 2026-12-13, in residual units with the rating-point equivalent):
 
 | Age | 22 | 25 | 28 | 30 | 32 | 34 | 36 | 38 | 40 |
 |---|---|---|---|---|---|---|---|---|---|
-| Men | +0.089 (+62) | +0.070 (+49) | +0.045 (+32) | +0.021 (+15) | -0.013 (-9) | -0.046 (-32) | -0.076 (-53) | -0.112 (-78) | -0.147 (-102) |
-| Women | +0.049 (+34) | +0.045 (+31) | +0.029 (+20) | +0.002 (+2) | +0.003 (+2) | -0.020 (-14) | -0.065 (-45) | -0.097 (-67) | -0.128 (-89) |
+| Men | +0.089 (+62) | +0.070 (+49) | +0.046 (+32) | +0.022 (+15) | -0.013 (-9) | -0.046 (-32) | -0.077 (-54) | -0.112 (-78) | -0.146 (-102) |
+| Women | +0.049 (+34) | +0.045 (+31) | +0.028 (+20) | +0.000 (+0) | +0.004 (+3) | -0.018 (-13) | -0.066 (-46) | -0.096 (-67) | -0.126 (-87) |
 
-Read: a 22-year-old on the board typically performs as if his rating were about 62 points higher than it is; a 36-year-old as if it were 53 points lower, a 40-year-old 102 points lower. The women's curve is flatter until the early thirties and then falls at the same rate.
+Read: a 22-year-old on the board typically performs as if his rating were about 62 points higher than it is; a 36-year-old as if it were 54 points lower, a 40-year-old 102 points lower. The women's curve is flatter until the early thirties and then falls at the same rate.
 
 **Held-out evidence** (walk-forward by calendar year, test years 2016 to 2026, 10,702 fighter-bouts; experiments/REGISTER.md EXP-2026-10-21-01). The population curve explained 2.2% of the variance of the next bout's residual out of sample, positive in every test year; the realized residual by age bucket tracked the curve that predicted it:
 
@@ -217,6 +217,13 @@ Every change to a ranking rule, a data correction that moves a published number,
 logged here with its date, its reason and the evidence behind it. The rules for making a change are in GOVERNANCE.md.
 Versions follow `major.minor`: a minor version changes a rule; a patch (`1.0.1`) changes display, documentation or data
 handling without changing any rule. The registered method under the pre-registered forward test is always `VERSION`.
+
+### 1.0.3 (2026-12-22, display only)
+
+No rule changes; no board, score or pick moves. The curator's personal favorites page goes from a top ten to a top five with five
+honorable mentions and a separate "honorable, honorable mentions" group (`config/favorites.yaml`). The last-five record on that page
+now counts draws (Kevin Holland reads 2-2-1 after the Nov 14, 2026 majority draw with Uros Medic, where the page had skipped the
+draw and shown 3-2); no contests are still skipped.
 
 ### 1.0.2 (2026-10-21, display and documentation only)
 
