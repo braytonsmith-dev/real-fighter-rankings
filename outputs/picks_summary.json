@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-12-25T19:15:51Z",
+  "updated_utc": "2026-12-28T23:08:49Z",
   "graded": 102,
-  "pending": 0,
+  "pending": 14,
   "void": 20,
   "no_pick": 10,
   "protocol": "PREREGISTRATION.md, appendix A",
   "feed_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-25T19:15:51Z"
+    "checked_at_utc": "2026-12-28T23:08:48Z"
   },
   "record": {
     "correct": 58,
@@ -188,7 +188,15 @@
       "log_loss": 0.7601
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "event": "UFC Fight Night: Rodriguez vs. Garcia",
+      "date": "2027-01-16",
+      "picks": 14,
+      "no_pick": 0,
+      "locked_at_utc": "2026-12-28T23:08:49Z"
+    }
+  ],
   "market": {
     "provider": "the-odds-api",
     "attribution": "Market probabilities are derived from bookmaker odds supplied by The Odds API (the-odds-api.com): the de-vigged consensus across books, not the price of any one bookmaker. Not betting advice.",

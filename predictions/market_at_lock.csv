@@ -148,3 +148,4 @@ pick_id,fighter_a,fighter_b,event_date,snapshot_kind,fetched_at_utc,commence_tim
 600061401:401938970,Malcolm Wellmaker,John Yannis,2026-12-12,last_before_event,2026-12-12T06:26:48Z,2026-12-12T23:15:00Z,25,0.5893,0.4107,Malcolm Wellmaker,,,,,the-odds-api,"us,uk,eu",h2h
 600061401:401936138,Kyler Phillips,Ethyn Ewing,2026-12-12,last_before_event,2026-12-12T06:26:48Z,2026-12-13T01:45:00Z,25,0.2933,0.7067,Ethyn Ewing,,,,,the-odds-api,"us,uk,eu",h2h
 600061401:401937587,Chase Hooper,Chris Padilla,2026-12-12,last_before_event,2026-12-12T06:26:48Z,2026-12-13T01:15:00Z,23,0.3804,0.6196,Chris Padilla,,,,,the-odds-api,"us,uk,eu",h2h
+600062421:401934435,Daniel Rodriguez,Roberto Soldic,2027-01-16,lock,2026-12-28T23:08:49Z,2027-01-17T01:00:00Z,3,0.2093,0.7907,Roberto Soldic,,,,,the-odds-api,"us,uk,eu",h2h
