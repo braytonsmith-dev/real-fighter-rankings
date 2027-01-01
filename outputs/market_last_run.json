@@ -1,23 +1,12 @@
 {
-  "fetched_at_utc": "2026-12-28T23:08:49Z",
-  "bouts_from_api": 49,
-  "bouts_with_consensus": 19,
+  "fetched_at_utc": "2027-01-01T20:44:38Z",
+  "bouts_from_api": 31,
+  "bouts_with_consensus": 11,
   "matched_to_pending_picks": 1,
-  "credits_remaining": "479",
-  "credits_used_this_month": "21",
+  "credits_remaining": "497",
+  "credits_used_this_month": "3",
   "window_days": 2,
   "horizon_days": 14,
   "unmatched_pending_picks": [],
-  "unmatched_market_bouts": [
-    "Vladim\u00edr Leng\u00e1l vs Josef Hala (2026-12-29, 2 books)",
-    "Will Fleury vs Daniel Skvor (2026-12-29, 5 books)",
-    "Ivan Buchinger vs Gokhan Aksu (2026-12-29, 4 books)",
-    "Robin Chaloupka vs Jan Holzer (2026-12-29, 5 books)",
-    "Krzysztof Jotko vs Makhmud Muradov (2026-12-29, 4 books)",
-    "Justin Gaethje vs Ilia Topuria (2026-12-31, 2 books)",
-    "Conor McGregor vs Jorge Masvidal (2026-12-31, 2 books)",
-    "Khamzat Chimaev vs Paulo Henrique Costa (2027-01-01, 2 books)",
-    "Sean Strickland vs Khamzat Chimaev (2027-01-01, 2 books)",
-    "Max Holloway vs Paddy Pimblett (2027-01-01, 2 books)"
-  ]
+  "unmatched_market_bouts": []
 }
